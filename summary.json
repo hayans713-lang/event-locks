@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-22 11:09 KST",
+  "updated_at": "2026-12-22 11:33 KST",
   "today": "2026-12-22",
-  "total": 1173,
-  "done": 939,
-  "todo_count": 20,
-  "d0_left": 8,
-  "queued": 93,
+  "total": 1180,
+  "done": 946,
+  "todo_count": 26,
+  "d0_left": 13,
+  "queued": 84,
   "won_count": 11,
-  "announce_today_count": 267,
+  "announce_today_count": 275,
   "ended": 52,
-  "out": 63,
-  "drop": 4
+  "out": 65,
+  "drop": 5
 }
