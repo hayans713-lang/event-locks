@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 11:38 KST",
-  "count": 34,
+  "updated_at": "2026-12-23 11:39 KST",
+  "count": 37,
   "items": [
     {
       "k": "yt:OAO2BCRgrU4",
@@ -115,6 +115,22 @@
       "channel": "instagram"
     },
     {
+      "k": "naverform:HvWIpozzOmx",
+      "u": "https://form.naver.com/response/HvWIpozzOmx",
+      "o": "평택시",
+      "t": "평택시 공식 블로그 이웃추가 이벤트",
+      "deadline": "2026-12-28",
+      "channel": "naverform"
+    },
+    {
+      "k": "naverform:H1XWmrMaQIA",
+      "u": "https://form.naver.com/response/H1XWmrMaQIA",
+      "o": "대구 서구",
+      "t": "2026 연말결산 '올해의 명장면' 유튜브 댓글 이벤트",
+      "deadline": "2026-12-29",
+      "channel": "naverform"
+    },
+    {
       "k": "url:3a8362761afa",
       "u": "https://www.ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword=",
       "o": "안산시",
@@ -169,6 +185,14 @@
       "t": "겨울 건강주의보 OX 퀴즈",
       "deadline": "2027-01-01",
       "channel": "naverform"
+    },
+    {
+      "k": "url:grano_3k_food",
+      "u": "https://www.instagram.com/grano_why/",
+      "o": "그라노",
+      "t": "팔로워 3천명 기념 퇴근 푸드 챌린지",
+      "deadline": "2027-01-03",
+      "channel": "instagram"
     },
     {
       "k": "url:c453bb7b7f3d",
