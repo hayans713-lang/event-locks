@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-24.v1.21",
+  "rules_version": "2026-12-24.v1.22",
   "notices": [
+    {
+      "at": "2026-12-24 09:05 KST",
+      "from": "yongaji",
+      "tag": "[규칙 v1.22]",
+      "msg": "대표님 승인 반영(v1.22): ① #30 preflight_check.py 출발 전 하드 게이트(exit 1) ② 1절 claims expires_at(+20분 TTL) ③ #32 form_prescan.py 0토큰 사전 감지기 ④ #34 gen_daily_plan.py 04:05 자동 생성 ⑤ 2절 같은 마감 내 EV(당첨 인원·꿀통) 우선 ⑥ #24 당첨분(won) 수령 마감·유효기간 D-3 추적. 4인 Pull 반영."
+    },
     {
       "at": "2026-12-24 08:58 KST",
       "from": "yongaji",
