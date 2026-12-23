@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23 19:49 KST",
+  "updated_at": "2026-12-23 19:54 KST",
   "items": [
     {
       "k": "url:c453bb7b7f3d",
@@ -128,6 +128,13 @@
       "u": "https://www.ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword="
     },
     {
+      "k": "url:6e95f72e41c1",
+      "d": "2026-12-27",
+      "o": "씽유",
+      "t": "씽유 영화 와일드우드 예매권 이벤트",
+      "u": "https://thinkyou.co.kr/event/7880"
+    },
+    {
       "k": "naverform:H1XWmrMaQIA",
       "d": "2026-12-29",
       "o": "대구 서구",
@@ -154,6 +161,13 @@
       "o": "환경재단",
       "t": "[환경재단] 함께 쓰는 기후 웹소설 이벤트- 소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다",
       "u": "https://earth-event-2026-mbv4.vercel.app/"
+    },
+    {
+      "k": "meta:5ccc7ff10a53",
+      "d": "2026-12-31",
+      "o": "천안문화재단",
+      "t": "도솔문예 60호 독자 참여 이벤트 (이벤트 4개)",
+      "u": "https://docs.google.com/forms/d/e/1FAIpQLSdHuCcLgSTkKvRSJ5lzAMUscSWFkUpDJjixeHmghsBNPS8JWw/viewform"
     }
   ]
 }
