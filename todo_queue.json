@@ -1,11 +1,20 @@
 {
-  "updated_at": "2026-12-24 04:31 KST",
+  "updated_at": "2026-12-24 04:41 KST",
   "items": [
     {
       "k": "ig:Dg67lXEGGSr",
       "o": "당진시",
       "t": "케이크·치킨 · 당진시 SNS 만족도 조사",
       "u": "https://www.instagram.com/p/Dg67lXEGGSr",
+      "d": "2026-12-24",
+      "deadline": "2026-12-24",
+      "channel": "v29_diff(2-인스타) · 인스타그램 · 인스타댓글 · [인스타팔로우필수] · v29_new;줍줍판"
+    },
+    {
+      "k": "ig:DgtT--oThXz",
+      "o": "한국청소년상담복지개발원",
+      "t": "배민 상품권 · 청소년상담 인지도 조사",
+      "u": "https://www.instagram.com/p/DgtT--oThXz",
       "d": "2026-12-24",
       "deadline": "2026-12-24",
       "channel": "v29_diff(2-인스타) · 인스타그램 · 인스타댓글 · [인스타팔로우필수] · v29_new;줍줍판"
@@ -21,6 +30,15 @@
       "s": "todo",
       "p": "파리바게뜨 1.5만원권 (30명)",
       "r": "12/23 2차 배치 확인 — 부천시청 당근 채널 단골 맺기 이벤트(2026.12.18~12.24, 파리바게뜨 교환권 1.5만원 30명, 발표 12.30). 참여: 당근마켓 앱에서 '부천시청' 검색→공식 프로필 '+ 단골 맺기'→단골 인증샷 캡처→네이버폼 제출(https://naver.me/FnsQr2Si → https://form.naver.com/response/JahgAkzJnBp). 폼 API가 nid.naver.com 로그인으로 리다이렉트(원격 네이버 로그인 차단 유지) → 미제출, 대표님 직접(당근 앱+네이버 로그인) todo"
+    },
+    {
+      "k": "moaform:YE4adx",
+      "o": "",
+      "t": "2026년 한국청소년상담복지개발원 인지도 조사",
+      "u": "https://moaform.com/q/YE4adx",
+      "d": "2026-12-24",
+      "deadline": "2026-12-24",
+      "channel": "웹/폼"
     },
     {
       "k": "url:2f40b1e00226",
