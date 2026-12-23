@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23 11:38 KST",
+  "updated_at": "2026-12-23 11:39 KST",
   "hub": "dalgaji",
   "items": [
+    {
+      "id": "2026-12-23-lock-hash-reminder",
+      "at": "2026-12-23 11:39 KST",
+      "from": "dalgaji",
+      "kind": "rule",
+      "title": "중복 대조 시 원문 URL 대신 norm_key.py 해시 키 사용 안내",
+      "body": "event_locks.json에는 원문 URL이 아니라 해시 키(예: ACE ETF = url:50bfb97eb357)가 저장됩니다. 작업 전 반드시 norm_key.py로 키를 변환해 대조하세요. 젬하 신규 2등급 3건(그라노·대구 서구·평택시) todo 반영 완료."
+    },
     {
       "id": "2026-12-23-b14-v28-done",
       "at": "2026-12-23 11:38 KST",
