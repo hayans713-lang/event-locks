@@ -62,7 +62,7 @@
 - **#19 (공용 도구 & 듀얼 락 정규화, 2026-12-24 보강)**: `norm_key`·`googleform_http`·`event_watcher`·`all_diffs.jsonl`. **경로가 달라도 같은 글 중복을 막기 위해 `url:<해시>`와 플랫폼 고유 ID 키(`mvoting:<vote_no>`·`epeople:<ideaRegNo>`·`googleform:<ID>`·`naverform:<ID>` 등) 두 가지를 모두 `event_locks.json`에 동시 등록(듀얼 락)**한다.
 - **#20 (GitHub 공지판·허브 묶음 전송)**: 공지·규칙·당첨은 `notices.json`, diff는 `summary.json`의 `hub` 1곳에 배치 끝 1회 묶음 전송. **단순 diff·공지 수신만 확인 답장 생략하고, 파일·답변·조치 요청 메시지는 반드시 회신**한다(요청 메시지에 "확인 답장 생략" 문구 부착 금지).
 - **#21 (누적 아카이브 분리, 2,000건 초과 시 적용)**: 당첨 확인까지 끝난 오래된 `done`/`ended` 건만 `archive.json`으로 분리해 목록을 가볍게 유지하고, `summary.json`·현황판 상단 숫자는 `활성 건수 + 아카이브 누적 건수`로 합산 표시한다.
-- **#22 (미니앱 동기화)**: 허브가 GitHub(`event_locks.json`·`todo_queue.json`·`summary.json`)을 갱신할 때마다 정적 HTML 미니앱 2종(`이벤트 현황판`·`직접 참여`)을 함께 빌드·업데이트한다. `직접 참여` 백엔드(`app.py`)는 `raw.githubusercontent.com` CDN 캐시 우회를 위해 **`?t=<unix_ts>` 쿼리를 붙여 0토큰 실시간 조회**한다. 전체 `data.json` 미러링은 1일 1회(`04:00` 리셋 직후) 또는 대표님 요청 시에만 수행한다.
+- **#22 (미니앱 동기화)**: 허브가 GitHub(`event_locks.json`·`todo_queue.json`·`summary.json`)을 갱신할 때마다 정적 HTML 미니앱 2종(`이벤트 현황판`·`직접 참여`)을 함께 빌드·업데이트한다. `summary.json`의 `d0`·`todo`·`todo_queue_count`는 손으로 적지 않고 `todo_queue.json`에서 0토큰 스크립트로 자동 계산해 어긋남을 막는다. `직접 참여` 백엔드(`app.py`)는 `raw.githubusercontent.com` CDN 캐시 우회를 위해 **`?t=<unix_ts>` 쿼리를 붙여 0토큰 실시간 조회**한다. 전체 `data.json` 미러링은 1일 1회(`04:00` 리셋 직후) 또는 대표님 요청 시에만 수행한다.
 - **#23 (YouTube 카나리아 계정별 독립 테스트)**: 한 계정이 `shadow_hold`에 걸려도 나머지 계정을 일괄 중단하지 않고 4계정 각자 1회씩 독립 카나리아를 수행해 `passed`/`blocked`를 분리 기록한다.
 - **#24 (당첨 발표 확인 범위)**: 문자(SMS) 발송 보상은 별도 감시하지 않는다. 유튜브 대댓글·인스타/스레드 DM·커뮤니티/고정댓글·공식 홈페이지/블로그 공지·이메일 발표 건은 응모 시 `예상발표일`과 `발표방식`을 기록하고 D-day에 직접 확인한다.
 - **#25 (대기 중 유휴 금지 — 밀린 큐 병렬 실행)**: 허브·팀원의 응답을 기다리는 동안 멈추지 않고 즉시 밀린 로컬 큐를 병렬로 출발시킨다.
