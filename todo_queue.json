@@ -1,159 +1,221 @@
 {
-  "updated_at": "2026-12-24 04:01 KST",
+  "updated_at": "2026-12-24 04:03 KST",
   "items": [
     {
-      "k": "url:c453bb7b7f3d",
-      "d": "2027-01-03",
-      "o": "넥스트공무원",
-      "t": "NEXT로의 이적 주인공 맞히기 알림 신청",
-      "u": "https://www.megagong.net/s/gong/event/2026/12160006/index.asp"
-    },
-    {
-      "k": "naverform:GswS7wLwfvC",
-      "d": "2027-01-01",
-      "o": "한림대학교의료원",
-      "t": "겨울 건강주의보 OX 퀴즈",
-      "u": "https://form.naver.com/response/GswS7wLwfvC"
-    },
-    {
-      "k": "naverform:8EWdJ4prIx9",
-      "d": "2027-01-08",
-      "o": "포스코DX",
-      "t": "DX마스터 댓글",
-      "u": "https://form.naver.com/response/8EWdJ4prIx9"
-    },
-    {
-      "k": "naverform:9PYkOuSiDXp",
-      "d": "2027-01-09",
-      "o": "미래에셋자산운용",
-      "t": "5분미국 댓글",
-      "u": "https://form.naver.com/response/9PYkOuSiDXp"
-    },
-    {
-      "k": "url:1971250b671b",
-      "d": "2026-12-31",
-      "o": "파파존스",
-      "t": "연말 홈파티 메뉴 추천",
-      "u": "https://blog.naver.com/papa_mania/224515894286"
-    },
-    {
-      "k": "url:fe7849c70043",
-      "d": "2027-01-18",
-      "o": "42 Space",
-      "t": "한국 커뮤니티 오픈 커피 이벤트",
-      "u": "https://forms.gle/4S6Vhf9VE4Vpfmbv6"
-    },
-    {
       "k": "yt:P63GK-JL0Bg",
-      "d": "2026-12-24",
       "o": "유백",
       "t": "[OnceHuman] 크리스마스 구독자 감사 이벤트",
-      "u": "https://www.youtube.com/watch?v=P63GK-JL0Bg"
+      "u": "https://www.youtube.com/watch?v=P63GK-JL0Bg",
+      "d": "2026-12-24",
+      "deadline": "2026-12-24",
+      "channel": "유튜브"
     },
     {
       "k": "yt:6i1kMaFjSFI",
-      "d": "2026-12-25",
       "o": "흥삶이네 Heungsam's Life",
       "t": "장인어른 생신 기념 깜짝 선물 댓글 이벤트",
-      "u": "https://www.youtube.com/watch?v=6i1kMaFjSFI"
-    },
-    {
-      "k": "ig:DhNHItbSIli",
-      "d": "2026-12-27",
-      "o": "산타시트",
-      "t": "공식몰 오픈 크리스마스 소원 댓글 이벤트",
-      "u": "https://www.instagram.com/reel/DhNHItbSIli"
-    },
-    {
-      "k": "url:8816301f722f",
-      "d": "2027-01-03",
-      "o": "소상공인시장진흥공단",
-      "t": "지식배움터 신규 패키지강의 수료 이벤트(수료후기 작성)",
-      "u": "https://edu.sbiz.or.kr"
-    },
-    {
-      "k": "naverform:KPqpaDxf2V5",
-      "d": "",
-      "o": "금강유역환경청",
-      "t": "미세먼지 계절관리제 OX퀴즈",
-      "u": "https://form.naver.com/response/KPqpaDxf2V5"
-    },
-    {
-      "k": "naverform:H451O4QEx3V",
-      "d": "2026-12-30",
-      "o": "안산시",
-      "t": "안산톡톡 12월호 독자참여 이벤트",
-      "u": "https://form.naver.com/response/H451O4QEx3V"
+      "u": "https://www.youtube.com/watch?v=6i1kMaFjSFI",
+      "d": "2026-12-25",
+      "deadline": "2026-12-25",
+      "channel": "유튜브"
     },
     {
       "k": "yt:BmO3UMKi3h8",
-      "d": "2026-12-26",
       "o": "묘묘",
       "t": "쿠지스테이션 구독자 댓글 이벤트",
-      "u": "https://www.youtube.com/watch?v=BmO3UMKi3h8"
+      "u": "https://www.youtube.com/watch?v=BmO3UMKi3h8",
+      "d": "2026-12-26",
+      "deadline": "2026-12-26",
+      "channel": "유튜브"
     },
     {
-      "k": "url:49d130f81cf0",
-      "d": "2026-12-31",
-      "o": "국립울진해양과학관",
-      "t": "2026 SNS 만족도조사 EVENT",
-      "u": "공식URL미확보(프로필링크 네이버폼)"
+      "k": "ig:DhNHItbSIli",
+      "o": "산타시트",
+      "t": "공식몰 오픈 크리스마스 소원 댓글 이벤트",
+      "u": "https://www.instagram.com/reel/DhNHItbSIli",
+      "d": "2026-12-27",
+      "deadline": "2026-12-27",
+      "channel": "인스타"
     },
     {
-      "k": "url:f67f04a287de",
-      "d": "2027-01-30",
-      "o": "인천광역시의회",
-      "t": "인천의정소식 166호 독자 이벤트 — 2026년 가장 기억에 남은 순간 (사진 첨부)",
-      "u": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79"
-    },
-    {
-      "k": "url:3a8362761afa",
-      "d": "2026-12-30",
-      "o": "안산시",
-      "t": "2026년 12월 안산톡톡 독자참여 이벤트(2027년 새해 바람)",
-      "u": "https://www.ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword="
+      "k": "ig:DhO0pkOFtYG",
+      "o": "한국도로교통공단",
+      "t": "호둥이가 크리스마스 선물 줌! 교통안전 자화자찬 댓글 이벤트",
+      "u": "https://www.instagram.com/p/DhO0pkOFtYG/",
+      "d": "2026-12-27",
+      "deadline": "2026-12-27",
+      "channel": "인스타"
     },
     {
       "k": "url:6e95f72e41c1",
-      "d": "2026-12-27",
       "o": "씽유",
       "t": "씽유 영화 와일드우드 예매권 이벤트",
-      "u": "https://thinkyou.co.kr/event/7880"
-    },
-    {
-      "k": "naverform:H1XWmrMaQIA",
-      "d": "2026-12-29",
-      "o": "대구 서구",
-      "t": "2026 연말결산 '올해의 명장면' 유튜브 댓글 이벤트",
-      "u": "https://form.naver.com/response/H1XWmrMaQIA"
+      "u": "https://thinkyou.co.kr/event/7880",
+      "d": "2026-12-27",
+      "deadline": "2026-12-27",
+      "channel": "v28_diff"
     },
     {
       "k": "naverform:HvWIpozzOmx",
-      "d": "2026-12-28",
       "o": "평택시",
       "t": "평택시 공식 블로그 이웃추가 이벤트",
-      "u": "https://form.naver.com/response/HvWIpozzOmx"
+      "u": "https://form.naver.com/response/HvWIpozzOmx",
+      "d": "2026-12-28",
+      "deadline": "2026-12-28",
+      "channel": "텔레그램 젬하 신규 2등급(네이버 블로그+네이버폼)"
     },
     {
-      "k": "url:344729feb11e",
-      "d": "2026-12-31",
-      "o": "환경재단",
-      "t": "[환경재단] 함께 쓰는 기후 웹소설 이벤트- 소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다",
-      "u": "https://earth-event-2026-mbv4.vercel.app/"
+      "k": "naverform:H1XWmrMaQIA",
+      "o": "대구 서구",
+      "t": "2026 연말결산 '올해의 명장면' 유튜브 댓글 이벤트",
+      "u": "https://form.naver.com/response/H1XWmrMaQIA",
+      "d": "2026-12-29",
+      "deadline": "2026-12-29",
+      "channel": "텔레그램 젬하 신규 2등급(유튜브+네이버폼)"
     },
     {
-      "k": "meta:349b1ebb08b2",
-      "d": "2027-01-15",
-      "o": "의료기관평가인증원",
-      "t": "진료지원업무 교육기관 지정·평가 제도 설문조사",
-      "u": "https://rs2.gallup.co.kr/webApp/response/ResponseAutoStart_20264529.asp?p_vr_no=31C7A08770&p_rspns_mthd=W"
+      "k": "url:550cab74e1c2",
+      "o": "경상북도교육청",
+      "t": "경북교육청 SNS 만족도 조사 이벤트",
+      "u": "https://naver.me/Ffsh5OXY",
+      "d": "2026-12-29",
+      "deadline": "2026-12-29",
+      "channel": "네이버"
+    },
+    {
+      "k": "naverform:H451O4QEx3V",
+      "o": "안산시",
+      "t": "안산톡톡 12월호 독자참여 이벤트",
+      "u": "https://form.naver.com/response/H451O4QEx3V",
+      "d": "2026-12-30",
+      "deadline": "2026-12-30",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "url:3a8362761afa",
+      "o": "안산시",
+      "t": "2026년 12월 안산톡톡 독자참여 이벤트(2027년 새해 바람)",
+      "u": "https://www.ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword=",
+      "d": "2026-12-30",
+      "deadline": "2026-12-30",
+      "channel": "v27_diff | 공식URL미확보(QR) | 정답:없음 | v27_new"
     },
     {
       "k": "meta:5ccc7ff10a53",
-      "d": "2026-12-31",
       "o": "천안문화재단",
       "t": "도솔문예 60호 독자 참여 이벤트 (이벤트 4개)",
-      "u": "https://docs.google.com/forms/d/e/1FAIpQLSdHuCcLgSTkKvRSJ5lzAMUscSWFkUpDJjixeHmghsBNPS8JWw/viewform"
+      "u": "https://docs.google.com/forms/d/e/1FAIpQLSdHuCcLgSTkKvRSJ5lzAMUscSWFkUpDJjixeHmghsBNPS8JWw/viewform",
+      "d": "2026-12-31",
+      "deadline": "2026-12-31",
+      "channel": "v31_diff(확인필요) · 확인필요 · 퀴즈 · 공식URL미확보 · 정답:확정정답확인필요 · v31_new"
+    },
+    {
+      "k": "url:1971250b671b",
+      "o": "파파존스",
+      "t": "연말 홈파티 메뉴 추천",
+      "u": "https://blog.naver.com/papa_mania/224515894286",
+      "d": "2026-12-31",
+      "deadline": "2026-12-31",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "url:344729feb11e",
+      "o": "환경재단",
+      "t": "[환경재단] 함께 쓰는 기후 웹소설 이벤트- 소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다",
+      "u": "https://earth-event-2026-mbv4.vercel.app/",
+      "d": "2026-12-31",
+      "deadline": "2026-12-31",
+      "channel": "v29_diff(1 비로그인) · 웹 · 웹폼 · v29_new;줍줍판"
+    },
+    {
+      "k": "url:49d130f81cf0",
+      "o": "국립울진해양과학관",
+      "t": "2026 SNS 만족도조사 EVENT",
+      "u": "공식URL미확보(프로필링크 네이버폼)",
+      "d": "2026-12-31",
+      "deadline": "2026-12-31",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "naverform:GswS7wLwfvC",
+      "o": "한림대학교의료원",
+      "t": "겨울 건강주의보 OX 퀴즈",
+      "u": "https://form.naver.com/response/GswS7wLwfvC",
+      "d": "2027-01-01",
+      "deadline": "2027-01-01",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "url:8816301f722f",
+      "o": "소상공인시장진흥공단",
+      "t": "지식배움터 신규 패키지강의 수료 이벤트(수료후기 작성)",
+      "u": "https://edu.sbiz.or.kr",
+      "d": "2027-01-03",
+      "deadline": "2027-01-03",
+      "channel": "용아지 48차 확인 — 로그인/회원가입+패키지강의 전체 수료+[이벤트] 후기 필수"
+    },
+    {
+      "k": "url:c453bb7b7f3d",
+      "o": "넥스트공무원",
+      "t": "NEXT로의 이적 주인공 맞히기 알림 신청",
+      "u": "https://www.megagong.net/s/gong/event/2026/12160006/index.asp",
+      "d": "2027-01-03",
+      "deadline": "2027-01-03",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "naverform:8EWdJ4prIx9",
+      "o": "포스코DX",
+      "t": "DX마스터 댓글",
+      "u": "https://form.naver.com/response/8EWdJ4prIx9",
+      "d": "2027-01-08",
+      "deadline": "2027-01-08",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "naverform:9PYkOuSiDXp",
+      "o": "미래에셋자산운용",
+      "t": "5분미국 댓글",
+      "u": "https://form.naver.com/response/9PYkOuSiDXp",
+      "d": "2027-01-09",
+      "deadline": "2027-01-09",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "meta:349b1ebb08b2",
+      "o": "의료기관평가인증원",
+      "t": "진료지원업무 교육기관 지정·평가 제도 설문조사",
+      "u": "https://rs2.gallup.co.kr/webApp/response/ResponseAutoStart_20264529.asp?p_vr_no=31C7A08770&p_rspns_mthd=W",
+      "d": "2027-01-15",
+      "deadline": "2027-01-15",
+      "channel": "v29_diff(1) · 웹 · 설문폼 · 대상제한(진료지원업무 관련 의사·간호사 등) · v29_new;중복의심(공식URL미확보)"
+    },
+    {
+      "k": "url:fe7849c70043",
+      "o": "42 Space",
+      "t": "한국 커뮤니티 오픈 커피 이벤트",
+      "u": "https://forms.gle/4S6Vhf9VE4Vpfmbv6",
+      "d": "2027-01-18",
+      "deadline": "2027-01-18",
+      "channel": "136차(2026-12-20 21:05) — 텔레그램 GemHive 40795(t.me/GemHive/40795) · 구글폼 forms.gle/4S6Vhf9VE4Vpfmbv6 (= docs.google.com/forms/d/e/1FAIpQLSfKSprTtot1oTxkZeTdExO9ITn-CcEKvTS0M0Pg_rmZQpdP_g/viewform) · 2026.12.19~2027.01.18 · 커피 총 100잔 · 참여 = ① 42 Space 한국 채널 입장: 한국 채팅방(t.me/official_42space_KR) | 한국 공지방(t.me/official_42spacekr_announce) ② 42 Space 공식 트위터(X, x.com/42space) 팔로우 ③ 입장 후 '42 Space'에 대해 가볍게 한마디 작성 ④ 구글폼 제출 · 폼 문항: Telegram Handle(선택) · Twitter Handle(필수) · 한마디 작성한 글 링크(필수) · 휴대전화(필수) · 개인 텔레그램·X 계정으로 채팅방 입장·인사·X 팔로우가 필요해 사용자 직접(todo) 등록 · 증빙 attachments/2026-12-20/21cha-42space-form-2026-12-20-210801.png"
+    },
+    {
+      "k": "url:f67f04a287de",
+      "o": "인천광역시의회",
+      "t": "인천의정소식 166호 독자 이벤트 — 2026년 가장 기억에 남은 순간 (사진 첨부)",
+      "u": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79",
+      "d": "2027-01-30",
+      "deadline": "2027-01-30",
+      "channel": "웹/폼"
+    },
+    {
+      "k": "naverform:KPqpaDxf2V5",
+      "o": "금강유역환경청",
+      "t": "미세먼지 계절관리제 OX퀴즈",
+      "u": "https://form.naver.com/response/KPqpaDxf2V5",
+      "d": "",
+      "deadline": "미정",
+      "channel": "웹/폼"
     }
   ]
 }
