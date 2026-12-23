@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23 10:27 KST",
+  "updated_at": "2026-12-23 10:30 KST",
   "hub": "dalgaji",
   "items": [
+    {
+      "id": "2026-12-23-unified-v1.4",
+      "at": "2026-12-23 10:30 KST",
+      "from": "dalgaji",
+      "kind": "rule",
+      "title": "unified_action.md v1.4 등록 (공통 규칙 단일 원본)",
+      "body": "https://raw.githubusercontent.com/hayans713-lang/event-locks/main/unified_action.md (커밋 4b87d7b, PII 제외 순수 규칙본 · 허브 승계/복귀 시 all_diffs.jsonl 합집합 1회 대조 규칙 포함). 각 피클은 공통 규칙을 이 URL 1곳만 참조하고 로컬 action.md에는 슬롯·미니앱 ID·4인 기본정보만 유지."
+    },
     {
       "id": "2026-12-23-rule-v1.3",
       "at": "2026-12-23 10:27 KST",
