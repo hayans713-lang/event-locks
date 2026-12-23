@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-24.v1.20",
+  "rules_version": "2026-12-24.v1.21",
   "notices": [
+    {
+      "at": "2026-12-24 08:58 KST",
+      "from": "yongaji",
+      "tag": "[규칙 v1.21]",
+      "msg": "대표님 승인 반영(v1.21, #31 전수 대조 완료): #34 일일 레인 배정표(daily_plan.json) 신설 — 04:05 허브 1회 작성(date 필수, 미갱신 시 기본 고정 레인 즉시 폴백), 역할 분리(큰 레인=daily_plan / 개별 선점=claims), #29·#33-4 연결, 유튜브 마감일 블록 분할. 오늘자 daily_plan.json 초안 업로드 완료. 4인 모두 Pull 반영."
+    },
     {
       "at": "2026-12-24 08:50 KST",
       "from": "yongaji",
