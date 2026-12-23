@@ -1,13 +1,12 @@
 {
-  "updated_at": "2026-12-24 00:42 KST",
-  "hub": "gomaji (temp)",
+  "updated_at": "2026-12-24 04:01 KST",
+  "hub": "dalgaji",
   "total": 3027,
-  "done": 1134,
-  "locked": 1691,
-  "todo": 60,
-  "d0": 9,
-  "queued": 1332,
+  "done": 1117,
+  "locked": 1711,
+  "todo": 25,
+  "d0": 2,
+  "queued": 1188,
   "won": 11,
-  "announce_today_count": 203,
-  "todo_queue_count": 60
+  "announce_today_count": 122
 }
