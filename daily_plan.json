@@ -1,0 +1,42 @@
+{
+  "date": "2026-12-24",
+  "updated_at": "2026-12-24 08:58 KST",
+  "author": "yongaji (draft for hub dalgaji)",
+  "note": "오늘(12/24) 유튜브 4계정 전원 휴식(12/25 재개 예정, notices 07:18 기준). 인스타 후속 3건(경기도미래세대재단·파인뷰·얼렁뚱땅 상점)은 용아지 담당.",
+  "lanes": {
+    "yongaji": {
+      "primary": [
+        "ig:",
+        "ig_dm_0900_2100",
+        "dday_announce_check"
+      ],
+      "yt_deadline_block": "2026-12-25 (rest until 12/25)",
+      "notes": "117차 저축은행중앙회(ig:DhFYjDmn4Ro) 마무리 → 닭아지 요청 인스타 후속 3건 → D-0 인스타 3~4건 묶음 처리"
+    },
+    "songaji": {
+      "primary": [
+        "non_ig_recon",
+        "url_missing_scout",
+        "telegram_reaction",
+        "job_check_0900"
+      ],
+      "yt_deadline_block": "2026-12-26~2026-12-27 (rest until 12/25)",
+      "notes": "인스타(ig:) 미접촉 유지, 비인스타 신규 정찰 우선"
+    },
+    "dalgaji": {
+      "primary": [
+        "hub_merge",
+        "tier1_http_forms",
+        "daily_plan_owner"
+      ],
+      "yt_deadline_block": "2026-12-28+ (rest until 12/25)",
+      "notes": "매일 04:05 OR 병합 + daily_plan.json 갱신, 1등급 웹설문·구글폼 HTTP 우선"
+    },
+    "gomaji": {
+      "primary": [
+        "standby_reserve"
+      ],
+      "notes": "최후 보루 대기 — [토큰 인계] 공지 뜬 레인만 승계"
+    }
+  }
+}
