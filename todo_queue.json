@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 10:24 KST",
-  "count": 33,
+  "updated_at": "2026-12-23 10:35 KST",
+  "count": 34,
   "items": [
     {
       "k": "yt:OAO2BCRgrU4",
@@ -9,6 +9,14 @@
       "t": "빙판길 교통사고 편 댓글 이벤트",
       "deadline": "2026-12-23",
       "channel": "youtube"
+    },
+    {
+      "k": "naverform:EhL9JuF0eCm",
+      "u": "https://form.naver.com/response/EhL9JuF0eCm",
+      "o": "김포시",
+      "t": "2026년 김포시 10대 뉴스 투표 이벤트",
+      "deadline": "2026-12-23",
+      "channel": "naverform"
     },
     {
       "k": "naverform:9aT6v8zbRwR",
