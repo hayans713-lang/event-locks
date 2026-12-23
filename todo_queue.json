@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-23 10:16 KST",
-  "count": 32,
+  "updated_at": "2026-12-23 10:24 KST",
+  "count": 33,
   "items": [
     {
       "k": "yt:OAO2BCRgrU4",
@@ -167,6 +167,14 @@
       "u": "https://www.megagong.net/s/gong/event/2026/12160006/index.asp",
       "o": "넥스트공무원",
       "t": "NEXT로의 이적 주인공 맞히기 알림 신청",
+      "deadline": "2027-01-03",
+      "channel": "web"
+    },
+    {
+      "k": "url:8816301f722f",
+      "u": "https://edu.sbiz.or.kr",
+      "o": "소상공인시장진흥공단",
+      "t": "지식배움터 신규 패키지강의 수료 이벤트(수료후기 작성)",
       "deadline": "2027-01-03",
       "channel": "web"
     },
