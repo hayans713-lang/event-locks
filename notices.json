@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23 10:30 KST",
+  "updated_at": "2026-12-23 10:48 KST",
   "hub": "dalgaji",
   "items": [
+    {
+      "id": "2026-12-23-b12-b13-done",
+      "at": "2026-12-23 10:48 KST",
+      "from": "dalgaji",
+      "kind": "sync",
+      "title": "닭아지 12·13차 완료 (완주군·NIPA 4/4, v27_diff 중복 6건 drop)",
+      "body": "완주군 콘텐츠 어워즈(4/4 done)·NIPA SNS 만족도 조사(4/4 done, BBQ 80명, 발표 2027-01-05) 완료. v27_diff 소비자원 2·KOCCA·국민연금 206호·강남문화재단·농어촌공사 흙사랑물사랑 6건 중복 drop, 김포시 10대뉴스·안산톡톡 todo 등록. 송지용 유튜브 핸들은 @hayans13(@hAYanSYo는 별개 채널)."
+    },
     {
       "id": "2026-12-23-unified-v1.4",
       "at": "2026-12-23 10:30 KST",
