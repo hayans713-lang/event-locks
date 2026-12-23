@@ -1,302 +1,310 @@
 {
-  "updated_at": "2026-12-23 14:26 KST",
+  "updated_at": "2026-12-23 18:26 KST",
   "count": 38,
   "items": [
     {
-      "k": "yt:OAO2BCRgrU4",
-      "u": "https://www.youtube.com/watch?v=OAO2BCRgrU4",
-      "o": "stanbodyme",
-      "t": "빙판길 교통사고 편 댓글 이벤트",
-      "deadline": "2026-12-23",
-      "channel": "youtube"
-    },
-    {
-      "k": "naverform:EhL9JuF0eCm",
-      "u": "https://form.naver.com/response/EhL9JuF0eCm",
-      "o": "김포시",
-      "t": "2026년 김포시 10대 뉴스 투표 이벤트",
-      "deadline": "2026-12-23",
-      "channel": "naverform"
-    },
-    {
-      "k": "url:f77f43cb9dcb",
-      "u": "https://forms.gle/9t65RdyD4haSbcDh9",
-      "o": "CGN",
-      "t": "100만 감사 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "googleform"
-    },
-    {
-      "k": "url:69cdc4c468d5",
-      "u": "공식URL미확보",
-      "o": "EBS(한국교육방송공사) 교양",
-      "t": "해통소통 탐험대 시즌2 청소년의회 특집 시청 소감 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "web"
-    },
-    {
-      "k": "ig:DhAOzfHMwu-",
-      "u": "https://www.instagram.com/reel/DhAOzfHMwu-/",
-      "o": "KT Yspotlight",
-      "t": "2027 럭키 캘린더 새해 소원 댓글 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "instagram"
-    },
-    {
-      "k": "naverform:L9AFTHjdsud",
-      "u": "https://form.naver.com/response/L9AFTHjdsud",
-      "o": "대구교통공사",
-      "t": "임산부 배려석 응원 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "naverform"
-    },
-    {
-      "k": "ig:DhNCQjFAxfO",
-      "u": "https://www.instagram.com/reel/DhNCQjFAxfO/",
-      "o": "로버츠베리에",
-      "t": "크리스마스 링곤베리&크랜베리 선물 댓글 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "instagram"
-    },
-    {
-      "k": "ig:DhNKQ13GW1-",
-      "u": "https://www.instagram.com/p/DhNKQ13GW1-/",
-      "o": "와이비케이(YBK)",
-      "t": "크리스마스 키트박스 선물 댓글 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "instagram"
-    },
-    {
-      "k": "url:ed6f090e9d19",
-      "u": "https://forms.gle/gVuscbFCbUWsKQH56",
-      "o": "이마트",
-      "t": "100만 카트 AI 이미지",
-      "deadline": "2026-12-27",
-      "channel": "googleform"
-    },
-    {
-      "k": "url:f40b48efa3a6",
-      "u": "https://naver.me/xTyCE1Q2",
-      "o": "포천시청",
-      "t": "미안하다 친구하자! 포천시청 카카오톡 채널 친구추가 연말 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "web"
-    },
-    {
-      "k": "ig:DhAFlwtBoEH",
-      "u": "https://www.instagram.com/p/DhAFlwtBoEH/",
-      "o": "하루견과",
-      "t": "2027 정미년 새해맞이 새해소망 댓글 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "instagram"
-    },
-    {
-      "k": "ig:DhMP8roMzAb",
-      "u": "https://www.instagram.com/reel/DhMP8roMzAb/",
-      "o": "한국미라클피플사(KMPC)",
-      "t": "미리 크리스마스 피오네뜨 마스크팩 선물 이벤트",
-      "deadline": "2026-12-27",
-      "channel": "instagram"
-    },
-    {
-      "k": "url:cf4480a0ab37",
-      "u": "https://forms.gle/Jbmf3Dpd8dLztgwq6",
-      "o": "루나(LUNA)",
-      "t": "루나 산타 멜티드 치크 밤 선물 이벤트",
-      "deadline": "2026-12-28",
-      "channel": "googleform"
-    },
-    {
-      "k": "ig:DhM6GbszDQ-",
-      "u": "https://www.instagram.com/reel/DhM6GbszDQ-/",
-      "o": "페인터스(PAINTERS)",
-      "t": "PAINTERS HOLIDAY GIVEAWAY 후디 선물 이벤트",
-      "deadline": "2026-12-28",
-      "channel": "instagram"
-    },
-    {
-      "k": "naverform:HvWIpozzOmx",
-      "u": "https://form.naver.com/response/HvWIpozzOmx",
-      "o": "평택시",
-      "t": "평택시 공식 블로그 이웃추가 이벤트",
-      "deadline": "2026-12-28",
-      "channel": "naverform"
-    },
-    {
-      "k": "naverform:H1XWmrMaQIA",
-      "u": "https://form.naver.com/response/H1XWmrMaQIA",
-      "o": "대구 서구",
-      "t": "2026 연말결산 '올해의 명장면' 유튜브 댓글 이벤트",
-      "deadline": "2026-12-29",
-      "channel": "naverform"
-    },
-    {
-      "k": "url:3a8362761afa",
-      "u": "https://www.ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword=",
-      "o": "안산시",
-      "t": "2026년 12월 안산톡톡 독자참여 이벤트(2027년 새해 바람)",
-      "deadline": "2026-12-30",
-      "channel": "web"
-    },
-    {
-      "k": "url:acadf4810158",
-      "u": "https://blog.naver.com/liber10/224518786267",
-      "o": "한국 에머슨",
-      "t": "100% 수소발전소, 가장 중요한 것은? 퀴즈",
-      "deadline": "2026-12-30",
-      "channel": "web"
-    },
-    {
-      "k": "url:49d130f81cf0",
-      "u": "공식URL미확보(프로필링크 네이버폼)",
-      "o": "국립울진해양과학관",
-      "t": "2026 SNS 만족도조사 EVENT",
-      "deadline": "2026-12-31",
-      "channel": "web"
-    },
-    {
-      "k": "ig:Dg8wQrXSzeQ",
-      "u": "https://www.instagram.com/p/Dg8wQrXSzeQ/",
-      "o": "아몬드브리즈",
-      "t": "2026 아브 어워즈 상 이름 짓기 댓글 이벤트",
-      "deadline": "2026-12-31",
-      "channel": "instagram"
-    },
-    {
-      "k": "ig:DhMrl9xM7Hf",
-      "u": "https://www.instagram.com/reel/DhMrl9xM7Hf/",
-      "o": "유아보(UAVO)",
-      "t": "연말 감사 스킨케어 3종 세트 선물 이벤트",
-      "deadline": "2026-12-31",
-      "channel": "instagram"
-    },
-    {
-      "k": "url:269c99295d20",
-      "u": "https://www.tandymall.com/board/?cate=&db=basic_15&mari_mode=view%40view&no=6901&page=1&search=&search_str=&temp=",
-      "o": "탠디",
-      "t": "[탠디] 탠디 소원 말하고 메가커피 마시자 이벤트!!",
-      "deadline": "2026-12-31",
-      "channel": "web"
-    },
-    {
-      "k": "url:1971250b671b",
-      "u": "https://blog.naver.com/papa_mania/224515894286",
-      "o": "파파존스",
-      "t": "연말 홈파티 메뉴 추천",
-      "deadline": "2026-12-31",
-      "channel": "web"
+      "k": "url:c453bb7b7f3d",
+      "d": "2027-01-03",
+      "o": "넥스트공무원",
+      "t": "NEXT로의 이적 주인공 맞히기 알림 신청",
+      "u": "https://www.megagong.net/s/gong/event/2026/12160006/index.asp",
+      "r": "12/20 송아지 정찰: 회원 로그인 필수(네이버/카카오/Apple) · 추정 정답 최영희 · 송지용 이관 대기 | 12/20 송아지 정찰: 회원 로그인 필수(네이버/카카오/Apple) · 추정 정답 최영희 · 송지용 이관 대기 / [run29] 회원가입+휴대전화 SMS 인증 필수, 추정 정답 최영희"
     },
     {
       "k": "naverform:GswS7wLwfvC",
-      "u": "https://form.naver.com/response/GswS7wLwfvC",
+      "d": "2027-01-01",
       "o": "한림대학교의료원",
       "t": "겨울 건강주의보 OX 퀴즈",
-      "deadline": "2027-01-01",
-      "channel": "naverform"
-    },
-    {
-      "k": "url:grano_3k_food",
-      "u": "https://www.instagram.com/grano_why/",
-      "o": "그라노",
-      "t": "팔로워 3천명 기념 퇴근 푸드 챌린지",
-      "deadline": "2027-01-03",
-      "channel": "instagram"
-    },
-    {
-      "k": "url:c453bb7b7f3d",
-      "u": "https://www.megagong.net/s/gong/event/2026/12160006/index.asp",
-      "o": "넥스트공무원",
-      "t": "NEXT로의 이적 주인공 맞히기 알림 신청",
-      "deadline": "2027-01-03",
-      "channel": "web"
-    },
-    {
-      "k": "url:8816301f722f",
-      "u": "https://edu.sbiz.or.kr",
-      "o": "소상공인시장진흥공단",
-      "t": "지식배움터 신규 패키지강의 수료 이벤트(수료후기 작성)",
-      "deadline": "2027-01-03",
-      "channel": "web"
-    },
-    {
-      "k": "ig:Dg7CeToyzWa",
-      "u": "https://www.instagram.com/p/Dg7CeToyzWa/",
-      "o": "바디랩",
-      "t": "2026 바디랩 연말 어워즈 1등 두유 댓글 이벤트",
-      "deadline": "2027-01-04",
-      "channel": "instagram"
+      "u": "https://form.naver.com/response/GswS7wLwfvC",
+      "r": "12/20 송아지 정찰: 네이버 로그인 필수 · 확정 정답 X · 송지용 이관 대기 / 12/23 닭아지(9차) — https://form.naver.com/response/GswS7wLwfvC 접속 시 nid.naver.com/nidlogin.login으로 리다이렉트 → 네이버 로그인 필수(2등급)·무인증 불가 확인 · todo(직접 참여) 유지 · OX 퀴즈 정답 미확인"
     },
     {
       "k": "naverform:8EWdJ4prIx9",
-      "u": "https://form.naver.com/response/8EWdJ4prIx9",
+      "d": "2027-01-08",
       "o": "포스코DX",
       "t": "DX마스터 댓글",
-      "deadline": "2027-01-08",
-      "channel": "naverform"
+      "u": "https://form.naver.com/response/8EWdJ4prIx9",
+      "r": "2등급(네이버) · 정답: 로봇 · 송지용 이관 / 2등급(네이버) · 정답: 로봇 · 송지용 이관 · 12/22 13:55 송아지 네이버 로그인 벽 2회 확인(정답: 로봇)"
     },
     {
       "k": "naverform:9PYkOuSiDXp",
-      "u": "https://form.naver.com/response/9PYkOuSiDXp",
+      "d": "2027-01-09",
       "o": "미래에셋자산운용",
       "t": "5분미국 댓글",
-      "deadline": "2027-01-09",
-      "channel": "naverform"
+      "u": "https://form.naver.com/response/9PYkOuSiDXp",
+      "r": "2등급(네이버) · 정답: 2번 TIGER · 송지용 이관 / 2등급(네이버) · 정답: 2번 TIGER · 송지용 이관 · 12/22 13:55 송아지 네이버 로그인 벽 확인(정답: 2번 TIGER)"
     },
     {
-      "k": "url:89313080d27c",
-      "u": "https://www.instagram.com/flypalkr/",
-      "o": "필리핀항공",
-      "t": "2027 새해맞이 Tag & Go to the Philippines 인스타그램 이벤트",
-      "deadline": "2027-01-10",
-      "channel": "instagram"
+      "k": "url:1971250b671b",
+      "d": "2026-12-31",
+      "o": "파파존스",
+      "t": "연말 홈파티 메뉴 추천",
+      "u": "https://blog.naver.com/papa_mania/224515894286",
+      "r": "2등급(네이버 블로그) · 송지용 이관"
     },
     {
       "k": "url:fe7849c70043",
-      "u": "https://forms.gle/4S6Vhf9VE4Vpfmbv6",
+      "d": "2027-01-18",
       "o": "42 Space",
       "t": "한국 커뮤니티 오픈 커피 이벤트",
-      "deadline": "2027-01-18",
-      "channel": "googleform"
+      "u": "https://forms.gle/4S6Vhf9VE4Vpfmbv6",
+      "r": "사용자 직접 — 텔레그램 42 Space 한국 채팅방(t.me/official_42space_KR)·한국 공지방(t.me/official_42spacekr_announce) 입장 + 공식 X(@42space) 팔로우 + 채팅방에 '42 Space' 한마디 작성 후 구글폼 제출(Telegram 핸들·Twitter 핸들·한마디 링크·휴대전화 필수) · ~2027-01-18 · 커피 100잔"
     },
     {
-      "k": "ig:DhOx13ikujr",
-      "u": "https://www.instagram.com/p/DhOx13ikujr/",
-      "o": "국립중앙박물관",
-      "t": "국중박 신년맞이 이벤트 내 손으로 담는 국중박 하이라이트",
-      "deadline": "2027-01-29",
-      "channel": "instagram"
+      "k": "url:acadf4810158",
+      "d": "2026-12-30",
+      "o": "한국 에머슨",
+      "t": "100% 수소발전소, 가장 중요한 것은? 퀴즈",
+      "u": "https://blog.naver.com/liber10/224518786267",
+      "r": "정답 ② 수소 공급의 안정성과 정밀한 압력 제어 | 카카오채널 친구 추가 캡처 필수(2등급 송지용 이관) / 정답 ② 수소 공급의 안정성과 정밀한 압력 제어 | 카카오채널 친구 추가 캡처 필수(2등급 송지용 이관) | 12/22 용아지 run27: 카톡 채널 한국에머슨 추가 인증샷 필수(2등급)"
     },
     {
-      "k": "url:f67f04a287de",
-      "u": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79",
-      "o": "인천광역시의회",
-      "t": "인천의정소식 166호 독자 이벤트 — 2026년 가장 기억에 남은 순간 (사진 첨부)",
-      "deadline": "2027-01-30",
-      "channel": "web"
+      "k": "url:f77f43cb9dcb",
+      "d": "2026-12-27",
+      "o": "CGN",
+      "t": "100만 감사 이벤트",
+      "u": "https://forms.gle/9t65RdyD4haSbcDh9",
+      "r": "4인 유튜브 커뮤니티 댓글+구독 캡처 (스팸 필터 회피 보류) | v22_diff | 2-유튜브+구글폼 | 댓글필수·댓글캡처업로드·구글폼제출필수(프로필 인포크링크) | 정답:없음(3개 질문 중 1개 선택 댓글) | v21_url_fix / v22_diff | 2-유튜브+구글폼 | 댓글필수·댓글캡처업로드·구글폼제출필수(프로필 인포크링크) | 정답:없음(3개 질문 중 1개 선택 댓글) | v21_url_fix | 12/22 송아지 브라우저 4계정 YouTube 댓글 스팸 필터 활성으로 보류 권장"
     },
     {
-      "k": "naverform:KPqpaDxf2V5",
-      "u": "https://form.naver.com/response/KPqpaDxf2V5",
-      "o": "금강유역환경청",
-      "t": "미세먼지 계절관리제 OX퀴즈",
-      "deadline": "",
-      "channel": "naverform"
+      "k": "url:ed6f090e9d19",
+      "d": "2026-12-27",
+      "o": "이마트",
+      "t": "100만 카트 AI 이미지",
+      "u": "https://forms.gle/gVuscbFCbUWsKQH56",
+      "r": "송지용 스토리+AI창작증빙 필수 / 3인 skip | v22_diff | 2-인스타+비로그인폼 | [스토리필수];AI이미지제작필수 | 정답:없음(AI 카트 이미지 스토리+구글폼 제출) | v22_new"
     },
     {
-      "k": "ig:DhMWzlXCEwr",
-      "u": "https://www.instagram.com/reel/DhMWzlXCEwr/",
-      "o": "파스쿠찌",
-      "t": "크리스마스 케이크 기대 댓글 이벤트",
-      "deadline": "",
-      "channel": "instagram"
+      "k": "url:8816301f722f",
+      "d": "2027-01-03",
+      "o": "소상공인시장진흥공단",
+      "t": "지식배움터 신규 패키지강의 수료 이벤트(수료후기 작성)",
+      "u": "https://edu.sbiz.or.kr",
+      "r": "v22_diff | 2-홈페이지계정 | [소상공인제한][강의수료필수][후기작성필수] | 정답:없음(후기작성) | v21_url_fix"
     },
     {
       "k": "url:96f33256d036",
-      "u": "https://techfocus.kr/quiz.php",
+      "d": "",
       "o": "한국산업기술기획평가원",
       "t": "테크포커스 vol.38 독자퀴즈",
-      "deadline": "",
-      "channel": "web"
+      "u": "https://techfocus.kr/quiz.php",
+      "r": "12/22 송아지: 직업 필수선택지에 자영업 없음(연구수행자/학생/교직원만)"
+    },
+    {
+      "k": "naverform:KPqpaDxf2V5",
+      "d": "",
+      "o": "금강유역환경청",
+      "t": "미세먼지 계절관리제 OX퀴즈",
+      "u": "https://form.naver.com/response/KPqpaDxf2V5",
+      "r": "12/22 송아지: 2등급 네이버 로그인 필수"
+    },
+    {
+      "k": "naverform:L9AFTHjdsud",
+      "d": "2026-12-27",
+      "o": "대구교통공사",
+      "t": "임산부 배려석 응원 이벤트",
+      "u": "https://form.naver.com/response/L9AFTHjdsud",
+      "r": "12/22 송아지: 2등급 네이버 로그인 벽(곰아지 이관 권장, ~12/27)"
+    },
+    {
+      "k": "ig:DhNKQ13GW1-",
+      "d": "2026-12-27",
+      "o": "와이비케이(YBK)",
+      "t": "크리스마스 키트박스 선물 댓글 이벤트",
+      "u": "https://www.instagram.com/p/DhNKQ13GW1-/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][좋아요필수][친구태그필수] 친구2명 · 정답:[댓글1] 올해 수고한 나에게 주고 싶은 선물+친구2명 태그 [댓글2] 키트박스 제품 사용 꿀팁"
+    },
+    {
+      "k": "ig:DhNCQjFAxfO",
+      "d": "2026-12-27",
+      "o": "로버츠베리에",
+      "t": "크리스마스 링곤베리&크랜베리 선물 댓글 이벤트",
+      "u": "https://www.instagram.com/reel/DhNCQjFAxfO/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][친구태그필수] 친구2명 · 정답:함께 마시고 싶은 친구 2명 태그"
+    },
+    {
+      "k": "ig:DhMP8roMzAb",
+      "d": "2026-12-27",
+      "o": "한국미라클피플사(KMPC)",
+      "t": "미리 크리스마스 피오네뜨 마스크팩 선물 이벤트",
+      "u": "https://www.instagram.com/reel/DhMP8roMzAb/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][좋아요필수] · 정답:가장 써보고 싶은 마스크팩 종류(라이스PDRN/빙하수하이드라크리스탈/비타12토닝 중 택1)"
+    },
+    {
+      "k": "ig:DhAOzfHMwu-",
+      "d": "2026-12-27",
+      "o": "KT Yspotlight",
+      "t": "2027 럭키 캘린더 새해 소원 댓글 이벤트",
+      "u": "https://www.instagram.com/reel/DhAOzfHMwu-/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · 인스타팔로우필수;[현물] · 정답:없음(2027년 새해 소원 댓글)"
+    },
+    {
+      "k": "ig:DhAFlwtBoEH",
+      "d": "2026-12-27",
+      "o": "하루견과",
+      "t": "2027 정미년 새해맞이 새해소망 댓글 이벤트",
+      "u": "https://www.instagram.com/p/DhAFlwtBoEH/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · 인스타팔로우필수;[친구태그필수];[현물] · 정답:없음(2027년 새해 소망 댓글+지인 태그)"
+    },
+    {
+      "k": "url:69cdc4c468d5",
+      "d": "2026-12-27",
+      "o": "EBS(한국교육방송공사) 교양",
+      "t": "해통소통 탐험대 시즌2 청소년의회 특집 시청 소감 이벤트",
+      "u": "https://www.facebook.com/EBSstory/posts/pfbid02RPwdiWGftt164MzpC8BgY7xwQEYS66x6WL3Dw4V4kfe2EJRBXiy974HvMCFjH2oFl",
+      "r": "EBSCulture 유튜브 구독·좋아요·시청 소감 댓글 + 네이버 로그인 후 폼 제출 (https://naver.me/x7eYKbvT) | 12/22 뮤즈23(v23_new) 등급:2-네이버로그인 · 유튜브구독필수,댓글필수,네이버로그인 · 정답:없음 / 12/22 뮤즈23(v23_new) 등급:2-구글유튜브 · 유튜브구독필수,댓글필수,인증캡처업로드 · 정답:없음 / 12/22 뮤즈23(v23_new) 등급:2-인스타 · [현물][오프라인인증-여의도본사1층][해시태그필수 #현대차증권 #기부 #산타레오] / 12/22 뮤즈23(v23_new) 등급:1 · [현물] · 정답:46초"
+    },
+    {
+      "k": "url:cf4480a0ab37",
+      "d": "2026-12-28",
+      "o": "루나(LUNA)",
+      "t": "루나 산타 멜티드 치크 밤 선물 이벤트",
+      "u": "https://forms.gle/Jbmf3Dpd8dLztgwq6",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][폼제출필수] · 정답:댓글에 참여완료(폼은 프로필 링크)"
+    },
+    {
+      "k": "ig:DhM6GbszDQ-",
+      "d": "2026-12-28",
+      "o": "페인터스(PAINTERS)",
+      "t": "PAINTERS HOLIDAY GIVEAWAY 후디 선물 이벤트",
+      "u": "https://www.instagram.com/reel/DhM6GbszDQ-/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][좋아요필수][친구태그필수] · 정답:함께 연말을 보내고 싶은 친구 태그"
+    },
+    {
+      "k": "ig:DhMrl9xM7Hf",
+      "d": "2026-12-31",
+      "o": "유아보(UAVO)",
+      "t": "연말 감사 스킨케어 3종 세트 선물 이벤트",
+      "u": "https://www.instagram.com/reel/DhMrl9xM7Hf/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][좋아요필수][친구태그필수] · 정답:올 한 해 고마웠던 친구 태그"
+    },
+    {
+      "k": "ig:Dg8wQrXSzeQ",
+      "d": "2026-12-31",
+      "o": "아몬드브리즈",
+      "t": "2026 아브 어워즈 상 이름 짓기 댓글 이벤트",
+      "u": "https://www.instagram.com/p/Dg8wQrXSzeQ/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · 인스타팔로우필수;[현물] · 정답:없음(소중한 사람에게 주고 싶은 상 이름+이유 댓글)"
+    },
+    {
+      "k": "url:49d130f81cf0",
+      "d": "2026-12-31",
+      "o": "국립울진해양과학관",
+      "t": "2026 SNS 만족도조사 EVENT",
+      "u": "공식URL미확보(프로필링크 네이버폼)",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · 인스타팔로우필수 / 12/23 닭아지(9차) — 인스타 게시물(DhNEF1ToGsD, @kor_ocean_science, 12/21) 확인: ① 공식 SNS 1개 이상 팔로우/구독 ② 인스타 프로필 상단 링크로 네이버폼 만족도조사 참여 ③ 게시물에 '참여완료' 댓글 필수 → 무인증 불가(인스타 2등급)·네이버폼 URL 미확보 · todo 유지 · 송지용(@hayans13) '참여완료' 댓글 기작성 확인"
+    },
+    {
+      "k": "ig:Dg7CeToyzWa",
+      "d": "2027-01-04",
+      "o": "바디랩",
+      "t": "2026 바디랩 연말 어워즈 1등 두유 댓글 이벤트",
+      "u": "https://www.instagram.com/p/Dg7CeToyzWa/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · 인스타팔로우필수;[현물] · 정답:없음(올해 가장 마음에 든 바디랩 두유 1개 댓글)"
+    },
+    {
+      "k": "url:89313080d27c",
+      "d": "2027-01-10",
+      "o": "필리핀항공",
+      "t": "2027 새해맞이 Tag & Go to the Philippines 인스타그램 이벤트",
+      "u": "https://www.instagram.com/flypalkr/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][친구태그필수]카카오채널추가필수 · 정답:없음"
+    },
+    {
+      "k": "ig:DhOx13ikujr",
+      "d": "2027-01-29",
+      "o": "국립중앙박물관",
+      "t": "국중박 신년맞이 이벤트 내 손으로 담는 국중박 하이라이트",
+      "u": "https://www.instagram.com/p/DhOx13ikujr/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수][인증샷필수][현물][방문필수][공개계정필수] · 정답:유물·전시공간 인증샷 또는 15초 세로영상 전체공개 게시+해시태그 후 이벤트 게시물에 참여완료 댓글·게시물 링크"
+    },
+    {
+      "k": "ig:DhMWzlXCEwr",
+      "d": "",
+      "o": "파스쿠찌",
+      "t": "크리스마스 케이크 기대 댓글 이벤트",
+      "u": "https://www.instagram.com/reel/DhMWzlXCEwr/",
+      "r": "12/22 뮤즈23(v23_new) 등급:2-인스타 · [인스타팔로우필수] · 정답:가장 기대하는 케이크(미라클 스노우 트리/메리 베리 레드 중 택1)"
+    },
+    {
+      "k": "url:f67f04a287de",
+      "d": "2027-01-30",
+      "o": "인천광역시의회",
+      "t": "인천의정소식 166호 독자 이벤트 — 2026년 가장 기억에 남은 순간 (사진 첨부)",
+      "u": "https://www.icouncil.go.kr/quiz/quizMastDetail.do?quiz_seq=79",
+      "r": "12/22 닭아지 — 신규 발굴(무로그인 자체 폼, 2026-12-04~2027-01-30) · '2026년 가장 기억에 남은 순간' 사진 1장 첨부 필수 → 사용자 사진 준비 후 직접 참여(todo)"
+    },
+    {
+      "k": "url:3a8362761afa",
+      "d": "2026-12-30",
+      "o": "안산시",
+      "t": "2026년 12월 안산톡톡 독자참여 이벤트(2027년 새해 바람)",
+      "u": "https://www.ansan.go.kr/ansantalktalk/content/participation/event.html?pg=vv&page=1&fidx=26637&opt=&sword=",
+      "r": "12/23 닭아지(13차 v27) — 게시글 안내 이미지 QR 디코드(m.site.naver.com/2loSi → naver.me/GUTdJY6p → form.naver.com/response/H451O4QEx3V) 확인, 접속 시 nid.naver.com 로그인 벽 → 네이버 로그인 필요(2등급). 2027년 새해를 맞아 안산시에 바라는 점을 작성하는 이벤트(모바일 상품권 1만원 상당 100명·응모 11/30~12/30·발표 2027-01-02), 네이버 로그인 후 직접 참여 가능. 같은 폼 naverform:H451O4QEx3V 12/22 out 기록과 동일 건. 증빙 events/2026-12-23/b13-2-안산톡톡-네이버로그인필수-2026-12-23-104711.png"
+    },
+    {
+      "k": "naverform:EhL9JuF0eCm",
+      "d": "2026-12-23",
+      "o": "김포시",
+      "t": "2026년 김포시 10대 뉴스 투표 이벤트",
+      "u": "https://form.naver.com/response/EhL9JuF0eCm",
+      "r": "12/23 닭아지(D-0 신규 확인·대표님 전달 뮤즈 CSV) — 김포시 공식 블로그(blog.naver.com/gimpo2010/224520487464, 2026-12-17 17:15)·naver.me/FXnQfp8O와 동일 폼. form.naver.com/response/EhL9JuF0eCm 접속 시 nid.naver.com/nidlogin.login?url=... 로 즉시 리다이렉트되는 네이버 로그인 벽 확인(비로그인 응답 불가, 2등급) → 4인 대리 제출 불가·네이버 로그인 가능 시 직접 참여(todo). 참여 기간 2026-12-17~12-23 · 대상 김포시정에 관심 있는 누구나(지역 제한 없음) · 뉴스 후보 17건 중 최대 5건 선택 후 참여자 정보 입력 · 당첨 발표 2026-12-28 · 파리바게뜨 카페모카 롤케익 20명. 증빙 events/2026-12-23/b12-1-김포시-10대뉴스-네이버로그인벽-2026-12-23-101341.png"
+    },
+    {
+      "k": "url:269c99295d20",
+      "d": "2026-12-31",
+      "o": "탠디",
+      "t": "[탠디] 탠디 소원 말하고 메가커피 마시자 이벤트!!",
+      "u": "https://www.tandymall.com/board/?cate=&db=basic_15&mari_mode=view%40view&no=6901&page=1&search=&search_str=&temp=",
+      "r": "12/23 닭아지(15차 v28) — 탠디 공식 이벤트 게시글(tandymall board basic_15 no=6901 '12월_소원을 빌어봐', 2026-12-01~12-31, 당첨자 발표 2027-01-15, 경품 발송 2027-01-29 이내, 메가커피 기프티콘 30명) 확인. 참여 방법: ①탠디몰 로그인 ②이벤트 페이지 접속 ③댓글로 2027년 이루고픈 소원 작성. 댓글창 '댓글 작성을 위해 로그인이 필요합니다.'(member/login.php), 탠디몰 회원 전용(타 인증 회원 경품 증정 불가)·개인정보 동의·1인 1매·가입 시 등록한 번호로 기프티콘 발송. 팀 보유 계정 없음·회원가입은 임의로 하지 않아 직접 참여(todo)로 이관: 탠디몰 회원가입/로그인 후 게시글에서 소원 댓글 작성. 증빙 events/2026-12-23/b15-tandy-로그인필수-댓글-*.png"
+    },
+    {
+      "k": "url:grano_3k_food",
+      "d": "2027-01-03",
+      "o": "그라노",
+      "t": "팔로워 3천명 기념 퇴근 푸드 챌린지",
+      "u": "https://www.instagram.com/grano_why/",
+      "r": ""
+    },
+    {
+      "k": "naverform:H1XWmrMaQIA",
+      "d": "2026-12-29",
+      "o": "대구 서구",
+      "t": "2026 연말결산 '올해의 명장면' 유튜브 댓글 이벤트",
+      "u": "https://form.naver.com/response/H1XWmrMaQIA",
+      "r": ""
+    },
+    {
+      "k": "naverform:HvWIpozzOmx",
+      "d": "2026-12-28",
+      "o": "평택시",
+      "t": "평택시 공식 블로그 이웃추가 이벤트",
+      "u": "https://form.naver.com/response/HvWIpozzOmx",
+      "r": ""
+    },
+    {
+      "k": "meta:b322b4d78cbe",
+      "d": "2026-12-23",
+      "o": "강서구",
+      "t": "크리스마스 케이크 모바일 교환권 이벤트",
+      "u": "https://www.youtube.com/watch?v=fASYzAMpzD8",
+      "r": ""
+    },
+    {
+      "k": "googleform:1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A",
+      "d": "2026-12-31",
+      "o": "핫딜헌터",
+      "t": "메가커피 아메리카노 R 10명 · 각 채널 영상 1개씩 보고 영상 내용에…",
+      "u": "https://docs.google.com/forms/d/e/1FAIpQLSfL8VwYdS2OcG7V-PqZZvqwJwiksQKw3v8oB-90C0BJnaoy4A/viewform",
+      "r": "12/23 닭아지(21차 v29·v30) — 구글폼 직접 조회: 제목 「☕ 핫딜헌터 연말 유튜브 구독 이벤트」, 문항은 ① 개인정보 수집 및 이용 동의(동의합니다, 필수) ② 유튜브 구독에 사용한 이메일 주소(필수) 2개·비로그인 제출 가능. 이벤트 정보(핫딜헌터 공식 페이지 hotdeal-hunt.pages.dev·쌀먹닷컴 B26121765, 2026-12-16 공개~2026-12-31 마감): 유튜브 채널 2개(TOPLOAD | 탑로드, 애기아빠 육아템대법관) 구독 → 각 채널 영상 1개씩 보고 영상 내용에 대한 댓글 남기기('구독했어요'·'참여했어요' 인증 댓글 금지) → 구글폼에 구독 계정 이메일 제출(필수). 경품 메가커피 아메리카노 R사이즈 10명(1잔씩), 1인 1회, 당첨 발표는 이벤트 종료 후 개별 이메일 안내. 유튜브 댓글 필수 이벤트이고 12/23 유튜브 댓글 중단(스팸 보류) 상태여서 대리 제출 불가 → 직접 참여(todo) 이관: 유튜브 계정으로 두 채널 구독·영상 1개씩 시청 후 내용 관련 댓글 작성 → 구글폼 제출. 출처 인스타그램 게시물 https://www.instagram.com/p/Dg_GA60TIIC/ · 원문 work/b21/07_hotdeal_form.json"
+    },
+    {
+      "k": "url:344729feb11e",
+      "d": "2026-12-31",
+      "o": "환경재단",
+      "t": "[환경재단] 함께 쓰는 기후 웹소설 이벤트- 소개팅 상대가 멸종위기종인데요, 애프터 조건이 서식지 지키기랍니다",
+      "u": "https://earth-event-2026-mbv4.vercel.app/",
+      "r": "12/23 닭아지(21차 v29·v30) — https://earth-event-2026-mbv4.vercel.app/ (「2026 시민 참여형 기후 릴레이 소설 | 환경재단」)와 /guide·/write 확인: 참여 기간 2026-12-15~12-31 23:59, 참여 대상 만 14세 이상, 참여 방법 ① 프롤로그 읽기 ② 현재 집필 주제 확인 ③ 다음 이야기를 20~300자로 이어 쓰기 ④ 작가 정보 입력 + 환경재단 인스타그램 팔로우 + 필수 동의 후 원고 제출 ⑤ '내 원고 조회 링크' 저장. 동일 이메일 기준 하루 최대 3편. 시상 총상금 20만원 상당: 대상 1명 문화상품권 10만원, 인기상 1명 5만원(기간 중 유효 하트 최다), 하드캐리상 1명 5만원, 발표 2027-01-08 환경재단 공식 인스타그램 게시 및 수상자 개별 안내(DM·이메일). '수상자 선정 시 환경재단 인스타그램 팔로우 여부 확인, 미팔로우 시 시상 대상에서 제외' 명시. 인스타그램 팔로우 필수 + 창작 원고(20~300자) 직접 작성이 필요한 건이라 12/23 인스타 액션 0 유지로 대리 불가 → 직접 참여(todo) 이관: 환경재단 인스타그램 팔로우 후 /write에서 원고 작성·제출. 참고: 같은 이벤트 queued meta:1681a51d3209도 동일 건. 원문 work/b21/08_earth.html·08_guide.html·08_write.html"
     }
   ]
 }
