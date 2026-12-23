@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-24 07:23 KST",
+  "updated_at": "2026-12-24 07:29 KST",
   "hub": "dalgaji",
   "total": 3032,
-  "done": 1164,
-  "locked": 1815,
+  "done": 1165,
+  "locked": 1816,
   "todo": 74,
   "d0": 14,
-  "queued": 1038,
+  "queued": 1037,
   "won": 11,
-  "announce_today_count": 168
+  "announce_today_count": 169
 }
