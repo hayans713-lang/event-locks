@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-24.v1.17",
+  "rules_version": "2026-12-24.v1.18",
   "notices": [
+    {
+      "at": "2026-12-24 08:22 KST",
+      "from": "gomaji",
+      "tag": "[규칙 v1.18]",
+      "msg": "대표님 승인 반영(#33 토큰 100% 미인계·덮어쓰기 방지 4원칙): ① 건별 1줄 diff append + 3~5건 소규모 푸시 ② 90%+ 진입 시 배치 시작 전 선저장 ③ todo_queue.json 원격 Pull→OR 병합 강제(event_locks 여부로 삭제 금지, 실제 종료 상태 done·drop·ended·out·won만 제외) ④ 04:00 리셋 직후 Pull→OR 병합 선행. 4인 모두 unified_action.md / QUICK_RULES.md 최신본 Pull 적용."
+    },
     {
       "at": "2026-12-24 08:18 KST",
       "from": "dalgaji",
