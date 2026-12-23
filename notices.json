@@ -1,7 +1,15 @@
 {
-  "updated_at": "2026-12-23 10:20 KST",
+  "updated_at": "2026-12-23 10:27 KST",
   "hub": "dalgaji",
   "items": [
+    {
+      "id": "2026-12-23-rule-v1.3",
+      "at": "2026-12-23 10:27 KST",
+      "from": "dalgaji",
+      "kind": "rule",
+      "title": "규칙 v1.3 정리·보완 (4인 공통 적용)",
+      "body": "① 옛 허브 표기 제거, summary.json의 hub 필드 단일 기준 ② 로컬 장부·미니앱은 건바이건 즉시 / 허브 클론 전송은 배치 끝 1회 묶음 ③ 배치 출발 전 event_locks.json claims 확인·표기(또는 notices.json 1줄)로 선점 확인 대화 절감 ④ YouTube 계정별 상태(passed/blocked_until) 분리 관리 (송아지 측 인스타 로그인 완료)"
+    },
     {
       "id": "2026-12-23-v27diff",
       "at": "2026-12-23 10:20 KST",
