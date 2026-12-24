@@ -344,6 +344,33 @@
       "r": "12/24 닭아지(51차) — 정찰: meta:e20ee4e2b282 「퀴즈 정답 댓글+구글폼 인증 이벤트」와 같은 이벤트 확인·중복 통합(drop). 한국지역난방공사 「따소미 2026 결산 퀴즈 이벤트」 인스타 게시물 https://www.instagram.com/p/Dg850LEj1e9/ · 12/15~12/25·발표 12/29·신세계상품권 10만원 1명+투썸플레이스 스초생 프레지에 24명(총 25명, 5만원 초과 경품 제세공과금 22% 당첨자 부담)·조건=인스타그램(@kdhc_on) 또는 페이스북 팔로우+따소미 결산 퀴즈 3문제 정답 댓글(예 1-2, 2-1, 3-2)+팔로우·댓글 인증샷을 구글폼 https://forms.gle/teoJSPTS1DtBEUXD9 (=docs.google.com/forms/d/e/1FAIpQLSc7asQvzhjBb41nTLtPTaPd155TN7KJMKMCC3aTvaLMxh-uQA)로 제출. 같은 이벤트의 다른 인스타 게시물 https://www.instagram.com/p/Dg9hKVgqtsG/ 도 집계 사이트에 병기 → 중복 게시물 여부 미확인. 인스타그램 댓글·인증샷 필수라 오늘 미실행 → queued 유지. / 12/24 09시 D-1 인스타발 외부폼 5차 정찰(송아지) — 인스타 @kdhc_on(한국지역난방공사) 게시물(12/15 게시) 캡션·이미지 2장 확인: 「따소미 2026 결산 퀴즈 이벤트」, 기간 2026-12-15~12-25, 발표 2026-12-29, 경품 신세계상품권 10만원 1명·투썸플레이스 스초생 프레지에 24명(5만원 초과 경품 제세공과금 22% 당첨자 부담). 참여 = ① 한국지역난방공사 SNS(인스타그램 or 페이스북) 팔로우 ② 퀴즈 정답 댓글(예 1-○, 2-○, 3-○) ③ 팔로우·댓글 인증샷을 구글폼으로 제출. 구글폼 https://forms.gle/teoJSPTS1DtBEUXD9 → https://docs.google.com/forms/d/e/1FAIpQLSc7asQvzhjBb41nTLtPTaPd155TN7KJMKMCC3aTvaLMxh-uQA/viewform (HTTP 401·'You must sign in to access this content' = 구글 로그인 필요). 퀴즈 정답(댓글 다수 일치): Q1-② 굳티튜드 / Q2-① 손꾸 / Q3-② 기후시민증. 인스타 팔로우·댓글·인증샷 필수라 송아지 미제출, 용아지 전담 todo. 중복 후보 meta:e20ee4e2b282('한국지역난방공사 퀴즈 정답 댓글+구글폼 인증 이벤트', 동일 경품·마감·발표일)는 이미 event_locks 잠금 상태. AI·피클 자동 응모 금지 문구 없음(#32 해당 없음). 증빙 raw/kdhc_caption.txt · raw/kdhc_post_img1.png · raw/kdhc_post_img2.png · raw/kdhc_googleform_view.html"
     },
     {
+      "k": "ig:DhEhdkAn1V5",
+      "o": "만다리나덕",
+      "t": "[만다리나덕] 온라인 익스클루시브 출시 기념 퀴즈 이벤트",
+      "deadline": "2026-12-25",
+      "u": "https://www.instagram.com/p/DhEhdkAn1V5/",
+      "p": "온라인 익스클루시브 CUBE 20” (3명)",
+      "r": "12/24 09시 D-1 인스타발 외부폼 6차 정찰(송아지) — 인스타 @mandarinaduck_kr(만다리나덕) 게시물(12/17 게시) 캡션·이미지 2장 확인: 「만다리나덕 온라인 익스클루시브 공식 출시 기념 퀴즈 이벤트」, 기간 2026-12-18~25, 발표 2026-12-28 이후 개별 DM, 경품 온라인 익스클루시브 CUBE 20인치(3명). 퀴즈 '이번 온라인 익스클루시브 CUBE 라인은 00에서 영감을 받은 큐브 실루엣' 정답 = 빌딩 — 프로필 링크 linktr.ee/mandarinaduck_kr 의 ONLINE EXCLUSIVE 홈페이지(https://www.mandarinaduck.co.kr/shop1/product/project.html?cate_no=451) CUBE 20 상품설명 '빌딩 외관에서 영감을 받은 큐브 실루엣'으로 확인. 참여 = 정답 댓글 작성 + DM 수신 위해 @mandarinaduck_kr 팔로우(비공개 계정 제외, 1계정 1회). 외부 응모 폼·QR 없음. 인스타 팔로우·댓글 필수라 송아지 미제출 → 용아지(@hayans13) 전담 todo. AI·피클 자동 응모 금지 문구 없음(#32 해당 없음). 증빙 raw/mandarina_caption.txt · raw/mandarina_post_img1.jpg · raw/mandarina_post_img2.jpg · raw/mandarina_linktree.html · raw/mandarina_online_exclusive.html · raw/mandarina_cube20.html"
+    },
+    {
+      "k": "ig:DgYpGnBqjxf",
+      "o": "서울벽지",
+      "t": "서울벽지 크리스마스 초성퀴즈 댓글 이벤트",
+      "deadline": "2026-12-25",
+      "u": "https://www.instagram.com/p/DgYpGnBqjxf/",
+      "p": "네이버페이 포인트 3만 원권 (1명), 네이버페이 포인트 1만 원권 (9명)",
+      "r": "12/24 09시 D-1 인스타발 외부폼 6차 정찰(송아지) — 인스타 @seoulwallpaper_official(서울벽지) 게시물(11/30 게시) 캡션·이미지 2장 확인: 「미리 크리스마스 초성퀴즈 이벤트」, 기간 2026-12-01~25, 발표 2026-12-29(개별 DM·스토리), 경품 1등 네이버페이 포인트 3만원권 1명·참여상 1만원권 9명(총 10명). 초성퀴즈 [ㅁㄱㄴㅅ ㅅㅇㅍㅇ] 정답 = 매그너스 세이프월(magnus safewall, 포스터 하단 영문 확인). 참여 = ① @seoulwallpaper_official 팔로우 & 게시물 좋아요 ② 댓글로 정답 남기기 ③ @친구 태그·게시물 공유 시 당첨 확률 UP(선택), 1등은 정답과 함께 '우리 집 반려동물(또는 가족)과 보내고 싶은 크리스마스' 한 줄 작성. 외부 폼·QR 없음(프로필 링크 linktr.ee/seoulwallpaper = 브랜드·무료 샘플 링크). 인스타 팔로우·좋아요·댓글 필수라 송아지 미제출 → 용아지(@hayans13) 전담 todo. AI·피클 자동 응모 금지 문구 없음(#32 해당 없음). 증빙 raw/seoulwall_caption.txt · raw/seoulwall_post_img1.jpg · raw/seoulwall_post_img2.jpg"
+    },
+    {
+      "k": "ig:Dg_6Xsqo9y9",
+      "o": "JB",
+      "t": "치킨 · 크리스마스 에너지 초성퀴즈 풀기",
+      "deadline": "2026-12-25",
+      "u": "https://www.instagram.com/p/Dg_6Xsqo9y9",
+      "p": "치킨 (미기재)",
+      "r": "12/24 09시 D-1 인스타발 외부폼 6차 정찰(송아지) — 인스타 @jb.corporation(JB) 게시물(12/15 게시) 캡션·이미지 2장 확인: 「[JB 스토리] JB와 함께하는 크리스마스 초성퀴즈 이벤트」, 기간 2026-12-16~25, 발표 2026-12-27, 경품 BHC 치킨 모바일 교환권 5명·메가MGC커피 모바일 교환권 25명(총 30명). 초성퀴즈 ㄷㅅㄱㅅ 정답 = 도시가스(포스터·댓글 다수 일치). 참여 = ① @jb.corporation 팔로우 ② 게시물 좋아요 ③ 정답을 댓글로 남기기(친구 소환·스토리 공유는 선택). 외부 폼·QR 없음(프로필 링크 litt.ly/jbcorp = 브랜드 링크). 인스타 팔로우·좋아요·댓글 필수라 송아지 미제출 → 용아지(@hayans13) 전담 todo. AI·피클 자동 응모 금지 문구 없음(#32 해당 없음). 증빙 raw/jb_caption.txt · raw/jb_post_img1.jpg · raw/jb_post_img2.jpg"
+    },
+    {
       "k": "yt:BmO3UMKi3h8",
       "o": "묘묘",
       "t": "쿠지스테이션 구독자 댓글 이벤트",
