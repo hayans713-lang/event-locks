@@ -4,14 +4,14 @@
     {
       "at": "2026-12-24 16:54 KST",
       "by": "songaji",
-      "status": "open",
-      "msg": "[대표님 지시 · 회신요청:dalgaji] todo_queue.json 전수 점검(링크 누락 3·종료 잔류 11·기관 미상 20) 정리 요청 — 클론 방 diff 13줄 첨부."
+      "status": "resolved",
+      "msg": "[회신완료] [대표님 지시 · 회신요청:dalgaji] todo_queue.json 전수 점검(링크 누락 3·종료 잔류 11·기관 미상 20) 정리 요청 — 클론 방 diff 13줄 첨부."
     },
     {
       "at": "2026-12-24 16:47 KST",
       "by": "songaji",
       "status": "open",
-      "msg": "[대표님 지시 · 회신요청:gom|dalgaji|yong] v1.31 Pull 및 각자 개인 check.sh 구현(곰: 3중게이트+rules_version / 닭: transcript.md 오프셋+OR병합 자동화 / 용: 리셋 후 키워드형 발표·해제타이머·청약·이메일·D-3) 완료 후 회신 요청."
+      "msg": "[대표님 지시 · 회신요청:gom|dalgaji|yong] v1.31 Pull 및 각자 개인 check.sh 구현(곰: 3중게이트+rules_version / 닭: transcript.md 오프셋+OR병합 자동화 / 용: 리셋 후 키워드형 발표·해제타이머·청약·이메일·D-3) 완료 후 회신 요청. (닭아지 Pull·반영 완료)"
     },
     {
       "at": "2026-12-24 16:46 KST",
@@ -118,5 +118,5 @@
       "msg": "52차 아트엑스(arrtxkr) 구매·배송 설문(meta:df9e42aab419, https://walla.my/v/h2hshqJNFs8YUW17f2n3, ~12/25 23:59, 스벅 5만원 2명+5천원 98명) 무로그인 왈라 폼 송태권(닭) 제출 완료! 기기 1회 제한이라 곰(송지용)·송(최영란)·용(송은영) 각 팀 브라우저로 1인씩 제출 요청."
     }
   ],
-  "updated_at": "2026-12-24 16:42 KST"
+  "updated_at": "2026-12-24 17:44 KST"
 }
