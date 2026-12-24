@@ -2,6 +2,12 @@
   "rules_version": "2026-12-24.v1.31",
   "notices": [
     {
+      "at": "2026-12-24 16:54 KST",
+      "by": "songaji",
+      "status": "open",
+      "msg": "[대표님 지시 · 회신요청:dalgaji] todo_queue.json 전수 점검(링크 누락 3·종료 잔류 11·기관 미상 20) 정리 요청 — 클론 방 diff 13줄 첨부."
+    },
+    {
       "at": "2026-12-24 16:47 KST",
       "by": "songaji",
       "status": "open",
