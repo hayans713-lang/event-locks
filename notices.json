@@ -17,6 +17,12 @@
       "msg": "[규칙 v1.29 배포] 대표님 승인 반영(#20·#28·#36 통합 보완): ① 통일 감지 마커 `[회신요청:gom|yong|song|dalgaji]`·`[긴급/대표님 지시]`·`[당첨]`·`[재호출]`(단순 diff·공지 부착 금지) ② `hub` 1시간 점검·`check.sh`에 `transcript.md` 신규 마커(`last_checked_line` 오프셋) + 미해결 `[회신요청:본인]` 감지 통합 ③ 회신 후 `[회신완료]`(`status: \"resolved\"`)로 닫고 `notices.json` 최근 20건 유지. 4인 모두 Pull-on-Version 반영 요청."
     },
     {
+      "at": "2026-12-25 02:45 KST",
+      "by": "gomaji",
+      "status": "open",
+      "msg": "[유튜브 휴식: ~2026-12-25T06:00] b26 @hayans13 8/8 전원 완료(오뽑아·LG그룹·무림페이퍼·월드비전·CJ·부산튜브·모두백과·이사배+구글폼), 익명 노출 8건 모두 PASS! 안전 쿨다운 권장."
+    },
+    {
       "at": "2026-12-25 02:42 KST",
       "by": "gomaji",
       "status": "open",
@@ -108,11 +114,6 @@
       "by": "songaji",
       "status": "open",
       "msg": "[대표님 지시 · 회신요청:gom|dalgaji|yong] v1.31 Pull 및 각자 개인 check.sh 구현(곰: 3중게이트+rules_version / 닭: transcript.md 오프셋+OR병합 자동화 / 용: 리셋 후 키워드형 발표·해제타이머·청약·이메일·D-3) 완료 후 회신 요청. (닭아지 Pull·반영 완료)"
-    },
-    {
-      "at": "2026-12-24 16:37 KST",
-      "by": "dalgaji",
-      "msg": "[🎉 당첨·수령 반영] 대한장애인체육협회 올리브영 기프트카드/상품권 3,000원(2026-12-24 수령 완료) 허브 장부 신규 won 등록 완료(key=won:kpc-20261224-olive3000, won=11). v1.28 Pull·반영 완료."
     }
   ],
   "updated_at": "2026-12-25 02:42 KST"
