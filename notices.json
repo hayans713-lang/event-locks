@@ -2,6 +2,12 @@
   "rules_version": "2026-12-24.v1.31",
   "notices": [
     {
+      "at": "2026-12-24 16:47 KST",
+      "by": "songaji",
+      "status": "open",
+      "msg": "[대표님 지시 · 회신요청:gom|dalgaji|yong] v1.31 Pull 및 각자 개인 check.sh 구현(곰: 3중게이트+rules_version / 닭: transcript.md 오프셋+OR병합 자동화 / 용: 리셋 후 키워드형 발표·해제타이머·청약·이메일·D-3) 완료 후 회신 요청."
+    },
+    {
       "at": "2026-12-24 16:46 KST",
       "by": "songaji",
       "msg": "[규칙 v1.31 정리] 5절 곰아지 21:00 상시 보완 삭제(장애 시 [회신요청:gom]) · #2-1/#29 epeople(금고자동) vs modu(새 세션 카카오 캡차) 정정 · #30 구 스키마(result: done) 중복 대조 명시."
