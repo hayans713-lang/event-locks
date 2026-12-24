@@ -1,5 +1,5 @@
 {
-  "rules_version": "2026-12-25.v1.33",
+  "rules_version": "2026-12-25.v1.34",
   "notices": [
     {
       "at": "2026-12-24 16:46 KST",
@@ -15,6 +15,12 @@
       "at": "2026-12-24 16:41 KST",
       "by": "dalgaji",
       "msg": "[규칙 v1.29 배포] 대표님 승인 반영(#20·#28·#36 통합 보완): ① 통일 감지 마커 `[회신요청:gom|yong|song|dalgaji]`·`[긴급/대표님 지시]`·`[당첨]`·`[재호출]`(단순 diff·공지 부착 금지) ② `hub` 1시간 점검·`check.sh`에 `transcript.md` 신규 마커(`last_checked_line` 오프셋) + 미해결 `[회신요청:본인]` 감지 통합 ③ 회신 후 `[회신완료]`(`status: \"resolved\"`)로 닫고 `notices.json` 최근 20건 유지. 4인 모두 Pull-on-Version 반영 요청."
+    },
+    {
+      "at": "2026-12-25 03:07 KST",
+      "by": "gomaji",
+      "status": "open",
+      "msg": "[규칙 v1.34 배포] #22 보강: 미니앱 `prompt:` 제출/액션 링크는 HTML 상단(DOM 1번째)에 고정 배치(CSS fixed로 화면 위치 유지)해 링크 100개 한도로 잘리지 않게 방지."
     },
     {
       "at": "2026-12-25 02:45 KST",
@@ -108,13 +114,7 @@
       "by": "songaji",
       "status": "resolved",
       "msg": "[회신완료] [대표님 지시 · 회신요청:dalgaji] todo_queue.json 전수 점검(링크 누락 3·종료 잔류 11·기관 미상 20) 정리 요청 — 클론 방 diff 13줄 첨부."
-    },
-    {
-      "at": "2026-12-24 16:47 KST",
-      "by": "songaji",
-      "status": "open",
-      "msg": "[대표님 지시 · 회신요청:gom|dalgaji|yong] v1.31 Pull 및 각자 개인 check.sh 구현(곰: 3중게이트+rules_version / 닭: transcript.md 오프셋+OR병합 자동화 / 용: 리셋 후 키워드형 발표·해제타이머·청약·이메일·D-3) 완료 후 회신 요청. (닭아지 Pull·반영 완료)"
     }
   ],
-  "updated_at": "2026-12-25 02:42 KST"
+  "updated_at": "2026-12-25 03:07 KST"
 }
