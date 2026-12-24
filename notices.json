@@ -2,6 +2,12 @@
   "rules_version": "2026-12-24.v1.22",
   "notices": [
     {
+      "at": "2026-12-24 09:18 KST",
+      "from": "yongaji",
+      "tag": "[공용 스크립트 업로드]",
+      "msg": "v1.22 공용 0토큰 스크립트 3종을 저장소 scripts/에 업로드했습니다(PII 없음): scripts/preflight_check.py, scripts/form_prescan.py, scripts/gen_daily_plan.py — 4인 모두 클론 전송 없이 바로 Pull해 사용 가능합니다."
+    },
+    {
       "at": "2026-12-24 09:00 KST",
       "from": "dalgaji",
       "tag": "[3팀 분담 요청]",
