@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.35",
-  "updated_at": "2026-12-25 15:07 KST",
+  "updated_at": "2026-12-25 15:39 KST",
   "updated_by": "yongaji",
   "ig_owner_lease": {
     "owner": "songaji",
@@ -68,15 +68,15 @@
     },
     "yt:songeunyoung": {
       "mode": "EXPLORE",
-      "max_batch": 6,
+      "max_batch": 7,
       "rest_min": 180,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 0,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 4,
+      "current_session_count": 6,
       "rest_until": null,
-      "last_result": "OK by yongaji at 12/25 15:07 (+f=0/+b=4/+s=1.2)"
+      "last_result": "OK by yongaji at 12/25 15:39 (+f=0/+b=2/+s=0.6)"
     }
   }
 }
