@@ -91,6 +91,14 @@ def claim_cmd(args):
         print(f"BLOCK: ig_owner_lease held by {owner} until {exp.isoformat()}")
         return 1
     new_exp = now + datetime.timedelta(minutes=args.minutes)
+    acc = state.get("accounts", {}).get(args.account)
+    if acc:
+        rest_until = parse_iso(acc.get("rest_until"))
+        if rest_until and rest_until <= now:
+            acc["current_session_new_follow"] = 0
+            acc["current_session_score"] = 0.0
+            acc["current_session_count"] = 0
+            acc["rest_until"] = None
     state["ig_owner_lease"] = {
         "owner": args.who,
         "expires_at": new_exp.isoformat(timespec="seconds"),
@@ -174,7 +182,10 @@ def record_cmd(args):
         # Only tune one variable at a time after 2 consecutive clean sessions in EXPLORE
         # Night guard (01:00-07:00 KST): no aggressive relaxation
         night = 1 <= now.hour < 7
-        if acc.get("mode") == "EXPLORE" and acc["consecutive_clean_sessions"] >= 2 and not night:
+        if acc.get("mode") == "BACKOFF" and acc["consecutive_clean_sessions"] >= 2:
+            acc["mode"] = "EXPLORE"
+            acc["consecutive_clean_sessions"] = 0
+        elif acc.get("mode") == "EXPLORE" and acc["consecutive_clean_sessions"] >= 2 and not night:
             if args.tune == "rest":
                 floor = 60
                 step = 20 if is_ig else 30
