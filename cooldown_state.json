@@ -1,11 +1,11 @@
 {
   "version": "2026-12-25.v1.35",
-  "updated_at": "2026-12-25 15:39 KST",
+  "updated_at": "2026-12-25 16:12 KST",
   "updated_by": "yongaji",
   "ig_owner_lease": {
-    "owner": "songaji",
-    "expires_at": "2026-12-25T15:30:00+09:00",
-    "note": "12:52 b2 완료 후 휴식(~15:30), 닭아지 GitHub 403 복구 완료"
+    "owner": "yongaji",
+    "expires_at": "2026-12-25T16:42:15+09:00",
+    "note": "claimed by yongaji"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -27,8 +27,9 @@
       "safe_point": null,
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
-      "rest_until": "2026-12-25T15:30:00+09:00",
-      "last_result": "12:52 songaji solo b2 +3 done, limit 0"
+      "rest_until": null,
+      "last_result": "12:52 songaji solo b2 +3 done, limit 0",
+      "current_session_count": 0
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
