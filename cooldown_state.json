@@ -1,0 +1,82 @@
+{
+  "version": "2026-12-25.v1.35",
+  "updated_at": "2026-12-25 13:05 KST",
+  "updated_by": "dalgaji",
+  "ig_owner_lease": {
+    "owner": "songaji",
+    "expires_at": "2026-12-25T15:30:00+09:00",
+    "note": "12:52 b2 완료 후 휴식(~15:30), 닭아지 GitHub 403 복구 완료"
+  },
+  "weights": {
+    "ig_new_follow": 1.0,
+    "ig_comment": 0.3,
+    "ig_existing_follow_comment": 0.3,
+    "ig_like": 0.1
+  },
+  "accounts": {
+    "ig:@hayans13": {
+      "mode": "EXPLORE",
+      "max_new_follow": 5,
+      "max_score": 7.0,
+      "rest_min": 180,
+      "min_action_gap_sec": 10,
+      "min_post_gap_sec": 45,
+      "consecutive_clean_sessions": 0,
+      "fail_point": null,
+      "fail_count_at_point": 0,
+      "safe_point": null,
+      "current_session_new_follow": 0,
+      "current_session_score": 0.0,
+      "rest_until": "2026-12-25T15:30:00+09:00",
+      "last_result": "12:52 songaji solo b2 +3 done, limit 0"
+    },
+    "yt:songtaegwon": {
+      "mode": "EXPLORE",
+      "max_batch": 3,
+      "rest_min": 240,
+      "consecutive_clean_sessions": 0,
+      "fail_point": null,
+      "fail_count_at_point": 0,
+      "safe_point": null,
+      "current_session_count": 0,
+      "rest_until": null,
+      "last_result": "shadow_hold frequent; conservative start"
+    },
+    "yt:songjiyong": {
+      "mode": "EXPLORE",
+      "max_batch": 6,
+      "rest_min": 180,
+      "consecutive_clean_sessions": 0,
+      "fail_point": null,
+      "fail_count_at_point": 0,
+      "safe_point": null,
+      "current_session_count": 0,
+      "rest_until": null,
+      "last_result": "12/24 8건 통과 이력"
+    },
+    "yt:choiyoungran": {
+      "mode": "EXPLORE",
+      "max_batch": 6,
+      "rest_min": 180,
+      "consecutive_clean_sessions": 0,
+      "fail_point": null,
+      "fail_count_at_point": 0,
+      "safe_point": null,
+      "current_session_count": 0,
+      "rest_until": null,
+      "last_result": "12/24 8건 통과 이력"
+    },
+    "yt:songeunyoung": {
+      "mode": "EXPLORE",
+      "max_batch": 6,
+      "rest_min": 180,
+      "consecutive_clean_sessions": 0,
+      "fail_point": null,
+      "fail_count_at_point": 0,
+      "safe_point": null,
+      "current_session_count": 0,
+      "rest_until": null,
+      "last_result": "12/24 8건 통과 이력"
+    }
+  }
+}
