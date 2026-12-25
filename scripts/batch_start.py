@@ -40,10 +40,15 @@ def main():
         print(json.dumps(out, ensure_ascii=False))
         return 1
 
-    if args.key:
+    if args.key or args.url:
         pf_path = os.path.join(SCRIPTS_DIR, "preflight_check.py")
         if os.path.exists(pf_path):
-            pf = run([sys.executable, pf_path, args.key])
+            pf_cmd = [sys.executable, pf_path]
+            if args.key:
+                pf_cmd += ["--key", args.key]
+            if args.url:
+                pf_cmd += ["--url", args.url]
+            pf = run(pf_cmd)
             out["steps"]["preflight_check"] = {"rc": pf.returncode, "msg": (pf.stdout or pf.stderr).strip()[:300]}
             if pf.returncode != 0:
                 out["reason"] = "preflight_blocked"

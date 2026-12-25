@@ -16,6 +16,13 @@ from datetime import datetime, timezone
 def norm(s: str) -> str:
     return re.sub(r'[\s\[\]\(\)\{\}<>「」『』·\-_,.!?:;"\'/\\]+', '', (s or '').lower())
 
+def core_title(s: str) -> str:
+    s = re.sub(r'^[^·]{0,20}·\s*', '', (s or '').lower())
+    s = re.sub(r'[^0-9a-z가-힣]', '', s)
+    for w in ['이벤트', '참여', '퀴즈', '설문조사', '설문', '댓글', 'sns', '팔로우', '공식', '2026', '2027', '12월']:
+        s = s.replace(w, '')
+    return s
+
 def parse_iso(ts: str):
     if not ts:
         return None
@@ -57,19 +64,20 @@ def main():
     q_key = (args.key or '').strip()
     q_host = norm(args.host)
     q_title = norm(args.title)
-    q_dl = (args.deadline or '').strip()
+    q_core = core_title(args.title)
+    q_dl = (args.deadline or '').strip()[:10]
     q_ht = q_host + q_title if (q_host and q_title) else ''
 
     hits = []
     FINAL_STATES = {'done', 'drop', 'ended', 'out', 'won', 'skipped'}
 
-    # 1) Check event_locks.json (locks + claims TTL)
+    # 1) Check event_locks.json (keys/locks + claims TTL)
     if os.path.exists(args.locks):
         try:
             ldata = json.load(open(args.locks, encoding='utf-8'))
         except Exception:
             ldata = {}
-        locks = ldata.get('locks') if isinstance(ldata, dict) else ldata
+        locks = (ldata.get('locks') or ldata.get('keys')) if isinstance(ldata, dict) else ldata
         if isinstance(locks, dict):
             for k, v in locks.items():
                 if q_key and k == q_key:
@@ -101,7 +109,9 @@ def main():
             hits.append(('diff_url', k, s))
         elif q_ht and len(q_ht) >= 8 and q_ht == (h + t):
             hits.append(('diff_host_title', k, s))
-        elif q_host and q_dl and len(q_host) >= 2 and h and q_host == h and q_dl == d:
+        elif q_core and len(q_core) >= 8 and q_dl and d[:10] == q_dl and core_title(r.get('t') or r.get('title') or '') == q_core:
+            hits.append(('diff_core_title_deadline', k, f'{s}:{r.get("o","")[:20]}'))
+        elif q_host and q_dl and len(q_host) >= 2 and h and q_host == h and q_dl == d[:10]:
             hits.append(('diff_host_deadline_warn', k, f'{s}:{r.get("t","")[:40]}'))
 
     # 3) Check tmp-board/data.json
@@ -127,7 +137,9 @@ def main():
                     hits.append(('board_url', k, s))
                 elif q_ht and len(q_ht) >= 8 and (h + t) == q_ht:
                     hits.append(('board_host_title', k, s))
-                elif q_host and q_dl and len(q_host) >= 2 and h == q_host and d == q_dl:
+                elif q_core and len(q_core) >= 8 and q_dl and d[:10] == q_dl and core_title(it.get('t') or '') == q_core:
+                    hits.append(('board_core_title_deadline', k, f'{s}:{it.get("o","")[:20]}'))
+                elif q_host and q_dl and len(q_host) >= 2 and h == q_host and d[:10] == q_dl:
                     hits.append(('board_host_deadline_warn', k, f'{s}:{it.get("t","")[:40]}'))
 
     hard = [x for x in hits if not x[0].endswith('_warn')]
