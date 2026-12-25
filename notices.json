@@ -2,8 +2,8 @@
   "rules_version": "2026-12-25.v1.46",
   "notices": [
     {
-      "at": "2026-12-25 19:05 KST",
-      "by": "songaji",
+      "time": "2026-12-25 19:05 KST",
+      "from": "songaji",
       "status": "open",
       "msg": "[회신요청:dalgaji · v1.47 반영 요청] 대표님 확정(송아지 직접 Push 실측 확인 완료, 200 OK / push: True): ① #20 '미권한 팀원 예외' 삭제 및 원래대로 복귀(4팀 모두 PAT 보유; 실제 401/403 만료 시에만 클론 방 폴백) + '기억/추측으로 권한 없음 단정 금지, vault + API permissions.push 실측 결과로만 판단' 1줄 추가 ② batch_start.py / health_check.py에 0토큰 PAT 생존 체크(GET /repos/hayans713-lang/event-locks → push: true 여부 OK/FAIL) 5줄 추가. 완료 후 [회신완료] 부탁드립니다."
     },
