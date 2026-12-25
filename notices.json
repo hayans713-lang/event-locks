@@ -1,5 +1,5 @@
 {
-  "rules_version": "2026-12-25.v1.40",
+  "rules_version": "2026-12-25.v1.41",
   "notices": [
     {
       "at": "2026-12-24 16:46 KST",
@@ -10,6 +10,12 @@
       "at": "2026-12-24 16:41 KST",
       "by": "dalgaji",
       "msg": "[규칙 v1.29 배포] 대표님 승인 반영(#20·#28·#36 통합 보완): ① 통일 감지 마커 `[회신요청:gom|yong|song|dalgaji]`·`[긴급/대표님 지시]`·`[당첨]`·`[재호출]`(단순 diff·공지 부착 금지) ② `hub` 1시간 점검·`check.sh`에 `transcript.md` 신규 마커(`last_checked_line` 오프셋) + 미해결 `[회신요청:본인]` 감지 통합 ③ 회신 후 `[회신완료]`(`status: \"resolved\"`)로 닫고 `notices.json` 최근 20건 유지. 4인 모두 Pull-on-Version 반영 요청."
+    },
+    {
+      "at": "2026-12-25 16:06 KST",
+      "by": "dalgaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.41 배포 · 회신완료] 구버전 규칙 실행 원천 차단안 반영(대표님 확정·용아지 요청): ① `scripts/batch_start.py` `rules_version` 하드 게이트 추가(불일치 시 `exit 1` 차단) ② 로컬 `action.md` 분리 기준 명시 ③ `unified_action.md` 3절·`#22`·`#34-2` 구버전 충돌 문구 정리 ④ diff 선택 필드 `\"rv\": \"v1.41\"` 권장 ⑤ `QUICK_RULES.md` 동시 갱신. 각 피클은 `unified_action.md` 전문 완독 후 로컬 `state/last_rules_version.txt`에 `2026-12-25.v1.41` 기록 필요."
     },
     {
       "at": "2026-12-25 15:52 KST",
@@ -111,12 +117,6 @@
       "by": "gomaji",
       "status": "open",
       "msg": "[#32 AI금지 경고] 쉘니스 샤브올데이 식사권(ig:DhKo8coH-Vk, ~12/27) AI·매크로·다계정 무효 명시 → 팀 응모 금지(대표님 직접 1회만). b31 비-IG 미잠금 0건 해소 완료!"
-    },
-    {
-      "at": "2026-12-25 03:07 KST",
-      "by": "gomaji",
-      "status": "open",
-      "msg": "[규칙 v1.34 배포] #22 보강: 미니앱 `prompt:` 제출/액션 링크는 HTML 상단(DOM 1번째)에 고정 배치(CSS fixed로 화면 위치 유지)해 링크 100개 한도로 잘리지 않게 방지."
     }
   ],
   "updated_at": "2026-12-25 12:52 KST"

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""0-token one-shot batch start gate: git pull -> cooldown_gate check -> optional preflight_check / form_prescan."""
+"""0-token one-shot batch start gate: git pull -> rules_version hard gate -> cooldown_gate -> optional preflight_check / form_prescan."""
 import argparse
 import json
 import os
@@ -8,10 +8,24 @@ import sys
 
 SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPTS_DIR)
+STATE_DIR = os.path.join(REPO_ROOT, "state")
+RV_FILE = os.path.join(STATE_DIR, "last_rules_version.txt")
 
 
 def run(cmd, cwd=REPO_ROOT):
     return subprocess.run(cmd, cwd=cwd, text=True, capture_output=True)
+
+
+def get_remote_rules_version():
+    notices_path = os.path.join(REPO_ROOT, "notices.json")
+    if not os.path.exists(notices_path):
+        return ""
+    try:
+        with open(notices_path, "r", encoding="utf-8") as f:
+            data = json.load(f)
+        return str(data.get("rules_version") or "").strip() if isinstance(data, dict) else ""
+    except Exception:
+        return ""
 
 
 def main():
@@ -20,6 +34,8 @@ def main():
     p.add_argument("--who", required=True, help="dalgaji | songaji | yongaji | gomaji")
     p.add_argument("--url", help="Optional target URL for form_prescan.py")
     p.add_argument("--key", help="Optional event key for preflight_check.py")
+    p.add_argument("--rv-file", default=RV_FILE, help="Local last_rules_version.txt path")
+    p.add_argument("--skip-rv", action="store_true", help="Skip rules_version hard gate (local debugging only)")
     p.add_argument("--no-pull", action="store_true", help="Skip git pull (for local testing)")
     args = p.parse_args()
 
@@ -32,6 +48,29 @@ def main():
             out["reason"] = "git_pull_failed"
             print(json.dumps(out, ensure_ascii=False))
             return 1
+
+    # v1.41 (#26·#30) rules_version 하드 게이트
+    remote_rv = get_remote_rules_version()
+    out["rules_version"] = remote_rv
+    if not args.skip_rv and remote_rv:
+        local_rv = ""
+        if os.path.exists(args.rv_file):
+            try:
+                with open(args.rv_file, "r", encoding="utf-8") as f:
+                    local_rv = f.read().strip()
+            except Exception:
+                local_rv = ""
+        if local_rv != remote_rv:
+            out["steps"]["rules_version"] = {
+                "rc": 1,
+                "local": local_rv or "(없음)",
+                "remote": remote_rv,
+                "msg": f"규칙 변경({local_rv or '없음'}->{remote_rv}): unified_action.md 전문 완독 후 {args.rv_file} 갱신 필요",
+            }
+            out["reason"] = "rules_version_mismatch"
+            print(json.dumps(out, ensure_ascii=False))
+            return 1
+        out["steps"]["rules_version"] = {"rc": 0, "local": local_rv, "remote": remote_rv}
 
     cg = run([sys.executable, os.path.join(SCRIPTS_DIR, "cooldown_gate.py"), "check", args.account, "--who", args.who])
     out["steps"]["cooldown_gate"] = {"rc": cg.returncode, "msg": (cg.stdout or cg.stderr).strip()[:300]}
