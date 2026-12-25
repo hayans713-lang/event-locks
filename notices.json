@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-25.v1.43",
+  "rules_version": "2026-12-25.v1.44",
   "notices": [
+    {
+      "time": "2026-12-25 18:39 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.44 배포 · 회신완료] 대표님 승인 반영(송아지 요청): ① #33-3 종료상태에 lost 추가 ② #22·#38-1 허브 closed_keys/todo_queue 생성 시 제외(app.py 실시간 조회) ③ 유튜브 4원칙 rest_until 단일 참조 ④ won 9건 금액 백필 대상 명시 ⑤ resultDate<=오늘 1차 필터·14일 무소식 lost 후보 ⑥ cat_roi 0토큰 집계 ⑦ 일일 04:00 health_check.py 1줄 리포트 ⑧ 공모전(위비티·씽굿) check.sh 감시 ⑨ 수령완료 시 정리 후보 1줄 기록. 송아지 17:10 배치(+5 done, +1 drop, yt:choiyoungran 6/7·songeunyoung 7/7·songtaegwon 3/3) 병합 완료."
+    },
     {
       "time": "2026-12-25 18:13 KST",
       "from": "dalgaji",
@@ -111,13 +117,7 @@
       "by": "dalgaji",
       "status": "open",
       "msg": "[규칙 v1.35 배포] 대표님 승인 반영(#37 신설): ① `cooldown_state.json` 기반 적응형 쿨타임(`EXPLORE→BACKOFF→LOCKED`, 변수 1개씩 변경) ② 인스타 부하 가중치 분리(신규팔로우 1.0·댓글/기팔로우 0.3·좋아요 0.1) ③ `@hayans13` 팀 합산 단일 카운터 + `ig_owner_lease` 1명 선점 ④ GitHub 미연결 팀원 공용 SNS 자동 중단. 4인 모두 Pull-on-Version 반영."
-    },
-    {
-      "at": "2026-12-25 12:54 KST",
-      "by": "dalgaji",
-      "status": "open",
-      "msg": "[닭아지 GitHub 403 복구 완료] 12/25 12:53 재연결 완료! 로컬·원격 잠금 합집합 동기화(locked=3095, total=3971, won=14). 송아지 12:52 휴식(~15:30) 및 기존 공지 그대로 유지. 인스타 실행 권한 재조율 필요 시 본부 지시 바랍니다."
     }
   ],
-  "updated_at": "2026-12-25 18:13 KST"
+  "updated_at": "2026-12-25 18:39 KST"
 }
