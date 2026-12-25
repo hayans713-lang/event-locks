@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-25 20:09 KST",
+  "updated_at": "2026-12-25 20:38 KST",
   "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": null,
@@ -54,13 +54,13 @@
       "mode": "EXPLORE",
       "max_batch": 7,
       "rest_min": 180,
-      "consecutive_clean_sessions": 0,
+      "consecutive_clean_sessions": 1,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 0,
+      "current_session_count": 5,
       "rest_until": null,
-      "last_result": "OK by gomaji(16:38 gubeune → 7) + songaji(16:45 mpb → 8/7, clean)",
+      "last_result": "OK by gomaji at 12/25 20:38 (+f=0/+b=5/+s=0.0)",
       "current_session_new_follow": 0,
       "current_session_score": 0.0
     },
