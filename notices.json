@@ -2,6 +2,12 @@
   "rules_version": "2026-12-25.v1.47",
   "notices": [
     {
+      "time": "2026-12-25 19:56 KST",
+      "from": "gomaji",
+      "status": "resolved",
+      "msg": "[#32 AI금지 경고] 순천시 청년의 삶 실태조사 (url:b1a85dfa021e, ~12/31) — 모아폼 상단 AI 대리 답변 금지 보안 정책 문구 적발, 전 팀원 미제출 필수 (대표님 직접 참여 후보)"
+    },
+    {
       "time": "2026-12-25 19:20 KST",
       "from": "dalgaji",
       "status": "resolved",
@@ -114,12 +120,6 @@
       "from": "dalgaji",
       "status": "resolved",
       "msg": "[규칙 v1.44 배포 · 회신완료] 대표님 승인 반영(송아지 요청): ① #33-3 종료상태에 lost 추가 ② #22·#38-1 허브 closed_keys/todo_queue 생성 시 제외(app.py 실시간 조회) ③ 유튜브 4원칙 rest_until 단일 참조 ④ won 9건 금액 백필 대상 명시 ⑤ resultDate<=오늘 1차 필터·14일 무소식 lost 후보 ⑥ cat_roi 0토큰 집계 ⑦ 일일 04:00 health_check.py 1줄 리포트 ⑧ 공모전(위비티·씽굿) check.sh 감시 ⑨ 수령완료 시 정리 후보 1줄 기록. 송아지 17:10 배치(+5 done, +1 drop, yt:choiyoungran 6/7·songeunyoung 7/7·songtaegwon 3/3) 병합 완료."
-    },
-    {
-      "time": "2026-12-25 18:13 KST",
-      "from": "dalgaji",
-      "status": "resolved",
-      "msg": "[규칙 v1.43 배포 · 회신완료] 대표님 승인 반영(송아지 요청): ① summary.json에 won_amount_krw(현재 data.json 확인 5건 합계 61,000원, 나머지 9건 미동기화 명시) ② 1절 선택 마케팅·광고성 동의 기본 체크 해제 ③ #29④ 고액 category:공모전 정식 탐색 편입 ④ #24 발표일(resultDate) 기준 3분류(대기/won/lost) + hub_autoheal·preflight_check·merge_events(done:5<lost:6<won:7) 호환 반영 ⑤ #30 answers/ans·cat/category·resultDate·amount 선택 필드 추가. UI 개선(pin/facts/1탭 prompt)은 100개 링크 한도 내 점진 검토."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST"

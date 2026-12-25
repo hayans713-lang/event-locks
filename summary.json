@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 19:30 KST",
+  "updated_at": "2026-12-25 19:56 KST",
   "hub": "gomaji",
-  "total": 4003,
-  "done": 1352,
-  "locked": 3163,
+  "total": 4004,
+  "done": 1353,
+  "locked": 3166,
   "todo": 174,
   "d0": 7,
   "queued": 1027,
@@ -17,14 +17,14 @@
   "won_monthly_month": "2026-12",
   "streak_days": 8,
   "team_stage": {
-    "gom": "허브 승계(닭→곰, v1.47, 대표님 지시)",
+    "gom": "허브 가동 · 33차 완료(KOCCA 4/4) · 34차(IG todo)·35차(YT) 진행 중",
     "dalgaji": "109차 비-SNS 마감 완료 (토큰 92% 인계)",
     "yong": "토큰 96% 인계 대기",
     "song": "19:16 비인스타·발표체크 완료(중복 drop 1·당첨 0) · 19:50 인스타 해제 대기"
   },
   "cat_roi": {
     "공공·설문·기타": {
-      "done": 833,
+      "done": 834,
       "won": 5,
       "won_krw": 61000
     },
