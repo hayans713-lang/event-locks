@@ -1,8 +1,8 @@
 {
-  "updated_at": "2026-12-25 19:56 KST",
+  "updated_at": "2026-12-25 20:09 KST",
   "hub": "gomaji",
   "total": 4004,
-  "done": 1353,
+  "done": 1359,
   "locked": 3166,
   "todo": 174,
   "d0": 7,
@@ -17,7 +17,7 @@
   "won_monthly_month": "2026-12",
   "streak_days": 8,
   "team_stage": {
-    "gom": "허브 가동 · 33차 완료(KOCCA 4/4) · 34차(IG todo)·35차(YT) 진행 중",
+    "gom": "허브 · 34차 IG todo 6건 완료(제한 0회, 휴식 180분) · 35차 YT 진행 중",
     "dalgaji": "109차 비-SNS 마감 완료 (토큰 92% 인계)",
     "yong": "토큰 96% 인계 대기",
     "song": "19:16 비인스타·발표체크 완료(중복 drop 1·당첨 0) · 19:50 인스타 해제 대기"
@@ -29,7 +29,7 @@
       "won_krw": 61000
     },
     "인스타": {
-      "done": 262,
+      "done": 268,
       "won": 0,
       "won_krw": 0
     },
