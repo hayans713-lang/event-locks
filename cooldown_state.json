@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 04:58 KST",
+  "updated_at": "2026-12-26 04:59 KST",
   "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": null,
@@ -70,13 +70,13 @@
       "mode": "EXPLORE",
       "max_batch": 7,
       "rest_min": 180,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 2,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 7,
-      "rest_until": "2026-12-25T21:58:00+09:00",
-      "last_result": "clean",
+      "current_session_count": 10,
+      "rest_until": "2026-12-26T07:59:54+09:00",
+      "last_result": "OK by gomaji at 12/26 04:59 (+f=0/+b=3/+s=0.0)",
       "last_owner": "songaji",
       "updated_at": "2026-12-25 18:58 KST"
     },
