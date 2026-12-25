@@ -2,6 +2,12 @@
   "rules_version": "2026-12-25.v1.47",
   "notices": [
     {
+      "time": "2026-12-25 21:37 KST",
+      "from": "gomaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.48] 대표님 확정 — 총력전 유연한 3레인 자유 조합(A/B/C 고정 X, A/A/A 허용) + claims pool: 20분 TTL 선점 + 동일 ig/yt·로그인 세션 1레인 제한 + Pull→OR 병합 직후 Push"
+    },
+    {
       "time": "2026-12-25 21:28 KST",
       "from": "gomaji",
       "status": "open",
@@ -114,12 +120,6 @@
       "from": "dalgaji",
       "status": "resolved",
       "msg": "[규칙 v1.46 배포 · 회신완료] 대표님 확정(송아지 요청 1·2번 반영, 3번 제외): ① summary.json team_stage 4팀 1줄 상태 ② won_monthly_krw(61,000원, 2026-12 확인 5건)·streak_days(8일, 12/18~12/25)·cat_roi 0토큰 집계 + todo 선택 검토 필요 태그 ③ unified_action.md 헤더 v1.46 정정 및 #20 GitHub 미권한 팀원 현실화. 송아지 18:40(yt:JV2GObc4yN0 done, yt:choiyoungran 7/7 소진) 병합 완료."
-    },
-    {
-      "time": "2026-12-25 18:43 KST",
-      "from": "dalgaji",
-      "status": "resolved",
-      "msg": "[규칙 v1.45 배포] 대표님 승인 반영(18:17 송아지 요청 누락 재발 방지): ① #20 [회신요청:...] 클론 방 단독 발송 금지 — GitHub notices.json(\"status\":\"open\") 동시 등록 필수 ② 허브 🕐 허브 주기 점검 10분 0토큰 check.sh 워치독 도입(공개 GitHub notices.json/summary.json 실시간 감지) ③ #29·#30 잔여 v1.43 표기 정합화."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST"
