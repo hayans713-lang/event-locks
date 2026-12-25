@@ -38,6 +38,25 @@ def save_state(path, state):
         f.write("\n")
 
 
+def maybe_release_expired_lease(path, state, now):
+    lease = state.get("ig_owner_lease", {})
+    owner = lease.get("owner")
+    exp = parse_iso(lease.get("expires_at"))
+    if owner and exp and exp <= now:
+        state["ig_owner_lease"] = {
+            "owner": None,
+            "expires_at": None,
+            "note": f"auto-released expired lease ({owner} expired {exp.isoformat()})",
+        }
+        # Clean legacy duplicate field if present
+        ig_acc = state.get("accounts", {}).get("ig:@hayans13")
+        if isinstance(ig_acc, dict) and "current_session_follows" in ig_acc:
+            ig_acc.pop("current_session_follows", None)
+        save_state(path, state)
+        return True
+    return False
+
+
 def check_cmd(args):
     state = load_state(args.file)
     acc = state.get("accounts", {}).get(args.account)
@@ -46,6 +65,7 @@ def check_cmd(args):
         return 1
 
     now = now_kst()
+    auto_released = maybe_release_expired_lease(args.file, state, now)
     rest_until = parse_iso(acc.get("rest_until"))
     if rest_until and rest_until > now:
         mins = int((rest_until - now).total_seconds() // 60)
@@ -71,6 +91,7 @@ def check_cmd(args):
                 "max_batch": acc.get("max_batch"),
                 "max_score": acc.get("max_score"),
                 "rest_min": acc.get("rest_min"),
+                "lease_auto_released": auto_released,
             },
             ensure_ascii=False,
         )
@@ -93,6 +114,7 @@ def claim_cmd(args):
     new_exp = now + datetime.timedelta(minutes=args.minutes)
     acc = state.get("accounts", {}).get(args.account)
     if acc:
+        acc.pop("current_session_follows", None)
         rest_until = parse_iso(acc.get("rest_until"))
         if rest_until and rest_until <= now:
             acc["current_session_new_follow"] = 0
