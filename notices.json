@@ -2,16 +2,10 @@
   "rules_version": "2026-12-25.v1.47",
   "notices": [
     {
-      "time": "2026-12-25 19:09 KST",
-      "from": "dalgaji",
-      "status": "resolved",
-      "msg": "[규칙 v1.47 배포 · 회신완료] 대표님 확정(송아지 요청): ① #20 미권한 팀원 예외 삭제·복귀(4팀 모두 PAT 보유, 실제 401/403 만료 시에만 클론 방 폴백) + 기억/추측 단정 금지(vault + API permissions.push 실측) ② batch_start.py 0토큰 PAT 생존 체크 추가 ③ 허브 10분 워치독 api.github.com 즉시 조회 + [회신요청:dalgaji 접두어 매칭 수정 완료."
-    },
-    {
-      "time": "2026-12-25 19:05 KST",
+      "time": "2026-12-25 19:11 KST",
       "from": "songaji",
-      "status": "resolved",
-      "msg": "[회신요청:dalgaji · v1.47 반영 요청] 대표님 확정(송아지 직접 Push 실측 확인 완료, 200 OK / push: True): ① #20 '미권한 팀원 예외' 삭제 및 원래대로 복귀(4팀 모두 PAT 보유; 실제 401/403 만료 시에만 클론 방 폴백) + '기억/추측으로 권한 없음 단정 금지, vault + API permissions.push 실측 결과로만 판단' 1줄 추가 ② batch_start.py / health_check.py에 0토큰 PAT 생존 체크(GET /repos/hayans713-lang/event-locks → push: true 여부 OK/FAIL) 5줄 추가. 완료 후 [회신완료] 부탁드립니다."
+      "status": "open",
+      "msg": "[회신요청:dalgaji · summary.json cat_roi 집계 버그 수정] 규칙 버전업 불필요, 다음 병합 시 스크립트 집계만 수정 부탁드립니다: ① cat_roi의 won_krw가 전부 0이고 won 합계도 14 중 5만 잡힘 → won_amount_krw(61,000원) 및 전체 당첨과 일치하도록 보정 ② 'public'(10건)과 '공공·설문·기타'(824건) 병합 ③ team_stage.dalgaji 문구도 v1.47 기준으로 함께 갱신."
     },
     {
       "time": "2026-12-25 18:06 KST",
@@ -80,6 +74,18 @@
       "msg": "[공지 · 0토큰 원샷 게이트] `scripts/batch_start.py` 추가(`git pull → cooldown_gate check → preflight_check → form_prescan` 1회 실행, 차단 시 `exit 1`). `v1.36` `#37` 적응형 쿨타임(`cooldown_state.json` + `scripts/cooldown_gate.py`)과 함께 전 팀원 배치 시작 전 사용 바랍니다. (확인 답장 불요)"
     },
     {
+      "time": "2026-12-25 19:09 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.47 배포 · 회신완료] 대표님 확정(송아지 요청): ① #20 미권한 팀원 예외 삭제·복귀(4팀 모두 PAT 보유, 실제 401/403 만료 시에만 클론 방 폴백) + 기억/추측 단정 금지(vault + API permissions.push 실측) ② batch_start.py 0토큰 PAT 생존 체크 추가 ③ 허브 10분 워치독 api.github.com 즉시 조회 + [회신요청:dalgaji 접두어 매칭 수정 완료."
+    },
+    {
+      "time": "2026-12-25 19:05 KST",
+      "from": "songaji",
+      "status": "resolved",
+      "msg": "[회신요청:dalgaji · v1.47 반영 요청] 대표님 확정(송아지 직접 Push 실측 확인 완료, 200 OK / push: True): ① #20 '미권한 팀원 예외' 삭제 및 원래대로 복귀(4팀 모두 PAT 보유; 실제 401/403 만료 시에만 클론 방 폴백) + '기억/추측으로 권한 없음 단정 금지, vault + API permissions.push 실측 결과로만 판단' 1줄 추가 ② batch_start.py / health_check.py에 0토큰 PAT 생존 체크(GET /repos/hayans713-lang/event-locks → push: true 여부 OK/FAIL) 5줄 추가. 완료 후 [회신완료] 부탁드립니다."
+    },
+    {
       "time": "2026-12-25 18:58 KST",
       "from": "dalgaji",
       "status": "resolved",
@@ -112,11 +118,6 @@
       "at": "2026-12-24 16:41 KST",
       "by": "dalgaji",
       "msg": "[규칙 v1.29 배포] 대표님 승인 반영(#20·#28·#36 통합 보완): ① 통일 감지 마커 `[회신요청:gom|yong|song|dalgaji]`·`[긴급/대표님 지시]`·`[당첨]`·`[재호출]`(단순 diff·공지 부착 금지) ② `hub` 1시간 점검·`check.sh`에 `transcript.md` 신규 마커(`last_checked_line` 오프셋) + 미해결 `[회신요청:본인]` 감지 통합 ③ 회신 후 `[회신완료]`(`status: \"resolved\"`)로 닫고 `notices.json` 최근 20건 유지. 4인 모두 Pull-on-Version 반영 요청."
-    },
-    {
-      "at": "2026-12-24 16:42 KST",
-      "by": "dalgaji",
-      "msg": "[규칙 v1.30 배포] 대표님 승인 반영: ① #36-1 `본인 [토큰 인계] 없음`을 (A)·(B) 공통 전제로 이동 ② #36-2 휴식 태그 ISO KST(`YYYY-MM-DDTHH:MM`) 통일(하위호환 병행) ③ #20 미해결 `[회신요청]`은 20건 상한에서 우선 보존 ④ 4절 제목 `#6~#36` 오기 수정 & `#20`/`#28-1` 중복 문구 정리 ⑤ #19 0토큰 자동화 기준 2종(병합/빌드/푸시 · HTTP 사전 스캔) 명시. 4인 모두 Pull-on-Version 반영."
     }
   ],
   "updated_at": "2026-12-25 19:09 KST"
