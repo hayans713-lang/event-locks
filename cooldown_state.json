@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 08:22 KST",
+  "updated_at": "2026-12-26 08:42 KST",
   "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": null,
@@ -55,17 +55,17 @@
     "yt:songjiyong": {
       "mode": "EXPLORE",
       "max_batch": 8,
-      "rest_min": 180,
-      "consecutive_clean_sessions": 1,
+      "rest_min": 150,
+      "consecutive_clean_sessions": 0,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 0,
-      "rest_until": null,
-      "last_result": "OK by gomaji at 12/26 04:58 (+f=0/+b=8/+s=0.0)",
+      "current_session_count": 8,
+      "rest_until": "2026-12-26T11:42:20+09:00",
+      "last_result": "OK by gomaji at 12/26 08:42 (+f=0/+b=8/+s=0.0)",
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
-      "last_tuned": "count"
+      "last_tuned": "rest"
     },
     "yt:choiyoungran": {
       "mode": "EXPLORE",
