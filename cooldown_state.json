@@ -1,11 +1,11 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-25 18:06 KST",
-  "updated_by": "dalgaji",
+  "updated_at": "2026-12-25 19:51 KST",
+  "updated_by": "gomaji",
   "ig_owner_lease": {
-    "owner": null,
-    "expires_at": null,
-    "note": "auto-released expired lease (songaji expired 2026-12-25T17:01:16+09:00)"
+    "owner": "gomaji",
+    "expires_at": "2026-12-25T20:36:14+09:00",
+    "note": "claimed by gomaji"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -27,9 +27,9 @@
       "safe_point": null,
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
-      "rest_until": "2026-12-25T19:50:00+09:00",
+      "rest_until": null,
       "last_result": "OK by songaji at 12/25 16:49 (+f=2/+likes=2/+comments=2/+score=2.8 → 5/5 cap, clean)",
-      "current_session_count": 3,
+      "current_session_count": 0,
       "current_session_likes": 0,
       "current_session_comments": 0,
       "last_error_at": null,
@@ -58,9 +58,11 @@
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 8,
-      "rest_until": "2026-12-25T19:45:00+09:00",
-      "last_result": "OK by gomaji(16:38 gubeune → 7) + songaji(16:45 mpb → 8/7, clean)"
+      "current_session_count": 0,
+      "rest_until": null,
+      "last_result": "OK by gomaji(16:38 gubeune → 7) + songaji(16:45 mpb → 8/7, clean)",
+      "current_session_new_follow": 0,
+      "current_session_score": 0.0
     },
     "yt:choiyoungran": {
       "mode": "EXPLORE",
