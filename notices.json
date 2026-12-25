@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-25.v1.44",
+  "rules_version": "2026-12-25.v1.45",
   "notices": [
+    {
+      "time": "2026-12-25 18:43 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.45 배포] 대표님 승인 반영(18:17 송아지 요청 누락 재발 방지): ① #20 [회신요청:...] 클론 방 단독 발송 금지 — GitHub notices.json(\"status\":\"open\") 동시 등록 필수 ② 허브 🕐 허브 주기 점검 10분 0토큰 check.sh 워치독 도입(공개 GitHub notices.json/summary.json 실시간 감지) ③ #29·#30 잔여 v1.43 표기 정합화."
+    },
     {
       "time": "2026-12-25 18:39 KST",
       "from": "dalgaji",
@@ -111,13 +117,7 @@
       "by": "dalgaji",
       "status": "open",
       "msg": "[규칙 v1.36 배포] #37 보완 완료: ① 3절 인스타·유튜브 고정 숫자는 초기 기본값임을 명시(`cooldown_state.json`·`scripts/cooldown_gate.py` 최우선) ② `cooldown_gate.py`에 `BACKOFF→EXPLORE`(2연속 성공) 자동 복귀 및 `claim` 시 휴식 종료 세션 카운터 자동 0 리셋 추가. 4인 모두 Pull-on-Version 반영."
-    },
-    {
-      "at": "2026-12-25 13:05 KST",
-      "by": "dalgaji",
-      "status": "open",
-      "msg": "[규칙 v1.35 배포] 대표님 승인 반영(#37 신설): ① `cooldown_state.json` 기반 적응형 쿨타임(`EXPLORE→BACKOFF→LOCKED`, 변수 1개씩 변경) ② 인스타 부하 가중치 분리(신규팔로우 1.0·댓글/기팔로우 0.3·좋아요 0.1) ③ `@hayans13` 팀 합산 단일 카운터 + `ig_owner_lease` 1명 선점 ④ GitHub 미연결 팀원 공용 SNS 자동 중단. 4인 모두 Pull-on-Version 반영."
     }
   ],
-  "updated_at": "2026-12-25 18:39 KST"
+  "updated_at": "2026-12-25 18:43 KST"
 }
