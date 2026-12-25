@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 04:08 KST",
+  "updated_at": "2026-12-26T04:32:37+09:00",
   "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": "gomaji",
@@ -40,15 +40,16 @@
       "mode": "EXPLORE",
       "max_batch": 3,
       "rest_min": 240,
-      "consecutive_clean_sessions": 0,
+      "consecutive_clean_sessions": 1,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 3,
-      "rest_until": "2026-12-25T22:39:00+09:00",
-      "last_result": "clean",
+      "rest_until": "2026-12-26T08:28:40+09:00",
+      "last_result": "OK by dalgaji b110 (+b=3, F5 pass)",
       "last_owner": "songaji",
-      "updated_at": "2026-12-25 18:39 KST"
+      "updated_at": "2026-12-26T04:32:37+09:00",
+      "updated_by": "dalgaji"
     },
     "yt:songjiyong": {
       "mode": "EXPLORE",
