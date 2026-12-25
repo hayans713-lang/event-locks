@@ -1,7 +1,7 @@
 {
   "version": "2026-12-25.v1.35",
-  "updated_at": "2026-12-25 16:39 KST",
-  "updated_by": "songaji",
+  "updated_at": "2026-12-25 16:48 KST",
+  "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": "songaji",
     "expires_at": "2026-12-25T17:01:16+09:00",
@@ -57,9 +57,9 @@
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 6,
+      "current_session_count": 7,
       "rest_until": null,
-      "last_result": "OK by yongaji at 12/25 14:29 (+f=0/+b=2/+s=0.0)"
+      "last_result": "OK by gomaji at 12/25 16:38 (+1 gubeune YT, 7/7 cap)"
     },
     "yt:choiyoungran": {
       "mode": "EXPLORE",
