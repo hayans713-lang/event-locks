@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 13:53 KST",
-  "total": 3975,
-  "locked": 3104,
+  "updated_at": "2026-12-25 14:18 KST",
+  "total": 3977,
+  "locked": 3106,
   "keys": [
     "googleform:1FAIpQLSc2dyD9TGRw6r-q5XXY4wgVqrWFwDh3ayo19sPBkJL2U1yWpg",
     "googleform:1FAIpQLSc36Wp78ZJmuitG7Mxuy4B_lWBNl07c-3XOJToxWrxwUCpvmg",
@@ -1479,6 +1479,7 @@
     "naverform:Cv1SUQoBHG9",
     "naverform:D05BfpwwNkM",
     "naverform:D1AUxGjLdeP",
+    "naverform:D25PZOD6WD3",
     "naverform:DBV2QqTCAOi",
     "naverform:DHOpz862wgG",
     "naverform:DIvR3oZUrIK",
@@ -1586,6 +1587,7 @@
     "naverform:JrXZLp8092S",
     "naverform:JwRc40jOXhC",
     "naverform:Jwm6rW3zzvJ",
+    "naverform:K2yehtXILkv",
     "naverform:K4RYr2CuQvV",
     "naverform:K4liT8zzC51",
     "naverform:KAE44iVO1pG",
@@ -3109,5 +3111,5 @@
     "yt:zkE5DiLDypo"
   ],
   "claims": {},
-  "count": 3104
+  "count": 3106
 }
