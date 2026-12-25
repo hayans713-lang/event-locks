@@ -1,11 +1,11 @@
 {
   "version": "2026-12-25.v1.35",
-  "updated_at": "2026-12-25 16:12 KST",
+  "updated_at": "2026-12-25 16:15 KST",
   "updated_by": "yongaji",
   "ig_owner_lease": {
-    "owner": "yongaji",
-    "expires_at": "2026-12-25T16:42:15+09:00",
-    "note": "claimed by yongaji"
+    "owner": "songaji",
+    "expires_at": "2026-12-25T17:15:05+09:00",
+    "note": "156차 0액션 취소 후 송아지 단독 인스타 실행에 즉시 반환 (16:15 KST)"
   },
   "weights": {
     "ig_new_follow": 1.0,
