@@ -1,7 +1,7 @@
 {
-  "updated_at": "2026-12-25 13:40 KST",
-  "total": 3971,
-  "locked": 3099,
+  "updated_at": "2026-12-25 13:53 KST",
+  "total": 3975,
+  "locked": 3104,
   "keys": [
     "googleform:1FAIpQLSc2dyD9TGRw6r-q5XXY4wgVqrWFwDh3ayo19sPBkJL2U1yWpg",
     "googleform:1FAIpQLSc36Wp78ZJmuitG7Mxuy4B_lWBNl07c-3XOJToxWrxwUCpvmg",
@@ -1490,6 +1490,7 @@
     "naverform:DgLCmTAuklw",
     "naverform:DhDSloSZadL",
     "naverform:DlenPM4Kr9i",
+    "naverform:Dn6IPwfNWB2",
     "naverform:DuZ8xVwlfPP",
     "naverform:E0yiMdrUazm",
     "naverform:E7JB4OjLtB1",
@@ -1510,6 +1511,7 @@
     "naverform:EyORvFN9gL0",
     "naverform:F4WAPuqiNFq",
     "naverform:FHDmMkEMvNy",
+    "naverform:FJ5nZ34pQNo",
     "naverform:FJ79E5yC8NY",
     "naverform:FJiuGBYjWI0",
     "naverform:FJvNUYvEEJw",
@@ -1573,6 +1575,7 @@
     "naverform:JK3KAASDo7q",
     "naverform:JMURcX8Cx59",
     "naverform:JP2bBVAwEOb",
+    "naverform:JQYXBm5scMn",
     "naverform:JUbzRjfQx3G",
     "naverform:JW5aCRYrKp9",
     "naverform:JWAIFLMDdZJ",
@@ -1668,6 +1671,7 @@
     "url:06dab8e0ea86",
     "url:06ea3cf761fe",
     "url:07352a620f75",
+    "url:077e2bfb3ddb",
     "url:0858172df93c",
     "url:08d0b12ba84e",
     "url:0907454ee87d",
@@ -2626,6 +2630,7 @@
     "url:de1e8de5ce78",
     "url:de9dcda6ee1d",
     "url:ded71a2c2a94",
+    "url:dee369f2ae81",
     "url:dfa6af491da9",
     "url:dfb5dcb1a210",
     "url:dfbc6b657b3c",
@@ -3104,5 +3109,5 @@
     "yt:zkE5DiLDypo"
   ],
   "claims": {},
-  "count": 3099
+  "count": 3104
 }
