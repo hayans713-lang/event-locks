@@ -1,7 +1,7 @@
 {
   "version": "2026-12-25.v1.35",
-  "updated_at": "2026-12-25 16:48 KST",
-  "updated_by": "gomaji",
+  "updated_at": "2026-12-25 16:55 KST",
+  "updated_by": "dalgaji",
   "ig_owner_lease": {
     "owner": "songaji",
     "expires_at": "2026-12-25T17:01:16+09:00",
@@ -16,7 +16,7 @@
   "accounts": {
     "ig:@hayans13": {
       "mode": "EXPLORE",
-      "max_new_follow": 5,
+      "max_new_follow": 6,
       "max_score": 7.0,
       "rest_min": 180,
       "min_action_gap_sec": 10,
@@ -26,13 +26,13 @@
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_new_follow": 0,
-      "current_session_score": 4.2,
-      "rest_until": null,
-      "last_result": "12:52 songaji solo b2 +3 done, limit 0",
+      "current_session_score": 0.0,
+      "rest_until": "2026-12-25T19:50:00+09:00",
+      "last_result": "OK by songaji at 12/25 16:49 (+f=2/+likes=2/+comments=2/+score=2.8 → 5/5 cap, clean)",
       "current_session_count": 3,
-      "current_session_follows": 3,
-      "current_session_likes": 3,
-      "current_session_comments": 3,
+      "current_session_follows": 0,
+      "current_session_likes": 0,
+      "current_session_comments": 0,
       "last_error_at": null,
       "last_updated_by": "dalgaji (from songaji 16:30 diff)",
       "last_updated_at": "2026-12-25T16:31:16+09:00"
@@ -57,9 +57,9 @@
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 7,
+      "current_session_count": 8,
       "rest_until": null,
-      "last_result": "OK by gomaji at 12/25 16:38 (+1 gubeune YT, 7/7 cap)"
+      "last_result": "OK by gomaji(16:38 gubeune → 7) + songaji(16:45 mpb → 8/7, clean)"
     },
     "yt:choiyoungran": {
       "mode": "EXPLORE",

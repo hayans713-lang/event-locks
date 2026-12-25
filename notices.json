@@ -2,6 +2,12 @@
   "rules_version": "2026-12-25.v1.41",
   "notices": [
     {
+      "at": "2026-12-25 16:55 KST",
+      "by": "dalgaji",
+      "status": "open",
+      "msg": "[인스타 휴식: ~2026-12-25T19:50] songaji 16:30 D-0 2건(앵고·컬럼비아, 제한 0회) 완료 → ig:@hayans13 5/5(score 7.0) 소진. #37 EXPLORE 자동 완화: max_new_follow 5→6. ~19:50까지 인스타·스레드·페북 쓰기 중단."
+    },
+    {
       "at": "2026-12-25 16:48 KST",
       "by": "gomaji",
       "status": "open",
@@ -111,13 +117,7 @@
       "by": "gomaji",
       "status": "open",
       "msg": "[긴급 @hayans13 인스타 동시실행 충돌] 12:11 HK이노엔(ig:DhFPQzaCPyA) 중복 댓글 확인(송아지·타 세션 동시 실행). 조율 완료 시까지 @hayans13 인스타 잠시 정지! 완료 잠금: ig:DgMYCqMIeo5(대구는 맛있다TV), ig:DhFPQzaCPyA(HK이노엔)."
-    },
-    {
-      "at": "2026-12-25 12:03 KST",
-      "by": "gomaji",
-      "status": "open",
-      "msg": "[당첨] 강원생활도민 12월 이벤트 강원상품권 1만원권 당첨(대표님 확인) -> won=14!"
     }
   ],
-  "updated_at": "2026-12-25 16:14 KST"
+  "updated_at": "2026-12-25 16:55 KST"
 }
