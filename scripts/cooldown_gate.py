@@ -71,6 +71,12 @@ def check_cmd(args):
         mins = int((rest_until - now).total_seconds() // 60)
         print(f"WAIT: {args.account} resting until {rest_until.isoformat()} ({mins}m left)")
         return 1
+    if rest_until and rest_until <= now:
+        acc["current_session_new_follow"] = 0
+        acc["current_session_score"] = 0.0
+        acc["current_session_count"] = 0
+        acc["rest_until"] = None
+        save_state(args.file, state)
 
     if args.account.startswith("ig:"):
         lease = state.get("ig_owner_lease", {})
@@ -201,6 +207,21 @@ def record_cmd(args):
         else:
             acc["current_session_count"] = int(acc.get("current_session_count", 0)) + args.batch
 
+        cap_hit = False
+        if is_ig:
+            max_nf = int(acc.get("max_new_follow", 5))
+            max_sc = float(acc.get("max_score", 7.0))
+            if acc["current_session_new_follow"] >= max_nf or acc["current_session_score"] >= max_sc:
+                cap_hit = True
+        else:
+            max_b = int(acc.get("max_batch", 6))
+            if acc["current_session_count"] >= max_b:
+                cap_hit = True
+
+        if cap_hit:
+            rest_min = int(acc.get("rest_min", 180))
+            acc["rest_until"] = (now + datetime.timedelta(minutes=rest_min)).isoformat(timespec="seconds")
+
         # Only tune one variable at a time after 2 consecutive clean sessions in EXPLORE
         # Night guard (01:00-07:00 KST): no aggressive relaxation
         night = 1 <= now.hour < 7
@@ -208,15 +229,20 @@ def record_cmd(args):
             acc["mode"] = "EXPLORE"
             acc["consecutive_clean_sessions"] = 0
         elif acc.get("mode") == "EXPLORE" and acc["consecutive_clean_sessions"] >= 2 and not night:
-            if args.tune == "rest":
+            tune_mode = args.tune
+            if tune_mode == "auto":
+                tune_mode = "rest" if acc.get("last_tuned") == "count" else "count"
+            if tune_mode == "rest":
                 floor = 60
                 step = 20 if is_ig else 30
                 acc["rest_min"] = max(floor, int(acc.get("rest_min", 180)) - step)
+                acc["last_tuned"] = "rest"
             else:
                 if is_ig:
                     acc["max_new_follow"] = int(acc.get("max_new_follow", 5)) + 1
                 else:
                     acc["max_batch"] = int(acc.get("max_batch", 6)) + 1
+                acc["last_tuned"] = "count"
             acc["consecutive_clean_sessions"] = 0
 
         acc["last_result"] = f"OK by {args.who} at {now.strftime('%m/%d %H:%M')} (+f={args.follows}/+b={args.batch}/+s={score_add:.1f})"
@@ -257,7 +283,7 @@ def main():
     rc.add_argument("--likes", type=int, default=0)
     rc.add_argument("--batch", type=int, default=0)
     rc.add_argument("--fail", action="store_true")
-    rc.add_argument("--tune", choices=["count", "rest"], default="count")
+    rc.add_argument("--tune", choices=["auto", "count", "rest"], default="auto")
     rc.set_defaults(func=record_cmd)
 
     args = p.parse_args()

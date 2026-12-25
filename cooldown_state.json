@@ -45,7 +45,7 @@
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 3,
-      "rest_until": null,
+      "rest_until": "2026-12-25T22:39:00+09:00",
       "last_result": "clean",
       "last_owner": "songaji",
       "updated_at": "2026-12-25 18:39 KST"
@@ -59,7 +59,7 @@
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 8,
-      "rest_until": null,
+      "rest_until": "2026-12-25T19:45:00+09:00",
       "last_result": "OK by gomaji(16:38 gubeune → 7) + songaji(16:45 mpb → 8/7, clean)"
     },
     "yt:choiyoungran": {
@@ -71,7 +71,7 @@
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 7,
-      "rest_until": null,
+      "rest_until": "2026-12-25T21:58:00+09:00",
       "last_result": "clean",
       "last_owner": "songaji",
       "updated_at": "2026-12-25 18:58 KST"
@@ -85,7 +85,7 @@
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 7,
-      "rest_until": null,
+      "rest_until": "2026-12-25T21:39:00+09:00",
       "last_result": "clean",
       "last_owner": "songaji",
       "updated_at": "2026-12-25 18:39 KST"
