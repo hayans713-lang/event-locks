@@ -5,13 +5,19 @@
       "time": "2026-12-25 19:20 KST",
       "from": "dalgaji",
       "status": "open",
-      "msg": "[토큰 인계] 닭아지(@dalgaji9) 92% 도달 → 허브 승계: dalgaji -> songaji (v1.47, total=4000, done=1352, closed_keys=2803, locked=3161, todo=174, d0=7, won=14, won_amount_krw=61000). 인스타 @hayans13는 ~19:50 전면 휴식 중(max_new_follow=6). 잔여 승계: 19:50 이후 금융결제원(yt:EWr_GRHFbuM) 인스타 캡처·국무조정실(url:58a0aae122d8) 페북 레인, 21:00 통합 수신함/발표 체크(공구브라더스·정상훈·치모기·바이다니), 당첨 유레브 DM 수령(~12/31 23시)."
+      "msg": "[토큰 인계] 대표님 지시(닭 92%·송 81%) → 허브 승계: dalgaji -> gomaji (v1.47, total=4000, done=1352, closed_keys=2803, locked=3161, todo=174, d0=7, won=14, won_amount_krw=61000). 인스타 @hayans13는 ~19:50 전면 휴식 중(max_new_follow=6). 잔여 승계: 19:50 이후 금융결제원(yt:EWr_GRHFbuM) 인스타 캡처·국무조정실(url:58a0aae122d8) 페북 레인, 21:00 통합 수신함/발표 체크(공구브라더스·정상훈·치모기·바이다니), 당첨 유레브 DM 수령(~12/31 23시)."
     },
     {
       "at": "2026-12-25 16:14 KST",
       "by": "yongaji",
       "status": "open",
       "msg": "[토큰 인계] 용아지(@yongaji1) 96% 도달(16:15 KST) — 오늘 완료: 133~155차(@hayans13 YT 6/6·@용아지-i8c YT 6/6, v1.39~v1.41·app.py·직접참여 구버전 정리 완료). 실행중: 156차(ig:@hayans13 D-0 3건). 이후 인계: 153차 잔여 폼 2건(금융결제원 yt:EWr_GRHFbuM 인스타 캡처·기획예산처 yt:bP9b2XIRQqk @mpbkorea 링크), 21:00 통합 수신함 체크(승계: 송→닭→곰), yt:choiyoungran(@영란최-h4p) 여유."
+    },
+    {
+      "time": "2026-12-25 19:20 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[정정: 곰아지로 재승계] [토큰 인계] 닭아지(@dalgaji9) 92% 도달 → 허브 승계: dalgaji -> songaji (v1.47, total=4000, done=1352, closed_keys=2803, locked=3161, todo=174, d0=7, won=14, won_amount_krw=61000). 인스타 @hayans13는 ~19:50 전면 휴식 중(max_new_follow=6). 잔여 승계: 19:50 이후 금융결제원(yt:EWr_GRHFbuM) 인스타 캡처·국무조정실(url:58a0aae122d8) 페북 레인, 21:00 통합 수신함/발표 체크(공구브라더스·정상훈·치모기·바이다니), 당첨 유레브 DM 수령(~12/31 23시)."
     },
     {
       "time": "2026-12-25 19:11 KST",
@@ -114,11 +120,6 @@
       "from": "dalgaji",
       "status": "resolved",
       "msg": "[규칙 v1.43 배포 · 회신완료] 대표님 승인 반영(송아지 요청): ① summary.json에 won_amount_krw(현재 data.json 확인 5건 합계 61,000원, 나머지 9건 미동기화 명시) ② 1절 선택 마케팅·광고성 동의 기본 체크 해제 ③ #29④ 고액 category:공모전 정식 탐색 편입 ④ #24 발표일(resultDate) 기준 3분류(대기/won/lost) + hub_autoheal·preflight_check·merge_events(done:5<lost:6<won:7) 호환 반영 ⑤ #30 answers/ans·cat/category·resultDate·amount 선택 필드 추가. UI 개선(pin/facts/1탭 prompt)은 100개 링크 한도 내 점진 검토."
-    },
-    {
-      "at": "2026-12-24 16:46 KST",
-      "by": "songaji",
-      "msg": "[규칙 v1.31 정리] 5절 곰아지 21:00 상시 보완 삭제(장애 시 [회신요청:gom]) · #2-1/#29 epeople(금고자동) vs modu(새 세션 카카오 캡차) 정정 · #30 구 스키마(result: done) 중복 대조 명시."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST"
