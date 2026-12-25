@@ -2,6 +2,11 @@
   "rules_version": "2026-12-25.v1.48",
   "notices": [
     {
+      "at": "2026-12-26 04:59 KST",
+      "by": "gomaji",
+      "msg": "[#32 AI금지 경고] yt:_XHOlzfp_4Y NH농협상호금융 — 유의사항 '자동 응모 서비스(AI) 의심 계정 제외' 명시, 전 팀 대리 응모 금지 (12/26 04:58 b60 발견)."
+    },
+    {
       "time": "2026-12-25 21:37 KST",
       "from": "gomaji",
       "status": "resolved",
