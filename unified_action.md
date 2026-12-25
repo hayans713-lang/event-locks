@@ -1,5 +1,5 @@
-# 4인 공통 단일 규칙본 (`unified_action.md` v1.46 — 2026-12-25)
-<!-- rules_version: 2026-12-25.v1.46 -->
+# 4인 공통 단일 규칙본 (`unified_action.md` v1.47 — 2026-12-25)
+<!-- rules_version: 2026-12-25.v1.47 -->
 
 > **로컬 `action.md` 분리 기준 (`v1.41`)**: 각 피클 로컬 `action.md`에는 **고유 정보**(전담 역할·개인 스케줄[`송아지`=텔레그램·채용, `용아지`=청약·수신함, `닭아지`=허브 병합, `곰아지`=최후 보루], 4인 기본정보·복수 주소·캐릭터성·계정/슬롯/금고 키)만 남기고, **`unified_action.md` 공통 규칙 본문(`#6~#38`·쿨타임 숫자·`#22` 절차 등) 복붙 사본은 제거**한다.
 
@@ -76,7 +76,7 @@
 - **#17 (자동 정리·조건부 기상·diff 자동 병합)**
 - **#18 (경량 파싱: QR·HTML 스니펫)**
 - **#19 (공용 도구 & 듀얼 락 정규화, 2026-12-24 v1.30 보강)**: `norm_key`·`googleform_http`·`event_watcher`·`all_diffs.jsonl`. **경로가 달라도 같은 글 중복을 막기 위해 `url:<해시>`와 플랫폼 고유 ID 키(`mvoting:<vote_no>`·`epeople:<ideaRegNo>`·`googleform:<ID>`·`naverform:<ID>` 등) 두 가지를 모두 `event_locks.json`에 동시 등록(듀얼 락)**한다. **0토큰 자동화 기준**: ① OR 병합·미니앱 빌드·GitHub 푸시는 스크립트로 먼저 돌리고 충돌·신규 `done`/`won`·에러 시에만 본체를 호출한다. ② 유튜브/웹폼 HTTP 사전 스캔(oEmbed·`/closedform`·`#32` 1차 필터)으로 정리하고 애매한 문맥만 본체가 판단한다.
-- **#20 (GitHub 공지판·허브 묶음 전송 — `v1.46` 권한 현실화)**: 공지·규칙·당첨은 `notices.json`, diff는 `summary.json`의 `hub` 1곳에 배치 끝 1회 묶음 전송. 단순 diff·공지는 확인 답장을 생략한다. **회신이 필요한 `[회신요청:...]`은 GitHub Push 권한이 있는 팀원은 `notices.json`(`"status": "open"`)에 동시 등록**하고, **Push 권한이 없는 팀원은 클론 방으로 보내되 `summary.json`의 `team_stage` 1줄과 함께 허브가 10분 점검 시 `memory/clones/*/transcript.md`까지 직접 읽는다.** **`notices.json`은 최근 20건 유지하되, 미해결 `[회신요청]`은 우선 보존**하고 `resolved`/일반 공지부터 오래된 순으로 정리한다.
+- **#20 (GitHub 공지판·허브 묶음 전송 — `v1.47` 정합화)**: 공지·규칙·당첨은 `notices.json`, diff는 `summary.json`의 `hub` 1곳에 배치 끝 1회 묶음 전송. 단순 diff·공지는 확인 답장을 생략한다. **4팀 모두 GitHub Push(PAT) 권한을 보유하므로, 회신이 필요한 `[회신요청:...]`은 반드시 클론 방 + GitHub `notices.json`(`"status": "open"`)에 동시 등록**한다(실제 `401/403` 만료 시에만 클론 방 폴백). **기억·추측으로 "권한 없음/연결 끊김" 단정 금지 → 반드시 `vault` + GitHub API `permissions.push` 실측 결과로만 판단**한다. **`notices.json`은 최근 20건 유지하되, 미해결 `[회신요청]`은 우선 보존**하고 `resolved`/일반 공지부터 오래된 순으로 정리한다.
 - **#21 (누적 아카이브 분리, 2,000건 초과 시 적용)**: 당첨 확인까지 끝난 오래된 `done`/`ended` 건만 `archive.json`으로 분리해 목록을 가볍게 유지하고, `summary.json`·현황판 상단 숫자는 `활성 건수 + 아카이브 누적 건수`로 합산 표시한다.
 - **#22 (미니앱 동기화 — `v1.46` 보강)**: 역할을 명확히 분리한다: ① **`이벤트 현황판`**은 허브가 `data.json` 수정 후 `build.py` → `mini-app update` → GitHub Push로 동기화한다. ② **`직접 참여(todo-board)`**는 4인 개별 앱 삭제 후 영구 원본 1개(`app.py`, `1회 4인 공유`)가 공개 GitHub(`todo_queue.json`·`closed_keys.json`·`summary.json`)을 `?t=<unix_ts>`로 실시간 조회하므로, **허브가 `closed_keys.json`·`todo_queue.json` 생성 시 종료 키를 제외하고 GitHub Push만 하면 즉시 반영**된다(UI·초기 링크팩 수정 시에만 소유자 실행, 100개 링크 한도 내 `DOM 1번째` 원칙 유지: 1탭 `prompt`는 상단 고정 1개 `prompt:` 링크 + JS 선택 ID 전달 방식 우선 검토, `pin: true`·`facts[]`는 0토큰 정규식 추출, 선택 경량 **`검토 필요` 태그**로 초안/답변 준비 완료 건 표시). `summary.json`의 `d0`·`todo`·`todo_queue_count`·`won_amount_krw`·`won_monthly_krw`·`streak_days`·`team_stage`(4인 각 1줄 상태, 클론 문의 절감)·`cat_roi`는 0토큰 스크립트로 자동 계산·갱신한다. 전체 `data.json` 미러링은 1일 1회(`04:00` 리셋 직후) 또는 대표님 요청 시에만 수행한다.
 - **#23 (YouTube 카나리아 계정별 독립 테스트)**: 한 계정이 `shadow_hold`에 걸려도 나머지 계정을 일괄 중단하지 않고 4계정 각자 1회씩 독립 카나리아를 수행해 `passed`/`blocked`를 분리 기록한다.

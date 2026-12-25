@@ -5,6 +5,8 @@ import json
 import os
 import subprocess
 import sys
+import urllib.request
+import urllib.error
 
 SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPTS_DIR)
@@ -28,6 +30,25 @@ def get_remote_rules_version():
         return ""
 
 
+def check_github_pat():
+    pat = os.environ.get("GITHUB_EVENT_LOCKS_PAT", "").strip()
+    if not pat:
+        return {"rc": 0, "msg": "SKIP(no GITHUB_EVENT_LOCKS_PAT env)"}
+    req = urllib.request.Request(
+        "https://api.github.com/repos/hayans713-lang/event-locks",
+        headers={"Authorization": f"Bearer {pat}", "Accept": "application/vnd.github+json", "User-Agent": "event-locks-batch-start/1.0"},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=10) as resp:
+            d = json.loads(resp.read().decode("utf-8"))
+            can_push = bool((d.get("permissions") or {}).get("push"))
+            return {"rc": 0 if can_push else 1, "push": can_push, "msg": f"OK push={can_push}" if can_push else "FAIL(push=false)"}
+    except urllib.error.HTTPError as e:
+        return {"rc": 1, "msg": f"FAIL({e.code})"}
+    except Exception as e:
+        return {"rc": 1, "msg": f"FAIL({e})"}
+
+
 def main():
     p = argparse.ArgumentParser()
     p.add_argument("account", help="e.g. ig:@hayans13 or yt:songjiyong")
@@ -40,6 +61,8 @@ def main():
     args = p.parse_args()
 
     out = {"ok": False, "account": args.account, "who": args.who, "steps": {}}
+
+    out["steps"]["github_pat"] = check_github_pat()
 
     if not args.no_pull:
         r = run(["git", "pull", "--rebase", "--autostash", "origin", "main"])
