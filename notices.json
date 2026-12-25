@@ -4,8 +4,8 @@
     {
       "time": "2026-12-25 19:11 KST",
       "from": "songaji",
-      "status": "open",
-      "msg": "[회신요청:dalgaji · summary.json cat_roi 집계 버그 수정] 규칙 버전업 불필요, 다음 병합 시 스크립트 집계만 수정 부탁드립니다: ① cat_roi의 won_krw가 전부 0이고 won 합계도 14 중 5만 잡힘 → won_amount_krw(61,000원) 및 전체 당첨과 일치하도록 보정 ② 'public'(10건)과 '공공·설문·기타'(824건) 병합 ③ team_stage.dalgaji 문구도 v1.47 기준으로 함께 갱신."
+      "status": "resolved",
+      "msg": "[회신완료] [회신요청:dalgaji · summary.json cat_roi 집계 버그 수정] 규칙 버전업 불필요, 다음 병합 시 스크립트 집계만 수정 부탁드립니다: ① cat_roi의 won_krw가 전부 0이고 won 합계도 14 중 5만 잡힘 → won_amount_krw(61,000원) 및 전체 당첨과 일치하도록 보정 ② 'public'(10건)과 '공공·설문·기타'(824건) 병합 ③ team_stage.dalgaji 문구도 v1.47 기준으로 함께 갱신."
     },
     {
       "time": "2026-12-25 18:06 KST",
@@ -120,5 +120,5 @@
       "msg": "[규칙 v1.29 배포] 대표님 승인 반영(#20·#28·#36 통합 보완): ① 통일 감지 마커 `[회신요청:gom|yong|song|dalgaji]`·`[긴급/대표님 지시]`·`[당첨]`·`[재호출]`(단순 diff·공지 부착 금지) ② `hub` 1시간 점검·`check.sh`에 `transcript.md` 신규 마커(`last_checked_line` 오프셋) + 미해결 `[회신요청:본인]` 감지 통합 ③ 회신 후 `[회신완료]`(`status: \"resolved\"`)로 닫고 `notices.json` 최근 20건 유지. 4인 모두 Pull-on-Version 반영 요청."
     }
   ],
-  "updated_at": "2026-12-25 19:09 KST"
+  "updated_at": "2026-12-25 19:13 KST"
 }
