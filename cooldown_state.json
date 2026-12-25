@@ -1,11 +1,11 @@
 {
   "version": "2026-12-25.v1.35",
-  "updated_at": "2026-12-25 16:15 KST",
+  "updated_at": "2026-12-25T16:31:16+09:00",
   "updated_by": "yongaji",
   "ig_owner_lease": {
     "owner": "songaji",
-    "expires_at": "2026-12-25T17:15:05+09:00",
-    "note": "156차 0액션 취소 후 송아지 단독 인스타 실행에 즉시 반환 (16:15 KST)"
+    "expires_at": "2026-12-25T17:01:16+09:00",
+    "note": "handed to songaji (yongaji 156차 cancelled/0회, songaji 3/5 done clean, 2 left)"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -26,10 +26,16 @@
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_new_follow": 0,
-      "current_session_score": 0.0,
+      "current_session_score": 4.2,
       "rest_until": null,
       "last_result": "12:52 songaji solo b2 +3 done, limit 0",
-      "current_session_count": 0
+      "current_session_count": 3,
+      "current_session_follows": 3,
+      "current_session_likes": 3,
+      "current_session_comments": 3,
+      "last_error_at": null,
+      "last_updated_by": "dalgaji (from songaji 16:30 diff)",
+      "last_updated_at": "2026-12-25T16:31:16+09:00"
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
