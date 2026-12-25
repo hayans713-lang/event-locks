@@ -8,6 +8,9 @@
   "d0": 7,
   "queued": 1030,
   "won": 14,
+  "won_amount_krw": 61000,
+  "won_amount_known_count": 5,
+  "won_amount_note": "data.json 내 금액 확인 won 5건 합계(3k+3k+5k+40k+10k). 이전 9건은 금액 미동기화(null/수집 후 합산)",
   "announce_today_count": 316,
   "todo_queue_count": 174
 }

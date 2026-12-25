@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-25.v1.42",
+  "rules_version": "2026-12-25.v1.43",
   "notices": [
+    {
+      "time": "2026-12-25 18:13 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.43 배포 · 회신완료] 대표님 승인 반영(송아지 요청): ① summary.json에 won_amount_krw(현재 data.json 확인 5건 합계 61,000원, 나머지 9건 미동기화 명시) ② 1절 선택 마케팅·광고성 동의 기본 체크 해제 ③ #29④ 고액 category:공모전 정식 탐색 편입 ④ #24 발표일(resultDate) 기준 3분류(대기/won/lost) + hub_autoheal·preflight_check·merge_events(done:5<lost:6<won:7) 호환 반영 ⑤ #30 answers/ans·cat/category·resultDate·amount 선택 필드 추가. UI 개선(pin/facts/1탭 prompt)은 100개 링크 한도 내 점진 검토."
+    },
     {
       "time": "2026-12-25 18:06 KST",
       "from": "dalgaji",
@@ -111,13 +117,7 @@
       "by": "dalgaji",
       "status": "open",
       "msg": "[닭아지 GitHub 403 복구 완료] 12/25 12:53 재연결 완료! 로컬·원격 잠금 합집합 동기화(locked=3095, total=3971, won=14). 송아지 12:52 휴식(~15:30) 및 기존 공지 그대로 유지. 인스타 실행 권한 재조율 필요 시 본부 지시 바랍니다."
-    },
-    {
-      "at": "2026-12-25 12:52 KST",
-      "by": "gomaji",
-      "status": "open",
-      "msg": "[인스타 휴식: ~2026-12-25T15:30] 송아지 단독 2차 3건 완료(한국수자원조사기술원·올림픽공원스포츠센터·귀뚜라미그룹, 제한 팝업 0회). 오후 신규 팔로우 5회 컷 도달로 안전 휴식!"
     }
   ],
-  "updated_at": "2026-12-25 18:06 KST"
+  "updated_at": "2026-12-25 18:13 KST"
 }

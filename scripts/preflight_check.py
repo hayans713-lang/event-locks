@@ -69,7 +69,7 @@ def main():
     q_ht = q_host + q_title if (q_host and q_title) else ''
 
     hits = []
-    FINAL_STATES = {'done', 'drop', 'ended', 'out', 'won', 'skipped'}
+    FINAL_STATES = {'done', 'drop', 'ended', 'out', 'won', 'lost', 'skipped'}
 
     # 1) Check event_locks.json (keys/locks + claims TTL)
     if os.path.exists(args.locks):

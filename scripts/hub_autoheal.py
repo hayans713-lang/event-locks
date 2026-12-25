@@ -9,7 +9,7 @@ import argparse, datetime, json, os
 from collections import Counter
 
 KST = datetime.timezone(datetime.timedelta(hours=9))
-CLOSED_STATES = {"done", "won", "skipped", "drop", "ended", "out"}
+CLOSED_STATES = {"done", "won", "lost", "skipped", "drop", "ended", "out"}
 LOCK_STATES = CLOSED_STATES | {"todo"}
 
 
