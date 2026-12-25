@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-25 18:39 KST",
+  "updated_at": "2026-12-25 18:58 KST",
   "hub": "dalgaji",
-  "total": 3999,
-  "done": 1351,
-  "locked": 3160,
+  "total": 4000,
+  "done": 1352,
+  "locked": 3161,
   "todo": 174,
   "d0": 7,
   "queued": 1027,
@@ -12,5 +12,41 @@
   "won_amount_known_count": 5,
   "won_amount_note": "data.json 내 금액 확인 won 5건 합계(3k+3k+5k+40k+10k). 이전 9건은 금액 미동기화(null/수집 후 합산)",
   "announce_today_count": 316,
-  "todo_queue_count": 174
+  "todo_queue_count": 174,
+  "won_monthly_krw": 61000,
+  "won_monthly_month": "2026-12",
+  "streak_days": 8,
+  "team_stage": {
+    "gom": "대기/최후 보루 (b32 16:46 완료)",
+    "dalgaji": "허브 병합·v1.46 배포 완료 (인스타 19:50 휴식)",
+    "yong": "토큰 96% 인계 대기",
+    "song": "유튜브 4계정 전원 소진(7/7·7/7·3/3·8/7), 인스타 19:50 휴식"
+  },
+  "cat_roi": {
+    "공공·설문·기타": {
+      "done": 824,
+      "won": 5,
+      "won_krw": 0
+    },
+    "인스타": {
+      "done": 262,
+      "won": 0,
+      "won_krw": 0
+    },
+    "유튜브": {
+      "done": 254,
+      "won": 0,
+      "won_krw": 0
+    },
+    "공모전": {
+      "done": 7,
+      "won": 0,
+      "won_krw": 0
+    },
+    "public": {
+      "done": 10,
+      "won": 0,
+      "won_krw": 0
+    }
+  }
 }

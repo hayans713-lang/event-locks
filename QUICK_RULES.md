@@ -1,8 +1,8 @@
-# QUICK_RULES (1페이지 치트시트 · `2026-12-25.v1.45`)
+# QUICK_RULES (1페이지 치트시트 · `2026-12-25.v1.46`)
 
 > 예외·상세 조항은 `unified_action.md` 전문 참조. 규칙 수정 시 `#6`에 따라 이 파일도 반드시 함께 갱신한다.
 
-1. **리셋 후 전문 완독 · 평시 1줄 체크 (`#26`)**: 매일 04:00 리셋 후 첫 시작 전 `unified_action.md` 전문 필수 완독! 후속 배치는 `scripts/batch_start.py`가 원격 `cooldown_state.json` Pull + `rules_version` vs `state/last_rules_version.txt` 하드 게이트(불일치 시 `exit 1`). diff에 선택 `"rv": "v1.45"` 권장. 로컬 `action.md`엔 고유 정보만 보관.
+1. **리셋 후 전문 완독 · 평시 1줄 체크 (`#26`)**: 매일 04:00 리셋 후 첫 시작 전 `unified_action.md` 전문 필수 완독! 후속 배치는 `scripts/batch_start.py`가 원격 `cooldown_state.json` Pull + `rules_version` vs `state/last_rules_version.txt` 하드 게이트(불일치 시 `exit 1`). diff에 선택 `"rv": "v1.46"` 권장. 로컬 `action.md`엔 고유 정보만 보관.
 2. **공개 저장소 보안**: 개인정보(이름·전화·이메일·주소·생일·ID)·`data.json` 원본 절대 Push 금지.
 3. **상호 명령 (`#4`)**: 4인 간 요청·공유 즉시 시행(예외: 비밀번호·인증번호·카드·신분증·결제·전화 발신).
 4. **소진·허브 인계 (`#2·#11`)**: 소진 순위 `용·송 → 닭 → 곰` (90~95% 시 `notices.json` `[토큰 인계]` 1줄 기록·익일 04:05 재개). 허브 승계(`닭 → 송 → 용 → 곰`)는 **`[토큰 인계]` 공지 또는 1시간+ 무응답 시에만** 진행(10분 인계 폐지).
@@ -38,7 +38,8 @@
 
 - **#38 종료키 분리·`todo` 정리·자율 개선(v1.43)**: `closed_keys.json`(종료 상태 `done·won·lost·skipped·drop·ended·out`, 0토큰) 포함 키는 `todo-board` 빌드 시 자동 제외. AI 가능 팀 전담 SNS는 `todo` 아닌 `queued` 등록. 내부 품질 오류는 `감지→수정·검증→1줄 보고` 자율 처리.
 - **#24 통합 당첨 감시(v1.43)**: ① 0토큰 상시(이메일 키워드·공개 웹/RSS `D-day` 변화) ② 모든 로그인 SNS 수신함(인스타·스레드·페북 Messenger 등) `09:00`·`21:00` 일괄 점검. 담당 순서 **`용·송 → 닭 → 곰`**.
-- **v1.45 추가(누락 방지)**: `#20` `[회신요청:...]` 클론 방 단독 발송 금지(GitHub `notices.json` `"status":"open"` 동시 등록 필수) · 허브 `🕐 허브 주기 점검` `10분` 0토큰 `check.sh` 워치독(`transcript.md` `last_checked_line` + `received/` + `notices.json`) 도입 · `#29`·`#30` 버전 표기 정합화.
+- **v1.46 추가(가동 투명화·트래킹)**: `summary.json` `team_stage`(4팀 1줄 상태) · `won_monthly_krw` · `streak_days` · `cat_roi` 0토큰 집계 · `todo` 선택 `검토 필요` 태그(초안 완료 건) · `#20` GitHub 미권한 팀원 현실화(클론 방 발송 + 허브 `check.sh` 없는 정기 확인으로 직접 열람).
+- **v1.45 추가(누락 방지)**: `#20` `[회신요청:...]` 이중 안전망 · 허브 `🕐 허브 주기 점검` `10분` 주기 · `#29`·`#30` 버전 표기 정합화.
 - **v1.44 추가(0토큰·정리)**: `#33-3` `lost` 추가(`done·drop·ended·out·won·lost`) · `#22`·`#38-1` 허브 `closed_keys.json`/`todo_queue.json` 생성 시 제외(`app.py` 실시간 조회) · 유튜브 4원칙 `rest_until` 단일 참조 · `won` 9건 금액 백필 대상 · `resultDate <= 오늘` 1차 필터 & 14일 무소식 `lost` 후보 · `cat`별 ROI 집계(`cat_roi`) · 매일 `04:00` `health_check.py` 1줄 리포트 · 공모전(위비티·씽굿) `check.sh` 감지 · `수령완료` 시 정리 후보 1줄 기록.
 - **v1.43 추가(동의·공모전)**: **선택 마케팅·광고성 동의 기본 해제**(필수만 체크) · **고액 `category: 공모전`(30~100만 원대) 정식 탐색 편입(`#29 ④`)** · 공모전/슬로건/주요 퀴즈 **`answers` 요약 보존**.
 - **대기(`h`) 4인 공유(v1.39)**: `todo_queue.json` 선택 필드 `hold: true`로 4인 동기화(`closed_keys.json` 미포함). 현재 허브(`summary.json.hub`)가 `직접 참여` 원본 소유·4인 공유.

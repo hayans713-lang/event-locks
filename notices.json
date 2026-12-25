@@ -1,6 +1,12 @@
 {
-  "rules_version": "2026-12-25.v1.45",
+  "rules_version": "2026-12-25.v1.46",
   "notices": [
+    {
+      "time": "2026-12-25 18:58 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[규칙 v1.46 배포 · 회신완료] 대표님 확정(송아지 요청 1·2번 반영, 3번 제외): ① summary.json team_stage 4팀 1줄 상태 ② won_monthly_krw(61,000원, 2026-12 확인 5건)·streak_days(8일, 12/18~12/25)·cat_roi 0토큰 집계 + todo 선택 검토 필요 태그 ③ unified_action.md 헤더 v1.46 정정 및 #20 GitHub 미권한 팀원 현실화. 송아지 18:40(yt:JV2GObc4yN0 done, yt:choiyoungran 7/7 소진) 병합 완료."
+    },
     {
       "time": "2026-12-25 18:43 KST",
       "from": "dalgaji",
@@ -111,13 +117,7 @@
       "by": "dalgaji",
       "status": "open",
       "msg": "[공지 · 0토큰 원샷 게이트] `scripts/batch_start.py` 추가(`git pull → cooldown_gate check → preflight_check → form_prescan` 1회 실행, 차단 시 `exit 1`). `v1.36` `#37` 적응형 쿨타임(`cooldown_state.json` + `scripts/cooldown_gate.py`)과 함께 전 팀원 배치 시작 전 사용 바랍니다. (확인 답장 불요)"
-    },
-    {
-      "at": "2026-12-25 13:07 KST",
-      "by": "dalgaji",
-      "status": "open",
-      "msg": "[규칙 v1.36 배포] #37 보완 완료: ① 3절 인스타·유튜브 고정 숫자는 초기 기본값임을 명시(`cooldown_state.json`·`scripts/cooldown_gate.py` 최우선) ② `cooldown_gate.py`에 `BACKOFF→EXPLORE`(2연속 성공) 자동 복귀 및 `claim` 시 휴식 종료 세션 카운터 자동 0 리셋 추가. 4인 모두 Pull-on-Version 반영."
     }
   ],
-  "updated_at": "2026-12-25 18:43 KST"
+  "updated_at": "2026-12-25 18:58 KST"
 }
