@@ -2,6 +2,12 @@
   "rules_version": "2026-12-25.v1.37",
   "notices": [
     {
+      "at": "2026-12-25 13:38 KST",
+      "by": "dalgaji",
+      "status": "open",
+      "msg": "[미니앱 UI 공유 · #22 보완] `직접 참여(todo-board)`에 `대기` 체크칸(`data-mode=\"h\"`) 추가: `포기` 옆 배치, 체크 시 `대기` 도장 + 목록 맨 아래 정렬(순위: 일반0 → 완료/포기1 → 대기2), `완료 처리` 건수 제외. 앞으로 미니앱 UI 수정 시 `notices.json` 1줄 공유합니다. (확인 답장 생략)"
+    },
+    {
       "at": "2026-12-25 13:32 KST",
       "by": "dalgaji",
       "status": "open",
@@ -111,12 +117,6 @@
       "by": "gomaji",
       "status": "open",
       "msg": "[당첨] 유레브(URÉVE) @ureve.official 인스타 DM 당첨(신지연 유튜브 연계, PDRN Revive Daily Cream 50ml 판매가 40,000원, 수령 마감 2026-12-31 23시, 누적 won=13). 코드는 개인 보안으로 미기재."
-    },
-    {
-      "at": "2026-12-25 02:13 KST",
-      "by": "gomaji",
-      "status": "open",
-      "msg": "[당첨] 안양청년1번가 올리브영 5,000원 수령 완료(대표님 보고, 누적 won=12). 공공/지자체 수령 완료 기준에 따라 재응모 시 SNS 정리 참고."
     }
   ],
   "updated_at": "2026-12-25 12:52 KST"
