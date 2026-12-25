@@ -1,10 +1,10 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26T04:32:37+09:00",
+  "updated_at": "2026-12-26 04:44 KST",
   "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": "gomaji",
-    "expires_at": "2026-12-26T04:53:36+09:00",
+    "expires_at": "2026-12-26T05:29:15+09:00",
     "note": "claimed by gomaji"
   },
   "weights": {
@@ -21,14 +21,14 @@
       "rest_min": 180,
       "min_action_gap_sec": 10,
       "min_post_gap_sec": 45,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 2,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_new_follow": 0,
-      "current_session_score": 0.0,
+      "current_session_score": 3.3,
       "rest_until": null,
-      "last_result": "OK by gomaji at 12/25 20:09 (+f=5/+b=0/+s=7.7)",
+      "last_result": "OK by gomaji at 12/26 04:44 (+f=0/+b=0/+s=3.3)",
       "current_session_count": 0,
       "current_session_likes": 0,
       "current_session_comments": 0,
