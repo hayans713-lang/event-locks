@@ -1,8 +1,12 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 19:58 KST",
-  "updated_by": "dalgaji",
-  "ig_owner_lease": null,
+  "updated_at": "2026-12-26 20:20 KST",
+  "updated_by": "gomaji",
+  "ig_owner_lease": {
+    "owner": null,
+    "expires_at": null,
+    "note": "null-normalized by gomaji b68"
+  },
   "weights": {
     "ig_new_follow": 1.0,
     "ig_comment": 0.3,
@@ -74,23 +78,26 @@
       "last_tuned": "count"
     },
     "yt:songjiyong": {
-      "mode": "EXPLORE",
-      "max_batch": 9,
-      "rest_min": 150,
+      "mode": "BACKOFF",
+      "max_batch": 6,
+      "rest_min": 225,
       "consecutive_clean_sessions": 0,
-      "fail_point": null,
-      "fail_count_at_point": 0,
+      "fail_point": "session_7_shadow_hold",
+      "fail_count_at_point": 1,
       "safe_point": 8,
-      "current_session_count": 8,
-      "rest_until": "2026-12-26T19:30:46+09:00",
-      "last_result": "OK by songaji at 12/26 17:00 (+f=0/+b=5/+s=0.0) · 8/8 cap -> rest_until 19:30:46 (+150m) · EXPLORE max_batch 8->9",
+      "current_session_count": 7,
+      "rest_until": "2026-12-27T00:05:11+09:00",
+      "last_result": "FAIL by gomaji at 12/26 20:20 (pt=7)",
       "last_owner": "songaji",
-      "updated_at": "2026-12-26 17:03 KST",
+      "updated_at": "2026-12-26 20:20 KST",
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
       "status": "resting",
-      "last_batch_by": "songaji",
-      "last_tuned": "count"
+      "last_batch_by": "gomaji",
+      "last_tuned": "count",
+      "updated_by": "gomaji",
+      "last_batch_at": "2026-12-26T20:20:45+09:00",
+      "last_error": "shadow_hold: 7 comments posted 19:50~20:14; 4 not visible on anonymous newest (yt:ucjVuNmDsNs/yt:-ricW54Llv0/yt:wx6fcgn9T80/yt:9znqm-LafR0), 3 visible (yt:XFExlZj9c7A/yt:45_sAKVUjS8/yt:YOLyimGkbjM)"
     },
     "yt:choiyoungran": {
       "mode": "BACKOFF",

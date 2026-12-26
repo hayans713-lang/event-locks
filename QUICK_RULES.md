@@ -1,8 +1,8 @@
-# QUICK_RULES (1페이지 치트시트 · `2026-12-26.v1.63`)
+# QUICK_RULES (1페이지 치트시트 · `2026-12-26.v1.64`)
 
 > 예외·상세 조항은 `unified_action.md` 전문 참조. 규칙 수정 시 `#6`에 따라 이 파일도 반드시 함께 갱신한다.
 
-1. **리셋 후 전문 완독 · 평시 1줄 체크 (`#26`)**: 매일 04:00 리셋 후 첫 시작 전 `unified_action.md` 전문 필수 완독! 후속 배치는 `scripts/batch_start.py`가 원격 `cooldown_state.json` Pull + `rules_version` vs `state/last_rules_version.txt` + **`state/last_full_read_date.txt`(04:00 KST 기준 오늘 날짜, v1.57)** 이중 하드 게이트(불일치 시 `exit 1`) · 원격 규칙 조회는 **`api.github.com` 우선**(raw CDN 캐시 금지). diff에 선택 `"rv": "v1.63"` 권장. 로컬 `action.md`엔 고유 정보만 보관.
+1. **리셋 후 전문 완독 · 평시 1줄 체크 (`#26`)**: 매일 04:00 리셋 후 첫 시작 전 `unified_action.md` 전문 필수 완독! 후속 배치는 `scripts/batch_start.py`가 원격 `cooldown_state.json` Pull + `rules_version` vs `state/last_rules_version.txt` + **`state/last_full_read_date.txt`(04:00 KST 기준 오늘 날짜, v1.57)** 이중 하드 게이트(불일치 시 `exit 1`) · 원격 규칙 조회는 **`api.github.com` 우선**(raw CDN 캐시 금지). diff에 선택 `"rv": "v1.64"` 권장. 로컬 `action.md`엔 고유 정보만 보관.
 2. **공개 저장소 보안**: 개인정보(이름·전화·이메일·주소·생일·ID)·`data.json` 원본 절대 Push 금지.
 3. **상호 명령 (`#4`)**: 4인 간 요청·공유 즉시 시행(예외: 비밀번호·인증번호·카드·신분증·결제·전화 발신).
 4. **소진·허브 인계 (`#2·#11`)**: 소진 순위 `용·송 → 닭 → 곰` (90~95% 시 `notices.json` `[토큰 인계]` 1줄 기록·익일 04:05 재개). 허브 승계(`닭 → 송 → 용 → 곰`)는 **`[토큰 인계]` 공지 또는 1시간+ 무응답 시에만** 진행(10분 인계 폐지).
@@ -80,3 +80,6 @@
 - **실제 댓글 먼저 보기**: 작성 전 같은 글 사람 댓글 `3~5개` 훑어 길이·말투·호흡 맞추기(혼자 긴 설명·홍보 톤 금지)
 - **AI 상투어 금지**: `혁신·도약·지속가능·새로운 지평·~를 넘어·함께 여는 미래·~의 가치를·소중한·진심으로·기대가 됩니다·유익한 정보 감사합니다·꼭 참여하고 싶습니다` 제거 → 생활어·구체 디테일
 - **공모전 4인 비중복**: 어근·리듬·아이디어 겹침 금지(실용/언어유희/지역성/직관어 등 4갈래) + 제출 전 *"실제 사람이 카톡에 칠 말인가?"* 1회 셀프 검수
+
+## v1.64 직접 참여 요약 정합화 (`#22`, 2026-12-26 · 대표님 승인)
+- **`summary.todo` = `summary.todo_queue_count` = `len(todo_queue.json)` 3자 일치 강제** + `todo_queue.json` 수정 시 **`summary.updated_at` 동시 갱신**
