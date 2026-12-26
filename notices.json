@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.55",
   "notices": [
     {
+      "id": "ig-manual-komsa-20261226",
+      "time": "2026-12-26T13:41:11+09:00",
+      "from": "songaji",
+      "status": "open",
+      "severity": "info",
+      "title": "[대표님 수동 인스타 · #37 쿨타임 반영] 한국해양교통안전공단 겨울철 해양안전 퀴즈 (팔로우+좋아요+댓글)",
+      "message": "2026-12-26 13:35경 대표님께서 한국해양교통안전공단 겨울철 해양안전 퀴즈 EVENT(['ig:DhNXeJABdp2', 'naverform:S50rMxQ01B'])에 @hayans13 인스타 팔로우 1회 + 좋아요 1회 + 댓글 1회를 수동 완료하셨습니다. 오늘 수동 IG 누계: follow +3 / like +3 / comment +4 (score +4.5). #37 쿨타임 차감 및 마감 확인 부탁드립니다."
+    },
+    {
       "id": "ig-manual-hodung-20261226",
       "time": "2026-12-26T13:31:57+09:00",
       "from": "songaji",
