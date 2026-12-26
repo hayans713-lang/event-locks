@@ -1,8 +1,8 @@
-# QUICK_RULES (1페이지 치트시트 · `2026-12-26.v1.55`)
+# QUICK_RULES (1페이지 치트시트 · `2026-12-26.v1.57`)
 
 > 예외·상세 조항은 `unified_action.md` 전문 참조. 규칙 수정 시 `#6`에 따라 이 파일도 반드시 함께 갱신한다.
 
-1. **리셋 후 전문 완독 · 평시 1줄 체크 (`#26`)**: 매일 04:00 리셋 후 첫 시작 전 `unified_action.md` 전문 필수 완독! 후속 배치는 `scripts/batch_start.py`가 원격 `cooldown_state.json` Pull + `rules_version` vs `state/last_rules_version.txt` + **`state/last_full_read_date.txt`(04:00 KST 기준 오늘 날짜, v1.55)** 이중 하드 게이트(불일치 시 `exit 1`) · 원격 규칙 조회는 **`api.github.com` 우선**(raw CDN 캐시 금지). diff에 선택 `"rv": "v1.48"` 권장. 로컬 `action.md`엔 고유 정보만 보관.
+1. **리셋 후 전문 완독 · 평시 1줄 체크 (`#26`)**: 매일 04:00 리셋 후 첫 시작 전 `unified_action.md` 전문 필수 완독! 후속 배치는 `scripts/batch_start.py`가 원격 `cooldown_state.json` Pull + `rules_version` vs `state/last_rules_version.txt` + **`state/last_full_read_date.txt`(04:00 KST 기준 오늘 날짜, v1.57)** 이중 하드 게이트(불일치 시 `exit 1`) · 원격 규칙 조회는 **`api.github.com` 우선**(raw CDN 캐시 금지). diff에 선택 `"rv": "v1.48"` 권장. 로컬 `action.md`엔 고유 정보만 보관.
 2. **공개 저장소 보안**: 개인정보(이름·전화·이메일·주소·생일·ID)·`data.json` 원본 절대 Push 금지.
 3. **상호 명령 (`#4`)**: 4인 간 요청·공유 즉시 시행(예외: 비밀번호·인증번호·카드·신분증·결제·전화 발신).
 4. **소진·허브 인계 (`#2·#11`)**: 소진 순위 `용·송 → 닭 → 곰` (90~95% 시 `notices.json` `[토큰 인계]` 1줄 기록·익일 04:05 재개). 허브 승계(`닭 → 송 → 용 → 곰`)는 **`[토큰 인계]` 공지 또는 1시간+ 무응답 시에만** 진행(10분 인계 폐지).
@@ -47,3 +47,10 @@
 - **대기(`h`) 4인 공유(v1.39)**: `todo_queue.json` 선택 필드 `hold: true`로 4인 동기화(`closed_keys.json` 미포함). 현재 허브(`summary.json.hub`)가 `직접 참여` 원본 소유·4인 공유.
 
 - **v1.50 (todo 캡처 전달)**: 낱장 이미지로 폼 업로드 순서대로 전송 + 본문 `1번=설명, 2번=설명` 매칭 (파일명 변경·ZIP 묶음 생략).
+
+
+## v1.56·v1.57 핵심 요약 (2026-12-26)
+- **우선순위 3단계**: `1. 대표님 직접 발화·지시 > 2. 안전·쿨타임·중복방지 > 3. 0토큰·휴면·[silent]·자동 배치` (직접 부르면 무조건 즉시 응답·실행)
+- **허브 0토큰 (`#20`)**: 일반 diff→`inbox/{team}.jsonl` 무소음 적재, 단건 수동/중복 제거→`todo_queue`/`closed_keys` SHA 직접 반영, `tell_clone`은 대용량 CSV·긴급 충돌만
+- **미로그인 보상 (`#24 ③`, v1.56)**: `check_via: user_naver/kakao/app` 건은 발표일(`resultDate`) + `D+1` 총 2회 알림
+- **100% 전량 소진 (`#33-2`)**: 90% 선저장·인계는 정지 신호가 아님 — 남은 10%까지 건별 즉시 Push하며 이벤트 참여에 전량 소진
