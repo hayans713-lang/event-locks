@@ -1,7 +1,7 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-27 04:31 KST",
-  "updated_by": "yongaji",
+  "updated_at": "2026-12-27 06:28 KST",
+  "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": null,
     "expires_at": null,
@@ -78,26 +78,27 @@
       "last_tuned": "count"
     },
     "yt:songjiyong": {
-      "mode": "BACKOFF",
+      "mode": "LOCKED",
       "max_batch": 3,
-      "rest_min": 337,
+      "rest_min": 505,
       "consecutive_clean_sessions": 0,
       "fail_point": 1,
-      "fail_count_at_point": 1,
-      "safe_point": 8,
+      "fail_count_at_point": 2,
+      "safe_point": 3,
       "current_session_count": 1,
-      "rest_until": "2026-12-27T06:01:28+09:00",
-      "last_result": "FAIL by gomaji at 12/27 00:24 (pt=1)",
+      "rest_until": "2026-12-27T14:52:34+09:00",
+      "last_result": "LOCKED FAIL (shadow_hold pt=1 x2) by gomaji at 12/27 06:27",
       "last_owner": "gomaji",
       "updated_at": "2026-12-26 20:20 KST",
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
-      "status": "resting",
+      "status": "locked",
       "last_batch_by": "gomaji",
       "last_tuned": "count",
       "updated_by": "gomaji",
-      "last_batch_at": "2026-12-27T00:24:28+09:00",
-      "last_error": "shadow_hold: 1 comment posted 00:18 (yt:rdGlooMMdCA, @hAYanSYo), F5 own-view visible but NOT visible on anonymous newest (invidious.f5.si 60+ scan) and not in YouTube comment history -> canary FAIL"
+      "last_batch_at": "2026-12-27T06:27:00+09:00",
+      "last_error": "shadow_hold confirmed on yt:05iXWBwaft0 (@hAYanSYo 06:18): missing on F5, myactivity, and anonymous innertube newest 40",
+      "b87_note": "87차 06:12~06:27 KST. yt:05iXWBwaft0 (고용노동부·김영훈TV, D-0) — 68초+ 시청·고용노동부/김영훈TV 구독(신규→구독중)·좋아요 636→637[pressed]·댓글 06:18:16 게시(82자). 직후 같은 화면 0초 전 노출 → F5 재로딩 후 최신순(06:19)에서 사라짐, 댓글 수 1,381→1,384 사이 우리 댓글 미포함, myactivity '오늘' 항목 없음(06:27까지), 익명 innertube 최신순 40개(06:27)에서 @hAYanSYo 없음 → shadow_hold 확정. 재댓글 0·추가 액션 0. 증빙 work/b87/."
     },
     "yt:choiyoungran": {
       "mode": "BACKOFF",

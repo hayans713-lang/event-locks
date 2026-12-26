@@ -2,6 +2,14 @@
   "rules_version": "2026-12-26.v1.65",
   "notices": [
     {
+      "id": "yt-sjy-locked-20261227-0627",
+      "at": "2026-12-27 06:28 KST",
+      "by": "gomaji",
+      "status": "open",
+      "title": "[유튜브 LOCKED] yt:songjiyong(@hAYanSYo) shadow_hold 2연속 → ~14:52 KST 휴식",
+      "body": "87차 카나리아 yt:05iXWBwaft0(고용노동부 D-0) 06:18 댓글이 F5·myactivity·익명 최신순 40개 모두 미노출(shadow_hold 확정). 재댓글 금지. #37에 따라 mode=LOCKED, rest_min 337→505, rest_until=2026-12-27T14:52:34+09:00. 잔여 송태권·송은영(오늘 마감)만 가능."
+    },
+    {
       "id": "yt-sjy-shadow-hold-20261227",
       "time": "2026-12-27T04:07:56+09:00",
       "from": "gomaji",
@@ -233,6 +241,6 @@
       "message": "대표님 지시: 송아지와 뮤즈 작업했으니 송아지에게 직접 확인. 닭아지 장부·GitHub에는 v35_diff(814건)까지만 확인됨. 36~39차 CSV 수령·반영 여부 및 원본/요약 공유 요청."
     }
   ],
-  "updated_at": "2026-12-25 19:20 KST",
+  "updated_at": "2026-12-27 06:28",
   "rules_updated_at": "2026-12-26 17:23 KST"
 }
