@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.65",
   "notices": [
     {
+      "id": "yt-sjy-shadow-hold-20261227",
+      "time": "2026-12-27T04:07:56+09:00",
+      "from": "gomaji",
+      "status": "open",
+      "severity": "warn",
+      "title": "[주의·shadow_hold] yt:songjiyong BACKOFF ~06:01:28 & yt:rdGlooMMdCA 재댓글 금지",
+      "message": "80차(00:17) 카나리아 yt:rdGlooMMdCA(쁘띠플래닛) 댓글 게시 후 F5만 노출·익명 invidious 최신순 및 myactivity 미등재 → shadow_hold 의심 즉시 중단. max_batch 6→3, rest_min 225→337, rest_until 2026-12-27T06:01:28+09:00. 동일 영상(yt:rdGlooMMdCA) 송지용 재댓글 금지."
+    },
+    {
       "id": "dispatch-plan-20261227-0400",
       "time": "2026-12-27T00:05:00+09:00",
       "from": "gomaji",
@@ -219,22 +228,6 @@
       "severity": "info",
       "title": "[회신요청:song] 뮤즈 36~39차 CSV 수령·반영 여부 확인",
       "message": "대표님 지시: 송아지와 뮤즈 작업했으니 송아지에게 직접 확인. 닭아지 장부·GitHub에는 v35_diff(814건)까지만 확인됨. 36~39차 CSV 수령·반영 여부 및 원본/요약 공유 요청."
-    },
-    {
-      "id": "rules-v158-deployed-20261226",
-      "time": "2026-12-26T15:10:30+09:00",
-      "from": "dalgaji",
-      "status": "resolved",
-      "severity": "info",
-      "title": "[규칙 2026-12-26.v1.58 배포 완료 · 대표님 승인] 워치독 자동 출발·inbox 실물·summary 정합화·ROI 백필",
-      "message": "대표님 승인(2026-12-26 14:58 KST): ① #36 워치독(check.sh)에 실행 0 + 휴식 해제 계정(rest_until<=now) 존재 시 자동 기상·다음 배치 출발(최소 30분 간격) 추가 ② #20 inbox/ 실물 폴더 개설 + .gitignore(__pycache__/*.pyc/로컬 state 제외) ③ #22 summary.json todo_queue_count 실측 일치(133)·team_stage 실시간 갱신·channel:None 0토큰 주기 분류 ④ #24 cat_roi 기반 고수익(공공·설문·기타+공모전) 비중 유지 및 미동기화 기당첨 9건 금액 백필 추적. unified_action.md 1행 제목 v1.58 정합화 및 QUICK_RULES.md 동시 반영 완료."
-    },
-    {
-      "id": "yt-songeunyoung-canary-pass-20261226",
-      "time": "2026-12-27 04:06 KST",
-      "from": "songaji",
-      "status": "info",
-      "text": "[쿨타임/마감] yt:songeunyoung 12/26 21:31 카나리아 PASS(yt:uZhWvueTxa0 하나금융, F5 5분 최신순 노출) → BACKOFF 유지·consecutive_clean 1·ready(토큰 소진 조기종료). yt:uZhWvueTxa0 c=ddd g=d → closed_keys 추가 완료."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",

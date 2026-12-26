@@ -1,11 +1,12 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 22:50 KST",
+  "updated_at": "2026-12-27 00:24 KST",
   "updated_by": "gomaji",
   "ig_owner_lease": {
     "owner": "gomaji",
-    "expires_at": "2026-12-26T23:17:39+09:00",
-    "note": "claimed by gomaji"
+    "acquired_at": "2026-12-27T04:07:56+09:00",
+    "expires_at": "2026-12-27T04:52:56+09:00",
+    "note": "81차 IG todo 잔여 + 정식품 베지밀 (04:08 리셋 직후)"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -79,16 +80,16 @@
     },
     "yt:songjiyong": {
       "mode": "BACKOFF",
-      "max_batch": 6,
-      "rest_min": 225,
+      "max_batch": 3,
+      "rest_min": 337,
       "consecutive_clean_sessions": 0,
-      "fail_point": "session_7_shadow_hold",
+      "fail_point": 1,
       "fail_count_at_point": 1,
       "safe_point": 8,
-      "current_session_count": 7,
-      "rest_until": "2026-12-27T00:05:11+09:00",
-      "last_result": "FAIL by gomaji at 12/26 20:20 (pt=7)",
-      "last_owner": "songaji",
+      "current_session_count": 1,
+      "rest_until": "2026-12-27T06:01:28+09:00",
+      "last_result": "FAIL by gomaji at 12/27 00:24 (pt=1)",
+      "last_owner": "gomaji",
       "updated_at": "2026-12-26 20:20 KST",
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
@@ -96,8 +97,8 @@
       "last_batch_by": "gomaji",
       "last_tuned": "count",
       "updated_by": "gomaji",
-      "last_batch_at": "2026-12-26T20:20:45+09:00",
-      "last_error": "shadow_hold: 7 comments posted 19:50~20:14; 4 not visible on anonymous newest (yt:ucjVuNmDsNs/yt:-ricW54Llv0/yt:wx6fcgn9T80/yt:9znqm-LafR0), 3 visible (yt:XFExlZj9c7A/yt:45_sAKVUjS8/yt:YOLyimGkbjM)"
+      "last_batch_at": "2026-12-27T00:24:28+09:00",
+      "last_error": "shadow_hold: 1 comment posted 00:18 (yt:rdGlooMMdCA, @hAYanSYo), F5 own-view visible but NOT visible on anonymous newest (invidious.f5.si 60+ scan) and not in YouTube comment history -> canary FAIL"
     },
     "yt:choiyoungran": {
       "mode": "BACKOFF",
