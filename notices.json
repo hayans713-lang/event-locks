@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.55",
   "notices": [
     {
+      "id": "ig-manual-hodung-20261226",
+      "time": "2026-12-26T13:31:57+09:00",
+      "from": "songaji",
+      "status": "open",
+      "severity": "info",
+      "title": "[대표님 수동 인스타 댓글 +1 · #37 쿨타임 반영] 호둥이 교통안전 자화자찬",
+      "message": "2026-12-26 13:31경 대표님께서 호둥이 교통안전 자화자찬 댓글 이벤트(['ig:DhO0pkOFtYG'])에 @ 친구 태그 댓글 1회를 추가 수동 실행하셨습니다(2명 조건 충족). 오늘 수동 IG 합계: follow +2 / like +2 / comment +3 (score +3.1). #37 쿨타임 반영 및 마감 확인 부탁드립니다."
+    },
+    {
       "id": "ig-manual-qnix-20261226",
       "time": "2026-12-26T13:30:42+09:00",
       "from": "songaji",
