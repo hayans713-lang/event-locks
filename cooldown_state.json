@@ -1,11 +1,12 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 18:11 KST",
+  "updated_at": "2026-12-26 18:30 KST",
   "updated_by": "dalgaji",
   "ig_owner_lease": {
-    "owner": null,
-    "expires_at": null,
-    "note": "released by songaji"
+    "owner": "dalgaji",
+    "acquired_at": "2026-12-26T18:30:43+09:00",
+    "expires_at": "2026-12-26T20:00:43+09:00",
+    "note": "123차 배치(SOVS + todo_queue 0순위 · 잔여 한도 follow 5 / score 3.6)"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -36,8 +37,8 @@
       "last_updated_by": "songaji",
       "last_updated_at": "2026-12-26T15:22:46+09:00",
       "last_tuned": "count",
-      "ig_owner_lease": "songaji",
-      "status": "resting",
+      "ig_owner_lease": "dalgaji",
+      "status": "running",
       "last_owner": "songaji",
       "updated_at": "2026-12-26 14:46 KST",
       "session_manual_offset_applied": {
