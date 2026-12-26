@@ -2,6 +2,11 @@
   "rules_version": "2026-12-26.v1.53",
   "notices": [
     {
+      "at": "2026-12-26 12:43 KST",
+      "by": "gomaji",
+      "msg": "[0토큰 워치독 버그 전파 · 송아지 제보] 오래된 waiting(문자 인증 대기 등) 좀비 handoff 때문에 check.sh가 매시간 exit 1(작업 중 오인)로 스킵될 수 있음. 곰아지도 12/13 waiting 좀비 1건 취소 완료(본부 check.sh에는 waiting 조건 없음). 닭아지·용아지도 handoffs/*/meta.json 내 오래된 waiting 정리 + check.sh waiting 2시간 이상 경과 무시 조건 점검 권장."
+    },
+    {
       "at": "2026-12-26 12:35 KST",
       "by": "gomaji",
       "msg": "[대표님 직접참여 5건 v1.53 반영 + 용아지 토큰 89% 인계] todo_queue 5건 제거(142→138). 1계정 단독 마감 3건(ig:DhMtPCrPIDU · ig:DhCwAIbkQYq · meta:893b03b40dbd) closed_keys 추가(done=1456). 남은 3인 회수 대기 2건(yt:OFGnWdaEEoc · googleform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw)은 closed_keys 미등록(c=dxx, g=x). 용아지 토큰 89%: 13:08 롯데캐슬(송태권)·13:52 롯데캐슬(송은영) 및 v1.53 백필 91건(D-0 3건·D-1 31건) 미진행 시 닭아지/송아지 인계 백업 부탁."
