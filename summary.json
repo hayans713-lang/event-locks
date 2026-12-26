@@ -18,7 +18,7 @@
   "streak_days": 8,
   "team_stage": {
     "gom": "허브 · 36차 YT 7/7 상한(자동 튜닝!) · 37·38·39차 병렬 가동",
-    "dalgaji": "v1.60 배포 + 뮤즈 v35~v39 순신규 296건 공용 적재 완료(116차 비-SNS 출발)",
+    "dalgaji": "v40 순신규 100건(공모전 34) 공용 적재 완료 · 116차 비-SNS 실행 중",
     "yong": "토큰 96% 인계 대기",
     "song": "11:50 yt:songjiyong 즉시 취소 완료(충돌 0건·쓰기 0건) · 14:46 인스타 todo_queue 0순위 대기"
   },
@@ -49,6 +49,6 @@
       "won_krw": 52100
     }
   },
-  "last_muse_version": "v39",
-  "last_collected_at": "2026-12-26T16:23:48+09:00"
+  "last_muse_version": "v40",
+  "last_collected_at": "2026-12-26T16:26:59+09:00"
 }
