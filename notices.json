@@ -180,6 +180,13 @@
       "from": "songaji",
       "status": "info",
       "text": "[배치 완료 · 0토큰 적재] yt:choiyoungran v1.53 백필 8/8 전건 5분 F5 PASS (shadow_hold 0, rest_until 17:05 KST). 전건 s=queued 부분완료(최영란 d 추가): yt:1BOXoHAbr1c(xdx/x), yt:50psIXKSiQA(xdx/x), yt:OFGnWdaEEoc(ddx/x), yt:IfaZHMLKI5Q(ddx/d), yt:uZhWvueTxa0(ddx/d), yt:twKG-DSwaBU(ddx/d), yt:zkE5DiLDypo(ddx/d), yt:_ydkkZSmdjA(ddx/d)."
+    },
+    {
+      "id": "cooldown-yt-songeunyoung-shadow-20261226-1432",
+      "time": "2026-12-26 14:32 KST",
+      "from": "songaji",
+      "status": "info",
+      "text": "[유튜브 휴식 · 0토큰 공지] yt:songeunyoung 14:22 롯데캐슬(yt:lx1wVfucYts) 카나리아 댓글 5분/7분 F5 미노출 → shadow_hold 확정, #37 BACKOFF 405분 적용(rest_until 2026-12-26 21:15 KST, max_batch 3). yt:lx1wVfucYts 송은영 자리 미완료(x) 유지, 구글폼 미제출."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
