@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 18:54 KST",
+  "updated_at": "2026-12-26 19:58 KST",
   "updated_by": "dalgaji",
   "ig_owner_lease": null,
   "weights": {
@@ -54,21 +54,24 @@
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
-      "max_batch": 4,
+      "max_batch": 5,
       "rest_min": 240,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 0,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 4,
-      "rest_until": "2026-12-26T19:13:40+09:00",
-      "last_result": "OK by dalgaji at 12/26 15:13 (+f=0/+b=4/+s=0.0)",
+      "rest_until": "2026-12-26T23:58:01+09:00",
+      "last_result": "OK by dalgaji at 12/26 19:58 (+f=0/+b=4/+s=0.0)",
       "last_owner": "songaji",
       "updated_at": "2026-12-26T15:13:40+09:00",
       "updated_by": "dalgaji",
       "last_error": null,
       "last_batch_by": "dalgaji",
-      "last_batch_at": "2026-12-26T15:13:40+09:00"
+      "last_batch_at": "2026-12-26T15:13:40+09:00",
+      "current_session_new_follow": 0,
+      "current_session_score": 0.0,
+      "last_tuned": "count"
     },
     "yt:songjiyong": {
       "mode": "EXPLORE",
