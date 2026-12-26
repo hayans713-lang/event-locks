@@ -1,10 +1,10 @@
 {
-  "updated_at": "2026-12-26 23:31",
+  "updated_at": "2026-12-27 04:22",
   "hub": "gomaji",
   "total": 4029,
-  "done": 1500,
+  "done": 1506,
   "locked": 3391,
-  "todo": 89,
+  "todo": 82,
   "d0": 1,
   "queued": 1027,
   "won": 14,
@@ -12,12 +12,12 @@
   "won_amount_known_count": 13,
   "won_amount_note": "data.json 기준 금액 확인 won 13건 합계(기존 5건 61,000 + b115 백필 8건 52,100). 미상 1건(톨이의 설문 메가커피 종류 미기재).",
   "announce_today_count": 316,
-  "todo_queue_count": 89,
+  "todo_queue_count": 82,
   "won_monthly_krw": 113100,
   "won_monthly_month": "2026-12",
   "streak_days": 8,
   "team_stage": {
-    "gom": "🏆 79차 v47·v48 완료 — 누적 done=1,500건 돌파! (04:00 리셋 대기)",
+    "gom": "81차 IG 6건 클린 완료(베지밀 0순위 포함, fail:false, rest~06:57) · done=1506 · 82·83차 실행중",
     "dalgaji": "127차 yt:songtaegwon(5건) 실행 중 · 128차 v44~46 비SNS 완료(신규 3건) · 현황판 헤더 업데이트 시각 반영 완료",
     "yong": "토큰 96% 인계 대기",
     "song": "04:07 새벽 비인스타·정찰 완료(종료 3키 마감·40955 문항 확인·IG DM 알림 1건 09:00 점검 예정) · 07:00+ 낮 배치 대기"

@@ -3,10 +3,9 @@
   "updated_at": "2026-12-27 00:24 KST",
   "updated_by": "gomaji",
   "ig_owner_lease": {
-    "owner": "gomaji",
-    "acquired_at": "2026-12-27T04:07:56+09:00",
-    "expires_at": "2026-12-27T04:52:56+09:00",
-    "note": "81차 IG todo 잔여 + 정식품 베지밀 (04:08 리셋 직후)"
+    "owner": null,
+    "expires_at": null,
+    "note": "released after gomaji b81 clean (6 done, score 7.1, rest~06:57:13)"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -22,13 +21,13 @@
       "rest_min": 160,
       "min_action_gap_sec": 10,
       "min_post_gap_sec": 45,
-      "consecutive_clean_sessions": 0,
+      "consecutive_clean_sessions": 1,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_new_follow": 6,
-      "current_session_score": 8.2,
-      "rest_until": "2026-12-27T01:50:44+09:00",
+      "current_session_new_follow": 5,
+      "current_session_score": 7.1,
+      "rest_until": "2026-12-27T06:57:13+09:00",
       "last_result": "OK by gomaji at 12/26 22:50 (+f=6/+b=0/+s=8.2)",
       "current_session_count": 0,
       "current_session_likes": 6,
