@@ -234,7 +234,7 @@ def record_cmd(args):
                 tune_mode = "rest" if acc.get("last_tuned") == "count" else "count"
             if tune_mode == "rest":
                 floor = 60
-                step = 20 if is_ig else 30
+                step = 40 if is_ig else 30  # v1.65+ user approved 2x faster IG rest shrink
                 acc["rest_min"] = max(floor, int(acc.get("rest_min", 180)) - step)
                 acc["last_tuned"] = "rest"
             else:
