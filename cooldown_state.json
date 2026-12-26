@@ -1,6 +1,6 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 17:23 KST",
+  "updated_at": "2026-12-26 18:11 KST",
   "updated_by": "dalgaji",
   "ig_owner_lease": {
     "owner": null,
@@ -54,7 +54,21 @@
         "applied_at": "2026-12-26T14:52:08+09:00",
         "note": "rest_until 14:45:38 만료 → 새 세션 시작 시 대표님 수동 IG 4건 차감 반영(남은 한도 follow 4 / score 2.5)"
       },
-      "batch_note": "14:46 todo_queue 0순위 batch: 4건 액션(데일리홈케어 f1/l1/c1, 쉘니스 c1, 한화자산운용 c1, 해진공 l1/c1) + 기참여 2건(케이웰·블루박스) done 마감. 소모 follow 1·like 2·comment 4 = score 2.4 (수동 4.5 포함 6.9/7.0)."
+      "batch_note": "14:46 todo_queue 0순위 batch: 4건 액션(데일리홈케어 f1/l1/c1, 쉘니스 c1, 한화자산운용 c1, 해진공 l1/c1) + 기참여 2건(케이웰·블루박스) done 마감. 소모 follow 1·like 2·comment 4 = score 2.4 (수동 4.5 포함 6.9/7.0).",
+      "pending_manual_offset": {
+        "follow": 3,
+        "like": 1,
+        "comment": 1,
+        "score": 3.4,
+        "events": [
+          "고흥군 연말결산 투표 (+1f 추정)",
+          "K-water SNS 만족도 (+1f 추정)",
+          "외교부 SNS 만족도 (+1f/+1l/+1c 추정)"
+        ],
+        "recorded_at": "2026-12-26T18:11:42+09:00",
+        "recorded_by": "dalgaji",
+        "note": "17:50 대표님 수동 IG 팔로우·좋아요·댓글 수행(KIEP·대구서구 제외 보수적 3f/1l/1c, score 3.4). 18:22 새 세션 시작 시 잔여 한도 = follow 5 / score 3.6으로 차감 적용!"
+      }
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
