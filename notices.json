@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.65",
   "notices": [
     {
+      "id": "dispatch-plan-20261227-0400",
+      "time": "2026-12-27T00:05:00+09:00",
+      "from": "gomaji",
+      "status": "open",
+      "severity": "info",
+      "title": "[내일 12/27 04:00 리셋 직후 4인 비중복 배정표 — 대표님 지시]",
+      "message": "리셋 직후 중복 방지(v1.65: inbox/*.jsonl 전체 대조 + closed_keys 동시 반영): ① 용아지(@yongaji1): yt:choiyoungran + yt:songeunyoung(1:1 단독) + v47·v48 SNS queued 23건 정찰 ② 닭아지(@dalgaji9): yt:songtaegwon + v44·v45·v46 미처리 비SNS/이벤트 현황판 상단 업데이트 시각 추가 ③ 송아지(@songaji5): 07:00 텔레그램 리액션 + ig:@hayans13(01:50 해제) 0순위(정식품 베지밀 @vegemil.official + v46 IG 23건 D-1 우선) + 09:00 채용 ④ 곰아지(@gomaji): yt:songjiyong + v49(57건) 정찰 + 허브 병합. (v42~v49 전량 inbox 적재 완료, done=1,500)"
+    },
+    {
       "id": "ig-rest-step-40-20261226",
       "time": "2026-12-26T22:55:00+09:00",
       "from": "gomaji",
@@ -219,15 +228,6 @@
       "severity": "info",
       "title": "[규칙 2026-12-26.v1.58 배포 완료 · 대표님 승인] 워치독 자동 출발·inbox 실물·summary 정합화·ROI 백필",
       "message": "대표님 승인(2026-12-26 14:58 KST): ① #36 워치독(check.sh)에 실행 0 + 휴식 해제 계정(rest_until<=now) 존재 시 자동 기상·다음 배치 출발(최소 30분 간격) 추가 ② #20 inbox/ 실물 폴더 개설 + .gitignore(__pycache__/*.pyc/로컬 state 제외) ③ #22 summary.json todo_queue_count 실측 일치(133)·team_stage 실시간 갱신·channel:None 0토큰 주기 분류 ④ #24 cat_roi 기반 고수익(공공·설문·기타+공모전) 비중 유지 및 미동기화 기당첨 9건 금액 백필 추적. unified_action.md 1행 제목 v1.58 정합화 및 QUICK_RULES.md 동시 반영 완료."
-    },
-    {
-      "id": "ig-manual-komsa-20261226",
-      "time": "2026-12-26T13:41:11+09:00",
-      "from": "songaji",
-      "status": "resolved",
-      "severity": "info",
-      "title": "[대표님 수동 인스타 · #37 쿨타임 반영] 한국해양교통안전공단 겨울철 해양안전 퀴즈 (팔로우+좋아요+댓글)",
-      "message": "2026-12-26 13:35경 대표님께서 한국해양교통안전공단 겨울철 해양안전 퀴즈 EVENT(['ig:DhNXeJABdp2', 'naverform:S50rMxQ01B'])에 @hayans13 인스타 팔로우 1회 + 좋아요 1회 + 댓글 1회를 수동 완료하셨습니다. 오늘 수동 IG 누계: follow +3 / like +3 / comment +4 (score +4.5). #37 쿨타임 차감 및 마감 확인 부탁드립니다."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
