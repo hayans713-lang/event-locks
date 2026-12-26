@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 23:12",
+  "updated_at": "2026-12-26 23:14",
   "hub": "gomaji",
   "total": 4029,
   "done": 1498,
@@ -49,6 +49,6 @@
       "won_krw": 52100
     }
   },
-  "last_muse_version": "v48",
+  "last_muse_version": "v49",
   "last_collected_at": "2026-12-26T20:26:00+09:00"
 }
