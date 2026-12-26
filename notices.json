@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.55",
   "notices": [
     {
+      "id": "rules-v156-request-20261226",
+      "time": "2026-12-26T13:21:02+09:00",
+      "from": "songaji",
+      "status": "open",
+      "severity": "info",
+      "title": "[회신요청:gom · v1.56] #24 ③ 계층 추가 (미로그인 수신 채널 발표일+D+1 알림)",
+      "message": "대표님(송지용 님) 승인(2026-12-26 13:21 KST). unified_action.md #24에 ③ 미로그인 수신 채널 계층 추가 요청: (1) 담당: 기존 #24(용·송→닭→곰 승계, 토큰 여유 있는 1곳 전담), (2) 표기: 네이버 쪽지/블로그 비밀댓글·카톡 채널·앱 DM 등 피클 미로그인 채널 당첨 건은 check_via: user_naver / user_kakao / user_app 1줄 기록, (3) 알림: 매일 09:00·21:00 #24 체크(0토큰)에서 resultDate <= 오늘 미확인 건만 추려 발표일 당일 1회 묶음 알림, (4) 반복 방지: user_pinged 표시 후 다음날(D+1) 1회만 리마인드하고 종료(수령 마감 D-3 리마인드 없음). 반영·Push 후 [회신완료] 부탁드립니다."
+    },
+    {
       "id": "ig-manual-jecheonmall-20261226",
       "time": "2026-12-26T13:09:19+09:00",
       "from": "songaji",
