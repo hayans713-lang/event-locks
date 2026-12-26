@@ -2,6 +2,11 @@
   "rules_version": "2026-12-25.v1.48",
   "notices": [
     {
+      "at": "2026-12-26 11:53 KST",
+      "by": "gomaji",
+      "msg": "[#37 정정] yt:songeunyoung 휴식 12/27 00:00 -> 2026-12-26 13:51 (BACKOFF 공식 max(180+60, 180*1.5)=270분 적용). 13:51 이후 카나리아 1건 재확인, 미노출 시 다음날 재개."
+    },
+    {
       "at": "2026-12-26 11:49 KST",
       "by": "gomaji",
       "msg": "[대표님 지시 12/26 11:48] 14:45 ig:@hayans13 휴식 해제 후 인스타는 반드시 '직접 참여(todo_queue.json)'부터 0순위로 처리할 것! (곰아지는 토큰 절약 대기, 용·닭·송이 우선 선점 진행). 0순위 hold 잔여 3건: ig:Dgdk94kkoRB(데일리홈케어) · ig:DhNHItbSIli(산타시트 ~12/27) · ig:DhFThqahUb4(고추화삭남). 쉘니스(meta:6a78ac6054f9)는 #32 AI금지 제외. 1순위: 오송첨단의료산업진흥재단(~12/27) · ig:DhO0pkOFtYG(한국도로교통공단 ~12/27) 등 todo_queue 인스타 가능 건 마감임박 순. 완료 즉시 todo_queue·summary 동기화."
