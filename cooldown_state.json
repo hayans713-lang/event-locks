@@ -1,11 +1,11 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 15:15 KST",
-  "updated_by": "dalgaji",
+  "updated_at": "2026-12-26 15:22 KST",
+  "updated_by": "songaji",
   "ig_owner_lease": {
-    "owner": "songaji",
-    "expires_at": "2026-12-26T16:02:08+09:00",
-    "note": "claimed by songaji"
+    "owner": null,
+    "expires_at": null,
+    "note": "released by songaji"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -16,28 +16,28 @@
   "accounts": {
     "ig:@hayans13": {
       "mode": "EXPLORE",
-      "max_new_follow": 7,
+      "max_new_follow": 8,
       "max_score": 7.0,
       "rest_min": 180,
       "min_action_gap_sec": 10,
       "min_post_gap_sec": 45,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 0,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_new_follow": 3,
-      "current_session_score": 4.5,
-      "rest_until": null,
-      "last_result": "OK by gomaji at 12/26 11:45 (+f=6/+b=0/+s=8.1)",
+      "current_session_new_follow": 4,
+      "current_session_score": 6.9,
+      "rest_until": "2026-12-26T18:22:46+09:00",
+      "last_result": "OK by songaji at 12/26 15:22 (+f=1/+b=4/+s=2.4)",
       "current_session_count": 0,
-      "current_session_likes": 3,
-      "current_session_comments": 4,
+      "current_session_likes": 5,
+      "current_session_comments": 8,
       "last_error_at": null,
       "last_updated_by": "songaji",
-      "last_updated_at": "2026-12-26T14:52:08+09:00",
+      "last_updated_at": "2026-12-26T15:22:46+09:00",
       "last_tuned": "count",
       "ig_owner_lease": "songaji",
-      "status": "running",
+      "status": "resting",
       "last_owner": "songaji",
       "updated_at": "2026-12-26 14:46 KST",
       "session_manual_offset_applied": {
@@ -53,25 +53,26 @@
         ],
         "applied_at": "2026-12-26T14:52:08+09:00",
         "note": "rest_until 14:45:38 만료 → 새 세션 시작 시 대표님 수동 IG 4건 차감 반영(남은 한도 follow 4 / score 2.5)"
-      }
+      },
+      "batch_note": "14:46 todo_queue 0순위 batch: 4건 액션(데일리홈케어 f1/l1/c1, 쉘니스 c1, 한화자산운용 c1, 해진공 l1/c1) + 기참여 2건(케이웰·블루박스) done 마감. 소모 follow 1·like 2·comment 4 = score 2.4 (수동 4.5 포함 6.9/7.0)."
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
       "max_batch": 4,
       "rest_min": 240,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 0,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_count": 4,
-      "rest_until": "2026-12-26T19:13:40+09:00",
-      "last_result": "OK by dalgaji at 12/26 15:13 (+f=0/+b=4/+s=0.0)",
+      "current_session_count": 3,
+      "rest_until": "2026-12-26T13:07:29+09:00",
+      "last_result": "OK by dalgaji b110 (+b=3, F5 pass)",
       "last_owner": "songaji",
-      "updated_at": "2026-12-26T15:13:40+09:00",
+      "updated_at": "2026-12-26T04:32:37+09:00",
       "updated_by": "dalgaji",
       "last_error": null,
       "last_batch_by": "dalgaji",
-      "last_batch_at": "2026-12-26T15:13:40+09:00"
+      "last_batch_at": "2026-12-26T09:09:15+09:00"
     },
     "yt:songjiyong": {
       "mode": "EXPLORE",
