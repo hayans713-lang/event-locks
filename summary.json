@@ -12,13 +12,13 @@
   "won_amount_known_count": 13,
   "won_amount_note": "data.json 기준 금액 확인 won 13건 합계(기존 5건 61,000 + b115 백필 8건 52,100). 미상 1건(톨이의 설문 메가커피 종류 미기재).",
   "announce_today_count": 316,
-  "todo_queue_count": 117,
+  "todo_queue_count": 116,
   "won_monthly_krw": 113100,
   "won_monthly_month": "2026-12",
   "streak_days": 8,
   "team_stage": {
     "gom": "허브 · 36차 YT 7/7 상한(자동 튜닝!) · 37·38·39차 병렬 가동",
-    "dalgaji": "122차 완료(광산구보 4/4 마감직전 완성) · 121차 실행 중 · 18:22 인스타 대기",
+    "dalgaji": "121·122차 완료(광산구보·S0016·아이펠 4/4 done + 네이버 10건 팩) · 18:22 인스타 대기",
     "yong": "토큰 96% 인계 대기",
     "song": "17:12 비SNS 정찰 완료(todo -6 직접반영·closed 2951) · 18:22 인스타/19:30 송지용 대기 (토큰 85%+)"
   },
