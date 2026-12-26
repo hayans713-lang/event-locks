@@ -130,12 +130,12 @@
       "safe_point": null,
       "current_session_count": 1,
       "rest_until": "2026-12-26T21:15:28+09:00",
-      "last_result": "SHADOW_HOLD by songaji at 12/26 14:30 (yt:lx1wVfucYts canary 14:22 comment missing on F5 at 14:27 & 14:29)",
+      "last_result": "CLAIMED by songaji at 12/26 21:22 KST (rest 21:15 expired, BACKOFF canary max 3)",
       "last_owner": "songaji",
-      "updated_at": "2026-12-26 14:32 KST",
+      "updated_at": "2026-12-26 21:22 KST",
       "current_session_new_follow": 0,
       "current_session_score": 0.0,
-      "status": "resting",
+      "status": "active",
       "last_batch_by": "songaji"
     }
   }
