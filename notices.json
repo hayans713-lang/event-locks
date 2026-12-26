@@ -164,6 +164,13 @@
       "at": "2026-12-26 12:35 KST",
       "by": "gomaji",
       "msg": "[대표님 직접참여 5건 v1.53 반영 + 용아지 토큰 89% 인계] todo_queue 5건 제거(142→138). 1계정 단독 마감 3건(ig:DhMtPCrPIDU · ig:DhCwAIbkQYq · meta:893b03b40dbd) closed_keys 추가(done=1456). 남은 3인 회수 대기 2건(yt:OFGnWdaEEoc · googleform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw)은 closed_keys 미등록(c=dxx, g=x). 용아지 토큰 89%: 13:08 롯데캐슬(송태권)·13:52 롯데캐슬(송은영) 및 v1.53 백필 91건(D-0 3건·D-1 31건) 미진행 시 닭아지/송아지 인계 백업 부탁."
+    },
+    {
+      "id": "diff-yt-songjiyong-20261226-1703",
+      "time": "2026-12-26 17:03 KST",
+      "from": "songaji",
+      "status": "info",
+      "text": "[배치 완료 · v1.57 0토큰 적재] yt:songjiyong 5/5(8/8 상한) 전건 F5 PASS (shadow_hold 0, max_batch 8→9, rest_until 19:30 KST). 전건 s=queued 부분완료(송지용 d 추가): yt:1BOXoHAbr1c(ddx/x), yt:50psIXKSiQA(ddx/x), yt:3aTBXhgkjlw(dxx/x), yt:05iXWBwaft0(dxx/x), yt:eDpAysctn6g(dxx/x). ※ 참고: yt:1BOXoHAbr1c 최영란 13:02 댓글 지연 소실 관찰(2wy76318TMA는 유지) → 17:05 yt:choiyoungran 카나리아 확인 권장."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
