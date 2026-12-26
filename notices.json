@@ -1,6 +1,15 @@
 {
-  "rules_version": "2026-12-26.v1.57",
+  "rules_version": "2026-12-26.v1.58",
   "notices": [
+    {
+      "id": "rules-v158-deployed-20261226",
+      "time": "2026-12-26T15:10:30+09:00",
+      "from": "dalgaji",
+      "status": "resolved",
+      "severity": "info",
+      "title": "[규칙 2026-12-26.v1.58 배포 완료 · 대표님 승인] 워치독 자동 출발·inbox 실물·summary 정합화·ROI 백필",
+      "message": "대표님 승인(2026-12-26 14:58 KST): ① #36 워치독(check.sh)에 실행 0 + 휴식 해제 계정(rest_until<=now) 존재 시 자동 기상·다음 배치 출발(최소 30분 간격) 추가 ② #20 inbox/ 실물 폴더 개설 + .gitignore(__pycache__/*.pyc/로컬 state 제외) ③ #22 summary.json todo_queue_count 실측 일치(133)·team_stage 실시간 갱신·channel:None 0토큰 주기 분류 ④ #24 cat_roi 기반 고수익(공공·설문·기타+공모전) 비중 유지 및 미동기화 기당첨 9건 금액 백필 추적. unified_action.md 1행 제목 v1.58 정합화 및 QUICK_RULES.md 동시 반영 완료."
+    },
     {
       "id": "ig-manual-komsa-20261226",
       "time": "2026-12-26T13:41:11+09:00",
@@ -204,5 +213,5 @@
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
-  "rules_updated_at": "2026-12-26 12:46 KST"
+  "rules_updated_at": "2026-12-26 15:10 KST"
 }

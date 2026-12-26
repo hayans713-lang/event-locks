@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26 14:48",
+  "updated_at": "2026-12-26 15:10",
   "hub": "gomaji",
   "total": 4029,
   "done": 1461,
@@ -12,13 +12,13 @@
   "won_amount_known_count": 5,
   "won_amount_note": "data.json 내 금액 확인 won 5건 합계(3k+3k+5k+40k+10k). 이전 9건은 금액 미동기화(null/수집 후 합산)",
   "announce_today_count": 316,
-  "todo_queue_count": 174,
+  "todo_queue_count": 133,
   "won_monthly_krw": 61000,
   "won_monthly_month": "2026-12",
   "streak_days": 8,
   "team_stage": {
     "gom": "허브 · 36차 YT 7/7 상한(자동 튜닝!) · 37·38·39차 병렬 가동",
-    "dalgaji": "109차 비-SNS 마감 완료 (토큰 92% 인계)",
+    "dalgaji": "114차 yt:songtaegwon(4슬롯) 실행 중 · v1.58 규칙 배포·inbox 개설 완료",
     "yong": "토큰 96% 인계 대기",
     "song": "11:50 yt:songjiyong 즉시 취소 완료(충돌 0건·쓰기 0건) · 14:46 인스타 todo_queue 0순위 대기"
   },

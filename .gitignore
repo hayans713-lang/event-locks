@@ -1,0 +1,3 @@
+scripts/__pycache__/
+*.pyc
+state/last_full_read_date.txt
