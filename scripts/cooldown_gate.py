@@ -39,7 +39,7 @@ def save_state(path, state):
 
 
 def maybe_release_expired_lease(path, state, now):
-    lease = state.get("ig_owner_lease", {})
+    lease = state.get("ig_owner_lease") or {}
     owner = lease.get("owner")
     exp = parse_iso(lease.get("expires_at"))
     if owner and exp and exp <= now:
@@ -79,7 +79,7 @@ def check_cmd(args):
         save_state(args.file, state)
 
     if args.account.startswith("ig:"):
-        lease = state.get("ig_owner_lease", {})
+        lease = state.get("ig_owner_lease") or {}
         owner = lease.get("owner")
         exp = parse_iso(lease.get("expires_at"))
         if owner and owner != args.who and exp and exp > now:
@@ -111,7 +111,7 @@ def claim_cmd(args):
         print("OK: lease only required for ig:* accounts")
         return 0
     now = now_kst()
-    lease = state.get("ig_owner_lease", {})
+    lease = state.get("ig_owner_lease") or {}
     owner = lease.get("owner")
     exp = parse_iso(lease.get("expires_at"))
     if owner and owner != args.who and exp and exp > now:
@@ -140,7 +140,7 @@ def claim_cmd(args):
 
 def release_cmd(args):
     state = load_state(args.file)
-    lease = state.get("ig_owner_lease", {})
+    lease = state.get("ig_owner_lease") or {}
     if lease.get("owner") == args.who or args.force:
         state["ig_owner_lease"] = {
             "owner": None,

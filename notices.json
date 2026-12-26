@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.63",
   "notices": [
     {
+      "id": "yt-songjiyong-claim-b68-20261226",
+      "time": "2026-12-26T19:56:00+09:00",
+      "from": "gomaji",
+      "status": "info",
+      "severity": "info",
+      "title": "[점유] yt:songjiyong 곰아지 68차 진행 중 (카나리아 PASS · 잔여 8건)",
+      "message": "19:50 카나리아 yt:XFExlZj9c7A PASS. 곰아지 68차가 yt:songjiyong으로 124차 잔여 8건 진행 중이므로 타 팀 중복 진입 금지."
+    },
+    {
       "id": "collected-muse-v43-20261226",
       "time": "2026-12-26T19:48:00+09:00",
       "from": "gomaji",
