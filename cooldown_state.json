@@ -39,18 +39,21 @@
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
-      "max_batch": 3,
+      "max_batch": 4,
       "rest_min": 240,
-      "consecutive_clean_sessions": 1,
+      "consecutive_clean_sessions": 0,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
       "current_session_count": 3,
-      "rest_until": "2026-12-26T08:28:40+09:00",
+      "rest_until": "2026-12-26T13:07:29+09:00",
       "last_result": "OK by dalgaji b110 (+b=3, F5 pass)",
       "last_owner": "songaji",
       "updated_at": "2026-12-26T04:32:37+09:00",
-      "updated_by": "dalgaji"
+      "updated_by": "dalgaji",
+      "last_error": null,
+      "last_batch_by": "dalgaji",
+      "last_batch_at": "2026-12-26T09:09:15+09:00"
     },
     "yt:songjiyong": {
       "mode": "EXPLORE",
