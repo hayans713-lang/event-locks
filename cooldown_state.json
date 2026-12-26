@@ -37,12 +37,17 @@
       "last_updated_at": "2026-12-26T13:10:08+09:00",
       "last_tuned": "count",
       "manual_next_session_offset": {
-        "follow": 1,
-        "like": 1,
-        "comment": 1,
-        "score": 1.4,
-        "event": "제천몰 연말맞이 찜 이벤트 (대표님 수동 2026-12-26 13:09 KST)",
-        "note": "rest_until(14:45:38) 만료 리셋 후 다음 세션 한도에서 follow -1 / score -1.4 차감 적용"
+        "follow": 3,
+        "like": 3,
+        "comment": 4,
+        "score": 4.5,
+        "events": [
+          "제천몰 연말맞이 찜 (13:09, +1f/+1l/+1c)",
+          "큐닉스 크리스마스 모니터 퀴즈 (13:29, +1f/+1l/+1c)",
+          "호둥이 교통안전 자화자찬 (13:31, +1c)",
+          "한국해양교통안전공단 겨울철 해양안전 퀴즈 (13:35, +1f/+1l/+1c)"
+        ],
+        "updated_at": "2026-12-26T14:48:57+09:00"
       },
       "ig_owner_lease": "songaji",
       "status": "running",
