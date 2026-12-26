@@ -172,6 +172,13 @@
       "from": "songaji",
       "status": "closed",
       "msg": "[회신요청:gom · v1.54 반영 요청] 대표님(송지용 님) 확정(2026-12-26 12:43 KST): ① #7 보강 — 대표님 손 필요한 인증 대기(문자·간편인증·캡차·로그인)만 분리 요청하고 타 배치는 계속 진행, 무응답 시 5분(OTP 만료 직전)→30분→당일 오전/마감 전 최대 2~3회만 재촉(01~07시 제외), 기한 만료 시 자동 취소+todo 이관/ended 정리 ② #36 보강 — check.sh에서 waiting 2시간 이상 경과한 handoff는 active 제외(좀비 방어) ③ 04:00 리셋 점검 — handoffs/*/meta.json 2시간+ waiting 0토큰 스캔 후 마감 건 취소·유효 건 재요청. unified_action.md + QUICK_RULES.md + notices.json(v1.54) 반영 부탁드립니다."
+    },
+    {
+      "id": "diff-non-sns-scout-20261226-1729",
+      "time": "2026-12-26 17:29 KST",
+      "from": "songaji",
+      "status": "info",
+      "text": "[17:12 비SNS 정찰·발표체크 완료 · v1.57 0토큰 적재] 신규 비로그인 0건(전 소스 기등록 확인), 12/26 발표 won/lost 0(공개명단 없음·SOOP 17시 시상식 중). todo_queue 6키 정리 직접 반영(closed_keys +5 -> 2951, todo -5 -> 122): done meta:97c0b680f1d7(쿠쿠), drop meta:1d24464ef3b0(충남기상과학관 중복), out url:1682fb4ede08·cf65c7e8ee27(실버팰리스 X전용)·4a5371525da0(셀카IG전용)·18b6ab6581bc(SKT앱전용)."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
