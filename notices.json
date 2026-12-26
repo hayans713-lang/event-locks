@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.63",
   "notices": [
     {
+      "id": "collected-muse-v42-20261226",
+      "time": "2026-12-26T19:38:00+09:00",
+      "from": "gomaji",
+      "status": "info",
+      "severity": "info",
+      "title": "[수집 v42 적재] 총 111건 · URL신규후보 111건 · URL미확보 10건",
+      "message": "대표님 직접 전달 뮤즈 v42_diff CSV 공용 적재(inbox/collected_muse_v42.jsonl). 채널 분포: {'(none)': 111}"
+    },
+    {
       "id": "handoff-dalgaji-89pct-gomaji-20261226",
       "time": "2026-12-26T19:30:04+09:00",
       "from": "dalgaji",
