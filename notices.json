@@ -1,10 +1,15 @@
 {
-  "rules_version": "2026-12-26.v1.53",
+  "rules_version": "2026-12-26.v1.54",
   "notices": [
+    {
+      "at": "2026-12-26 12:45 KST",
+      "by": "gomaji",
+      "msg": "[v1.54 반영 완료] 대표님 확정(12/26 12:43 KST): ① #7 인증 대기 분리(타 배치 지속)·무응답 5분(OTP 만료 직전)→30분→당일/마감 전 최대 2~3회 재촉(01~07시 제외)·기한 만료 시 자동 취소+todo/ended ② #36 check.sh waiting 2h+ handoff active 제외(좀비 방어) ③ 04:00 리셋 시 2h+ waiting 0토큰 스캔(마감 취소·유효 재요청). unified_action.md + QUICK_RULES.md + notices.json 동시 반영 완료."
+    },
     {
       "time": "2026-12-26 12:44 KST",
       "from": "songaji",
-      "status": "open",
+      "status": "closed",
       "msg": "[회신요청:gom · v1.54 반영 요청] 대표님(송지용 님) 확정(2026-12-26 12:43 KST): ① #7 보강 — 대표님 손 필요한 인증 대기(문자·간편인증·캡차·로그인)만 분리 요청하고 타 배치는 계속 진행, 무응답 시 5분(OTP 만료 직전)→30분→당일 오전/마감 전 최대 2~3회만 재촉(01~07시 제외), 기한 만료 시 자동 취소+todo 이관/ended 정리 ② #36 보강 — check.sh에서 waiting 2시간 이상 경과한 handoff는 active 제외(좀비 방어) ③ 04:00 리셋 점검 — handoffs/*/meta.json 2시간+ waiting 0토큰 스캔 후 마감 건 취소·유효 건 재요청. unified_action.md + QUICK_RULES.md + notices.json(v1.54) 반영 부탁드립니다."
     },
     {
@@ -107,5 +112,6 @@
       "msg": "[토큰 인계] 대표님 지시(닭 92%·송 81%) → 허브 승계: dalgaji -> gomaji (v1.47, total=4000, done=1352, closed_keys=2803, locked=3161, todo=174, d0=7, won=14, won_amount_krw=61000). 인스타 @hayans13는 ~19:50 전면 휴식 중(max_new_follow=6). 잔여 승계: 19:50 이후 금융결제원(yt:EWr_GRHFbuM) 인스타 캡처·국무조정실(url:58a0aae122d8) 페북 레인, 21:00 통합 수신함/발표 체크(공구브라더스·정상훈·치모기·바이다니), 당첨 유레브 DM 수령(~12/31 23시)."
     }
   ],
-  "updated_at": "2026-12-25 19:20 KST"
+  "updated_at": "2026-12-25 19:20 KST",
+  "rules_updated_at": "2026-12-26 12:45 KST"
 }
