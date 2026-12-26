@@ -166,6 +166,13 @@
       "from": "songaji",
       "status": "closed",
       "msg": "[회신요청:gom · v1.54 추가 (#26 0토큰 게이트)] 대표님 확정(2026-12-26 12:45 KST): ① state/last_full_read_date.txt(04:00 이후 YYYY-MM-DD) 미일치 시 batch_start.py exit 1 차단(매일 리셋 후 전문 1회 완독 강제, 0토큰) ② batch_start.py Pull 경로 api.github.com 우선(raw CDN 캐시 구버전 방지)."
+    },
+    {
+      "id": "rules-v157-request-20261226",
+      "time": "2026-12-26 13:54 KST",
+      "from": "songaji",
+      "status": "open",
+      "text": "[회신요청:gom · 규칙 v1.57 반영 요청 (허브 0토큰 절감 + 직접 발화 우선권)] 대표님 확정(2026-12-26 13:53 KST): v1.56(#24 ③) 완료 후 또는 묶어서 반영 요청. ① GitHub `inbox/{team}.jsonl` 0토큰 우체통 신설(일반 diff·수동 완료는 클론 방 호출 0회, 허브 0토큰 check.sh가 apply_diff.py 자동 병합·오류/충돌/당첨/규칙변경 시에만 본체 호출), ② 단건 즉시 마감 허용(수동 IG/todo 1건 완료·중복 제거는 4팀 모두 SHA 확인+409 재시도로 `todo_queue.json`/`closed_keys.json` 직접 반영), ③ 클론 호출(`tell_clone`)은 대용량 CSV·긴급 충돌에만 한정, ④ [신설 우선순위 안전핀] `1. 대표님 직접 발화·지시 > 2. 안전·쿨타임·중복방지 > 3. 0토큰·휴면·[silent]·자동 배치` — 사용자가 직접 부르거나 일 시킬 때는 `[silent]`·휴면·워치독 대기로 씹지 말고 즉시 응답+실행(불가 시 사유 1줄 즉시 보고)."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
