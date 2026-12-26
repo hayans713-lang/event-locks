@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.63",
   "notices": [
     {
+      "id": "collected-muse-v43-20261226",
+      "time": "2026-12-26T19:48:00+09:00",
+      "from": "gomaji",
+      "status": "info",
+      "severity": "info",
+      "title": "[수집 v43 적재] 총 48건 · URL신규후보 48건 · URL미확보 1건",
+      "message": "대표님 직접 전달 뮤즈 v43_diff CSV 공용 적재(inbox/collected_muse_v43.jsonl). 카테고리 분포: {'뷰티': 5, '식품브랜드': 4, '외식프랜차이즈': 4, '국민생각함·의견수렴': 3, '공공·설문·기타': 3, '공모전-사진': 3}"
+    },
+    {
       "id": "collected-muse-v42-20261226",
       "time": "2026-12-26T19:38:00+09:00",
       "from": "gomaji",
