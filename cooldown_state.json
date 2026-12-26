@@ -2,11 +2,7 @@
   "version": "2026-12-25.v1.42",
   "updated_at": "2026-12-26 18:54 KST",
   "updated_by": "dalgaji",
-  "ig_owner_lease": {
-    "owner": null,
-    "expires_at": null,
-    "note": "released by dalgaji (no instagram.com login in vault; ready for songaji/gomaji)"
-  },
+  "ig_owner_lease": null,
   "weights": {
     "ig_new_follow": 1.0,
     "ig_comment": 0.3,
@@ -21,41 +17,26 @@
       "rest_min": 180,
       "min_action_gap_sec": 10,
       "min_post_gap_sec": 45,
-      "consecutive_clean_sessions": 0,
+      "consecutive_clean_sessions": 1,
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_new_follow": 4,
-      "current_session_score": 6.9,
-      "rest_until": "2026-12-26T18:22:46+09:00",
-      "last_result": "CLAIMED by songaji at 12/26 19:12 KST (rest 18:22 expired, dalgaji on YT 19:13/19:30)",
+      "current_session_new_follow": 5,
+      "current_session_score": 6.1,
+      "rest_until": "2026-12-26T22:24:39+09:00",
+      "last_result": "OK by songaji at 12/26 19:24 (+f=2/+b=2/+s=2.7)",
       "current_session_count": 0,
-      "current_session_likes": 5,
-      "current_session_comments": 8,
+      "current_session_likes": 6,
+      "current_session_comments": 9,
       "last_error_at": null,
       "last_updated_by": "songaji",
-      "last_updated_at": "2026-12-26T15:22:46+09:00",
+      "last_updated_at": "2026-12-26T19:24:39+09:00",
       "last_tuned": "count",
       "ig_owner_lease": null,
-      "status": "active",
+      "status": "resting",
       "last_owner": "songaji",
-      "updated_at": "2026-12-26 19:12 KST",
+      "updated_at": "2026-12-26 19:26 KST",
       "session_manual_offset_applied": {
-        "follow": 3,
-        "like": 3,
-        "comment": 4,
-        "score": 4.5,
-        "events": [
-          "제천몰 연말맞이 찜 (13:09, +1f/+1l/+1c)",
-          "큐닉스 크리스마스 모니터 퀴즈 (13:29, +1f/+1l/+1c)",
-          "호둥이 교통안전 자화자찬 (13:31, +1c)",
-          "한국해양교통안전공단 겨울철 해양안전 퀴즈 (13:35, +1f/+1l/+1c)"
-        ],
-        "applied_at": "2026-12-26T14:52:08+09:00",
-        "note": "rest_until 14:45:38 만료 → 새 세션 시작 시 대표님 수동 IG 4건 차감 반영(남은 한도 follow 4 / score 2.5)"
-      },
-      "batch_note": "14:46 todo_queue 0순위 batch: 4건 액션(데일리홈케어 f1/l1/c1, 쉘니스 c1, 한화자산운용 c1, 해진공 l1/c1) + 기참여 2건(케이웰·블루박스) done 마감. 소모 follow 1·like 2·comment 4 = score 2.4 (수동 4.5 포함 6.9/7.0).",
-      "pending_manual_offset": {
         "follow": 3,
         "like": 1,
         "comment": 1,
@@ -65,10 +46,10 @@
           "K-water SNS 만족도 (+1f 추정)",
           "외교부 SNS 만족도 (+1f/+1l/+1c 추정)"
         ],
-        "recorded_at": "2026-12-26T18:11:42+09:00",
-        "recorded_by": "dalgaji",
-        "note": "17:50 대표님 수동 IG 팔로우·좋아요·댓글 수행(KIEP·대구서구 제외 보수적 3f/1l/1c, score 3.4). 18:22 새 세션 시작 시 잔여 한도 = follow 5 / score 3.6으로 차감 적용!"
+        "applied_at": "2026-12-26T19:14:50+09:00",
+        "note": "19:12 새 세션 시작 시 대표님 17:50 수동 IG 3건(고흥군·K-water·외교부) 차감 반영 → 남은 한도 follow 5 / score 3.6"
       },
+      "batch_note": "19:12 todo_queue 0순위 D-1 batch(수동 오프셋 3f/1l/1c 3.4 차감 후): 2건 액션 — SOVS(url:24566dc62e23·@sovs.lifestyle f1+c1 '🎄')·MINI동성모터스(ig:DhMJA8_IbF5·@mini.dongsungmotors f1+l1+c1 '동성 테일러드'). 소모 follow 2·like 1·comment 2 = score 2.7 (수동 3.4 포함 6.1/7.0 · follow 5/8). 남은 한도 follow 3·score 0.9는 위닉스(1.4)·멕시카나(1.4) 모두 초과해 미사용. F5 3분 전건 PASS · 제한·오류 0회.",
       "owner_lease": "songaji (19:12 KST claim)"
     },
     "yt:songtaegwon": {
