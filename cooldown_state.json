@@ -43,7 +43,11 @@
         "score": 1.4,
         "event": "제천몰 연말맞이 찜 이벤트 (대표님 수동 2026-12-26 13:09 KST)",
         "note": "rest_until(14:45:38) 만료 리셋 후 다음 세션 한도에서 follow -1 / score -1.4 차감 적용"
-      }
+      },
+      "ig_owner_lease": "songaji",
+      "status": "running",
+      "last_owner": "songaji",
+      "updated_at": "2026-12-26 14:46 KST"
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
