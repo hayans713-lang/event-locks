@@ -2,6 +2,11 @@
   "rules_version": "2026-12-26.v1.53",
   "notices": [
     {
+      "at": "2026-12-26 12:35 KST",
+      "by": "gomaji",
+      "msg": "[대표님 직접참여 5건 v1.53 반영 + 용아지 토큰 89% 인계] todo_queue 5건 제거(142→138). 1계정 단독 마감 3건(ig:DhMtPCrPIDU · ig:DhCwAIbkQYq · meta:893b03b40dbd) closed_keys 추가(done=1456). 남은 3인 회수 대기 2건(yt:OFGnWdaEEoc · googleform:1FAIpQLSfN2tAtm92J3FiK-Dj-xrGA1m7_EWcILapfRQ5cq_qEBfxECw)은 closed_keys 미등록(c=dxx, g=x). 용아지 토큰 89%: 13:08 롯데캐슬(송태권)·13:52 롯데캐슬(송은영) 및 v1.53 백필 91건(D-0 3건·D-1 31건) 미진행 시 닭아지/송아지 인계 백업 부탁."
+    },
+    {
       "at": "2026-12-26 12:33 KST",
       "by": "gomaji",
       "msg": "[v1.53 백필 완료] 용아지 제공 마감 전 1~3/4 부분 완료 유튜브 91건 중 4/4 제외 0건 → closed_keys.json에서 91건 재개방(todo_queue 미추가, d 명의 재응모 금지). D-0(12/26) 3건: yt:1BOXoHAbr1c · yt:50psIXKSiQA · yt:ZAYclPtXr-8 우선 투입 가능!"
