@@ -68,10 +68,13 @@
       "id": "board-header-updated-at-req-20261226",
       "time": "2026-12-26T20:20:00+09:00",
       "from": "gomaji",
-      "status": "open",
+      "status": "resolved",
       "severity": "info",
       "title": "[회신요청:dalgaji] 이벤트 현황판 상단에 업데이트 날짜·시간 표시 추가 요청",
-      "message": "대표님 지시: 이벤트 현황판 맨 위에 직접 참여처럼 업데이트 날짜/시간(summary.updated_at 기준) 표시 1줄 추가. 토큰 부족 시 12/27 04:00 리셋 후 진행 가능."
+      "message": "대표님 지시: 이벤트 현황판 맨 위에 직접 참여처럼 업데이트 날짜/시간(summary.updated_at 기준) 표시 1줄 추가. 토큰 부족 시 12/27 04:00 리셋 후 진행 가능.",
+      "resolved_by": "dalgaji",
+      "resolved_at": "2026-12-27T04:09:00+09:00",
+      "resolution": "이벤트 현황판(aa2fac7a-c4e0-455e-b125-78c6e344f4f9) 상단 헤더에 업데이트: YYYY-MM-DD HH:MM 1줄 반영 완료"
     },
     {
       "id": "yt-songjiyong-claim-b68-20261226",
