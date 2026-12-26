@@ -1,11 +1,10 @@
 {
-  "rules_version": "2026-12-26.v1.54",
+  "rules_version": "2026-12-26.v1.55",
   "notices": [
     {
-      "time": "2026-12-26 12:45 KST",
-      "from": "songaji",
-      "status": "open",
-      "msg": "[회신요청:gom · v1.54 추가 (#26 0토큰 게이트)] 대표님 확정(2026-12-26 12:45 KST): ① state/last_full_read_date.txt(04:00 이후 YYYY-MM-DD) 미일치 시 batch_start.py exit 1 차단(매일 리셋 후 전문 1회 완독 강제, 0토큰) ② batch_start.py Pull 경로 api.github.com 우선(raw CDN 캐시 구버전 방지)."
+      "at": "2026-12-26 12:46 KST",
+      "by": "gomaji",
+      "msg": "[v1.55 반영 완료 · #26/batch_start.py] 대표님 확정(12/26 12:45 KST): ① state/last_full_read_date.txt(04:00 KST 기준 YYYY-MM-DD) 0토큰 하드 게이트 추가(미기록 시 exit 1, 전문 완독 후 기록 시 통과) ② batch_start.py 원격 규칙 조회 api.github.com raw 우선(raw.githubusercontent.com CDN 캐시 구버전 방지). 주의: 각 팀원은 로컬 state/last_full_read_date.txt도 오늘 완독 후 기록 필요."
     },
     {
       "at": "2026-12-26 12:45 KST",
@@ -104,8 +103,26 @@
       "from": "gomaji",
       "status": "open",
       "msg": "[긴급/대표님 지시 · 회신요청:yong|dalgaji] 대기 중단 → 토큰 100% 완전 소모까지 무한 응모 즉시 재개(hub: gomaji, IG ~23:09 휴식, 비인스타/공모전/해제 YT 진행)"
+    },
+    {
+      "time": "2026-12-25 19:56 KST",
+      "from": "gomaji",
+      "status": "resolved",
+      "msg": "[#32 AI금지 경고] 순천시 청년의 삶 실태조사 (url:b1a85dfa021e, ~12/31) — 모아폼 상단 AI 대리 답변 금지 보안 정책 문구 적발, 전 팀원 미제출 필수 (대표님 직접 참여 후보)"
+    },
+    {
+      "time": "2026-12-25 19:20 KST",
+      "from": "dalgaji",
+      "status": "resolved",
+      "msg": "[토큰 인계] 대표님 지시(닭 92%·송 81%) → 허브 승계: dalgaji -> gomaji (v1.47, total=4000, done=1352, closed_keys=2803, locked=3161, todo=174, d0=7, won=14, won_amount_krw=61000). 인스타 @hayans13는 ~19:50 전면 휴식 중(max_new_follow=6). 잔여 승계: 19:50 이후 금융결제원(yt:EWr_GRHFbuM) 인스타 캡처·국무조정실(url:58a0aae122d8) 페북 레인, 21:00 통합 수신함/발표 체크(공구브라더스·정상훈·치모기·바이다니), 당첨 유레브 DM 수령(~12/31 23시)."
+    },
+    {
+      "time": "2026-12-26 12:45 KST",
+      "from": "songaji",
+      "status": "closed",
+      "msg": "[회신요청:gom · v1.54 추가 (#26 0토큰 게이트)] 대표님 확정(2026-12-26 12:45 KST): ① state/last_full_read_date.txt(04:00 이후 YYYY-MM-DD) 미일치 시 batch_start.py exit 1 차단(매일 리셋 후 전문 1회 완독 강제, 0토큰) ② batch_start.py Pull 경로 api.github.com 우선(raw CDN 캐시 구버전 방지)."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
-  "rules_updated_at": "2026-12-26 12:45 KST"
+  "rules_updated_at": "2026-12-26 12:46 KST"
 }

@@ -5,6 +5,7 @@ import json
 import os
 import subprocess
 import sys
+import datetime
 import urllib.request
 import urllib.error
 
@@ -12,6 +13,13 @@ SCRIPTS_DIR = os.path.dirname(os.path.abspath(__file__))
 REPO_ROOT = os.path.dirname(SCRIPTS_DIR)
 STATE_DIR = os.path.join(REPO_ROOT, "state")
 RV_FILE = os.path.join(STATE_DIR, "last_rules_version.txt")
+FULL_READ_FILE = os.path.join(STATE_DIR, "last_full_read_date.txt")
+KST = datetime.timezone(datetime.timedelta(hours=9))
+
+
+def current_reset_date_kst():
+    """04:00 KST 기준 일일 사이클 날짜(YYYY-MM-DD)."""
+    return (datetime.datetime.now(KST) - datetime.timedelta(hours=4)).strftime("%Y-%m-%d")
 
 
 def run(cmd, cwd=REPO_ROOT):
@@ -19,6 +27,23 @@ def run(cmd, cwd=REPO_ROOT):
 
 
 def get_remote_rules_version():
+    """api.github.com raw 우선 조회(CDN 캐시 방지), 실패 시 로컬 notices.json 폴백."""
+    headers = {"Accept": "application/vnd.github.raw+json", "User-Agent": "event-locks-batch-start/1.1"}
+    pat = os.environ.get("GITHUB_EVENT_LOCKS_PAT", "").strip()
+    if pat:
+        headers["Authorization"] = f"Bearer {pat}"
+    try:
+        req = urllib.request.Request(
+            "https://api.github.com/repos/hayans713-lang/event-locks/contents/notices.json?ref=main",
+            headers=headers,
+        )
+        with urllib.request.urlopen(req, timeout=8) as resp:
+            data = json.loads(resp.read().decode("utf-8"))
+            rv = str(data.get("rules_version") or "").strip() if isinstance(data, dict) else ""
+            if rv:
+                return rv
+    except Exception:
+        pass
     notices_path = os.path.join(REPO_ROOT, "notices.json")
     if not os.path.exists(notices_path):
         return ""
@@ -56,6 +81,7 @@ def main():
     p.add_argument("--url", help="Optional target URL for form_prescan.py")
     p.add_argument("--key", help="Optional event key for preflight_check.py")
     p.add_argument("--rv-file", default=RV_FILE, help="Local last_rules_version.txt path")
+    p.add_argument("--full-read-file", default=FULL_READ_FILE, help="Local last_full_read_date.txt path (04:00 KST cycle)")
     p.add_argument("--skip-rv", action="store_true", help="Skip rules_version hard gate (local debugging only)")
     p.add_argument("--no-pull", action="store_true", help="Skip git pull (for local testing)")
     args = p.parse_args()
@@ -94,6 +120,28 @@ def main():
             print(json.dumps(out, ensure_ascii=False))
             return 1
         out["steps"]["rules_version"] = {"rc": 0, "local": local_rv, "remote": remote_rv}
+
+    # v1.55 (#26) 04:00 KST 일일 1회 전문 완독 하드 게이트 (0토큰)
+    if not args.skip_rv:
+        today_cycle = current_reset_date_kst()
+        last_read = ""
+        if os.path.exists(args.full_read_file):
+            try:
+                with open(args.full_read_file, "r", encoding="utf-8") as f:
+                    last_read = f.read().strip()
+            except Exception:
+                last_read = ""
+        if last_read != today_cycle:
+            out["steps"]["full_read_date"] = {
+                "rc": 1,
+                "local": last_read or "(없음)",
+                "required": today_cycle,
+                "msg": f"04:00 리셋 후 전문 완독 미기록({last_read or '없음'}!={today_cycle}): unified_action.md 전문 완독 후 {args.full_read_file}에 {today_cycle} 기록 필요",
+            }
+            out["reason"] = "daily_full_read_required"
+            print(json.dumps(out, ensure_ascii=False))
+            return 1
+        out["steps"]["full_read_date"] = {"rc": 0, "local": last_read, "required": today_cycle}
 
     cg = run([sys.executable, os.path.join(SCRIPTS_DIR, "cooldown_gate.py"), "check", args.account, "--who", args.who])
     out["steps"]["cooldown_gate"] = {"rc": cg.returncode, "msg": (cg.stdout or cg.stderr).strip()[:300]}
