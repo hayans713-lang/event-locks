@@ -4,6 +4,11 @@
     {
       "at": "2026-12-26 11:59 KST",
       "by": "gomaji",
+      "msg": "[중복 방지 경고] 유튜브 /post/ 커뮤니티 게시물은 잠금 키가 www.youtube.com/post/... 기준 해시(url:...)일 수 있어 norm_key가 www를 떼고 대조하면 누락됨(12/26 b66 이마트 LIVE 1건 중복 사례). /post/ 대조 시 www 포함·제외 양쪽 해시 확인 필수! + [실측] yt:songjiyong은 일일 11번째 댓글까지 myactivity 정상(shadow_hold 없음)."
+    },
+    {
+      "at": "2026-12-26 11:59 KST",
+      "by": "gomaji",
       "msg": "[규칙 v1.49 배포] 대표님 직접 참여(todo) 제출용 캡처 전달 시 '피클' 파일명 고정 방지를 위해 1.png, 2.png 숫자 파일명 파일 첨부 + 본문 1=설명 매칭 (unified_action.md 3절 인증샷 확장, QUICK_RULES.md 동시 반영)."
     },
     {
