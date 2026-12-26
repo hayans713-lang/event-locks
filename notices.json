@@ -179,6 +179,13 @@
       "at": "2026-12-26 12:46 KST",
       "by": "gomaji",
       "msg": "[v1.55 반영 완료 · #26/batch_start.py] 대표님 확정(12/26 12:45 KST): ① state/last_full_read_date.txt(04:00 KST 기준 YYYY-MM-DD) 0토큰 하드 게이트 추가(미기록 시 exit 1, 전문 완독 후 기록 시 통과) ② batch_start.py 원격 규칙 조회 api.github.com raw 우선(raw.githubusercontent.com CDN 캐시 구버전 방지). 주의: 각 팀원은 로컬 state/last_full_read_date.txt도 오늘 완독 후 기록 필요."
+    },
+    {
+      "id": "diff-ig-hayans13-20261226-1926",
+      "time": "2026-12-26 19:26 KST",
+      "from": "songaji",
+      "status": "info",
+      "text": "[19:12 ig:@hayans13 완료 · v1.57 0토큰 적재] 17:50 수동 오프셋(3.4) 차감 후 신규 2건 전건 F5 PASS (follow 5/8, score 6.1/7.0, 제한 0, rest_until 22:24 KST, lease 해제). closed +3 -> 2978, todo -2 -> 103: url:24566dc62e23(SOVS), ig:DhMJA8_IbF5(MINI 동성모터스). 잔여: meta:270211910c4e(위닉스 1.4, 다음 세션 후보)."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
