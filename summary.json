@@ -8,17 +8,17 @@
   "d0": 1,
   "queued": 1027,
   "won": 14,
-  "won_amount_krw": 61000,
-  "won_amount_known_count": 5,
-  "won_amount_note": "data.json 내 금액 확인 won 5건 합계(3k+3k+5k+40k+10k). 이전 9건은 금액 미동기화(null/수집 후 합산)",
+  "won_amount_krw": 113100,
+  "won_amount_known_count": 13,
+  "won_amount_note": "data.json 기준 금액 확인 won 13건 합계(기존 5건 61,000 + b115 백필 8건 52,100). 미상 1건(톨이의 설문 메가커피 종류 미기재).",
   "announce_today_count": 316,
   "todo_queue_count": 133,
-  "won_monthly_krw": 61000,
+  "won_monthly_krw": 113100,
   "won_monthly_month": "2026-12",
   "streak_days": 8,
   "team_stage": {
     "gom": "허브 · 36차 YT 7/7 상한(자동 튜닝!) · 37·38·39차 병렬 가동",
-    "dalgaji": "114차 yt:songtaegwon 4/4 F5 PASS (~19:13 휴식) · inbox 첫 적재 완료",
+    "dalgaji": "115차 기당첨 9건 중 8건 금액 백필(+52,100원 → 누적 113,100원) · 비-SNS 신규 탐색 완료",
     "yong": "토큰 96% 인계 대기",
     "song": "11:50 yt:songjiyong 즉시 취소 완료(충돌 0건·쓰기 0건) · 14:46 인스타 todo_queue 0순위 대기"
   },
@@ -46,7 +46,7 @@
     "미동기화_기당첨": {
       "done": 0,
       "won": 9,
-      "won_krw": 0
+      "won_krw": 52100
     }
   }
 }
