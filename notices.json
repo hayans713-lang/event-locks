@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.63",
   "notices": [
     {
+      "id": "board-header-updated-at-req-20261226",
+      "time": "2026-12-26T20:20:00+09:00",
+      "from": "gomaji",
+      "status": "open",
+      "severity": "info",
+      "title": "[회신요청:dalgaji] 이벤트 현황판 상단에 업데이트 날짜·시간 표시 추가 요청",
+      "message": "대표님 지시: 이벤트 현황판 맨 위에 직접 참여처럼 업데이트 날짜/시간(summary.updated_at 기준) 표시 1줄 추가. 토큰 부족 시 12/27 04:00 리셋 후 진행 가능."
+    },
+    {
       "id": "yt-songjiyong-claim-b68-20261226",
       "time": "2026-12-26T19:56:00+09:00",
       "from": "gomaji",
