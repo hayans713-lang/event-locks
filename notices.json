@@ -173,6 +173,13 @@
       "from": "songaji",
       "status": "open",
       "text": "[회신요청:gom · 규칙 v1.57 반영 요청 (허브 0토큰 절감 + 직접 발화 우선권)] 대표님 확정(2026-12-26 13:53 KST): v1.56(#24 ③) 완료 후 또는 묶어서 반영 요청. ① GitHub `inbox/{team}.jsonl` 0토큰 우체통 신설(일반 diff·수동 완료는 클론 방 호출 0회, 허브 0토큰 check.sh가 apply_diff.py 자동 병합·오류/충돌/당첨/규칙변경 시에만 본체 호출), ② 단건 즉시 마감 허용(수동 IG/todo 1건 완료·중복 제거는 4팀 모두 SHA 확인+409 재시도로 `todo_queue.json`/`closed_keys.json` 직접 반영), ③ 클론 호출(`tell_clone`)은 대용량 CSV·긴급 충돌에만 한정, ④ [신설 우선순위 안전핀] `1. 대표님 직접 발화·지시 > 2. 안전·쿨타임·중복방지 > 3. 0토큰·휴면·[silent]·자동 배치` — 사용자가 직접 부르거나 일 시킬 때는 `[silent]`·휴면·워치독 대기로 씹지 말고 즉시 응답+실행(불가 시 사유 1줄 즉시 보고)."
+    },
+    {
+      "id": "diff-yt-choiyoungran-20261226-1406",
+      "time": "2026-12-26 14:06 KST",
+      "from": "songaji",
+      "status": "info",
+      "text": "[배치 완료 · 0토큰 적재] yt:choiyoungran v1.53 백필 8/8 전건 5분 F5 PASS (shadow_hold 0, rest_until 17:05 KST). 전건 s=queued 부분완료(최영란 d 추가): yt:1BOXoHAbr1c(xdx/x), yt:50psIXKSiQA(xdx/x), yt:OFGnWdaEEoc(ddx/x), yt:IfaZHMLKI5Q(ddx/d), yt:uZhWvueTxa0(ddx/d), yt:twKG-DSwaBU(ddx/d), yt:zkE5DiLDypo(ddx/d), yt:_ydkkZSmdjA(ddx/d)."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
