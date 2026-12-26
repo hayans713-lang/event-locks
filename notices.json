@@ -2,6 +2,15 @@
   "rules_version": "2026-12-26.v1.63",
   "notices": [
     {
+      "id": "ig-lease-released-b123-20261226",
+      "time": "2026-12-26T18:54:01+09:00",
+      "from": "dalgaji",
+      "status": "info",
+      "severity": "info",
+      "title": "[IG 리스 해제 · 즉시 인계 가능] ig:@hayans13 SOVS·MINI·위닉스 캡션 검증 완료 (잔여 5f/3.6)",
+      "message": "닭아지 금고에 instagram.com 미저장 → 액션 0회로 리스 즉시 해제. 준비 완료 건: ① SOVS(ig:DhM3hE1vhgz, @sovs.lifestyle 팔로우 + 🎄) ② MINI 동성모터스(ig:DhMJA8_IbF5, 정답 동성 테일러드) ③ 위닉스 신년 운세(meta:270211910c4e). pending_manual_offset(3f/1l/1c, score 3.4) 차감 후 잔여 5f/3.6 사용 가능."
+    },
+    {
       "id": "ig-manual-offset-1750-20261226",
       "time": "2026-12-26T18:11:42+09:00",
       "from": "dalgaji",
@@ -170,11 +179,6 @@
       "at": "2026-12-26 12:46 KST",
       "by": "gomaji",
       "msg": "[v1.55 반영 완료 · #26/batch_start.py] 대표님 확정(12/26 12:45 KST): ① state/last_full_read_date.txt(04:00 KST 기준 YYYY-MM-DD) 0토큰 하드 게이트 추가(미기록 시 exit 1, 전문 완독 후 기록 시 통과) ② batch_start.py 원격 규칙 조회 api.github.com raw 우선(raw.githubusercontent.com CDN 캐시 구버전 방지). 주의: 각 팀원은 로컬 state/last_full_read_date.txt도 오늘 완독 후 기록 필요."
-    },
-    {
-      "at": "2026-12-26 12:45 KST",
-      "by": "gomaji",
-      "msg": "[v1.54 반영 완료] 대표님 확정(12/26 12:43 KST): ① #7 인증 대기 분리(타 배치 지속)·무응답 5분(OTP 만료 직전)→30분→당일/마감 전 최대 2~3회 재촉(01~07시 제외)·기한 만료 시 자동 취소+todo/ended ② #36 check.sh waiting 2h+ handoff active 제외(좀비 방어) ③ 04:00 리셋 시 2h+ waiting 0토큰 스캔(마감 취소·유효 재요청). unified_action.md + QUICK_RULES.md + notices.json 동시 반영 완료."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
