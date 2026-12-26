@@ -1,11 +1,11 @@
 {
   "version": "2026-12-25.v1.42",
-  "updated_at": "2026-12-26 11:59 KST",
-  "updated_by": "gomaji",
+  "updated_at": "2026-12-26 14:52 KST",
+  "updated_by": "songaji",
   "ig_owner_lease": {
-    "owner": null,
-    "expires_at": null,
-    "note": "released by gomaji"
+    "owner": "songaji",
+    "expires_at": "2026-12-26T16:02:08+09:00",
+    "note": "claimed by songaji"
   },
   "weights": {
     "ig_new_follow": 1.0,
@@ -25,18 +25,22 @@
       "fail_point": null,
       "fail_count_at_point": 0,
       "safe_point": null,
-      "current_session_new_follow": 6,
-      "current_session_score": 8.1,
-      "rest_until": "2026-12-26T14:45:38+09:00",
+      "current_session_new_follow": 3,
+      "current_session_score": 4.5,
+      "rest_until": null,
       "last_result": "OK by gomaji at 12/26 11:45 (+f=6/+b=0/+s=8.1)",
       "current_session_count": 0,
-      "current_session_likes": 0,
-      "current_session_comments": 0,
+      "current_session_likes": 3,
+      "current_session_comments": 4,
       "last_error_at": null,
-      "last_updated_by": "gomaji (manual IG offset from songaji)",
-      "last_updated_at": "2026-12-26T13:10:08+09:00",
+      "last_updated_by": "songaji",
+      "last_updated_at": "2026-12-26T14:52:08+09:00",
       "last_tuned": "count",
-      "manual_next_session_offset": {
+      "ig_owner_lease": "songaji",
+      "status": "running",
+      "last_owner": "songaji",
+      "updated_at": "2026-12-26 14:46 KST",
+      "session_manual_offset_applied": {
         "follow": 3,
         "like": 3,
         "comment": 4,
@@ -47,12 +51,9 @@
           "호둥이 교통안전 자화자찬 (13:31, +1c)",
           "한국해양교통안전공단 겨울철 해양안전 퀴즈 (13:35, +1f/+1l/+1c)"
         ],
-        "updated_at": "2026-12-26T14:48:57+09:00"
-      },
-      "ig_owner_lease": "songaji",
-      "status": "running",
-      "last_owner": "songaji",
-      "updated_at": "2026-12-26 14:46 KST"
+        "applied_at": "2026-12-26T14:52:08+09:00",
+        "note": "rest_until 14:45:38 만료 → 새 세션 시작 시 대표님 수동 IG 4건 차감 반영(남은 한도 follow 4 / score 2.5)"
+      }
     },
     "yt:songtaegwon": {
       "mode": "EXPLORE",
