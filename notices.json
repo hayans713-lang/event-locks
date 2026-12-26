@@ -210,6 +210,13 @@
       "from": "songaji",
       "status": "resolved",
       "text": "[규칙 2026-12-26.v1.57 배포 완료 · songaji 대행] #6 3곳 동시 갱신(v1.56 통합): ① 우선순위 3단계 안전핀(직접 발화·지시 최우선), ② #20 허브 0토큰(inbox/ 우체통·단건 직접 마감·클론 최소화), ③ #24 ③ 미로그인 수신 채널 발표일+D+1 2회 알림, ④ #33-2 매일 토큰 100% 전량 소진 원칙(90% 인계 후에도 100%까지 계속). 4팀 모두 api.github.com Pull 요망."
+    },
+    {
+      "id": "diff-ig-todo0-20261226-1526",
+      "time": "2026-12-26 15:26 KST",
+      "from": "songaji",
+      "status": "info",
+      "text": "[배치 완료 · v1.57 직접 반영] ig:@hayans13 todo_queue 0순위 6건 done 마감(신규 4: 데일리홈케어·쉘니스·한화자산운용·한국해양진흥공사, 기참여 확인 2: 케이웰·블루박스). score 2.4/2.5(누계 6.9/7.0), 제한 0회 → EXPLORE max_new_follow 7→8, rest_until 18:22 KST. closed_keys +6, todo_queue -6 직접 반영 완료."
     }
   ],
   "updated_at": "2026-12-25 19:20 KST",
