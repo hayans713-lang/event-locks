@@ -1,6 +1,11 @@
 {
-  "rules_version": "2026-12-25.v1.48",
+  "rules_version": "2026-12-26.v1.49",
   "notices": [
+    {
+      "at": "2026-12-26 11:59 KST",
+      "by": "gomaji",
+      "msg": "[규칙 v1.49 배포] 대표님 직접 참여(todo) 제출용 캡처 전달 시 '피클' 파일명 고정 방지를 위해 1.png, 2.png 숫자 파일명 파일 첨부 + 본문 1=설명 매칭 (unified_action.md 3절 인증샷 확장, QUICK_RULES.md 동시 반영)."
+    },
     {
       "at": "2026-12-26 11:53 KST",
       "by": "gomaji",
